@@ -864,7 +864,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -942,7 +942,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -2128,7 +2128,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -2502,7 +2502,7 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -2648,7 +2648,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -2736,7 +2736,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -2818,7 +2818,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -3034,7 +3034,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -3551,7 +3551,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -3630,7 +3630,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -3714,7 +3714,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -3797,7 +3797,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -4033,7 +4033,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -4608,6 +4608,83 @@
     "origin": "discovered"
   },
   {
+    "id": "santander-research-grants",
+    "title": "Santander Research Grants",
+    "provider": "app.santanderopenacademy.com",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "The funding is provided as a cash award, giving recipients the freedom to direct the money where it will best support their research",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-28",
+    "deadlineText": "Application deadline: 28 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://app.santanderopenacademy.com/en/application/new/6acdffe456ccf90a0d02d317?utm_source=University&utm_medium=Referral&utm_campaign=UK_2026Research_Bangor",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Funding is one of the biggest challenges in academic research. Equipment, specialist materials, travel, and fieldwork can quickly add up, and many researchers find that promising work slows down because the money is not there. The Santander Research Grants 2026-2027 offer practical support. Postgraduate students and university staff conducting research in the United Kingdom can apply for one of 50 grants worth £1,000 each. This guide covers everything published about the program: who can apply, what the funding can be used for, the full timeline, and how the application process works. It also highlights key deadlines, with the most important dates in bold for easy reference.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Funding is one of the biggest challenges in academic research. Equipment, specialist materials, travel, and fieldwork can quickly add up, and many researchers find that promising work slows down because the money is not there. The Santander Research Grants 2026-2027 offer practical support. Postgraduate students and university staff conducting research in the United Kingdom can apply for one of 50 grants worth £1,000 each. This guide covers everything published about the program: who can apply, what the funding can be used for, the full timeline, and how the application process works. It also highlights key deadlines, with the most important dates in bold for easy reference.",
+      "whoCanApply": [
+        "The program is aimed at people who are actively engaged in research at a UK university during the 2026/27 academic year. Before starting an application, check the requirements below.",
+        "Age: Applicants must be aged 18 or older at the time of applying.",
+        "Residency: You must be a UK resident.",
+        "Status: You must be either a postgraduate student or a staff member at a UK university.",
+        "Research activity: You must be conducting research in the 2026/27 academic year, in any field or discipline."
+      ],
+      "benefits": [
+        "The funding is provided as a cash award, giving recipients the freedom to direct the money where it will best support their research. Each grant is worth £1,000, and the grant value is available for 1 year, subject to the terms and conditions.",
+        "Total number of grants: 50",
+        "Value of each grant: £1,000",
+        "Form of funding: Cash award",
+        "Availability: Grant value available for 1 year (terms and conditions apply)",
+        "Selection: 50 seats with a selection process"
+      ],
+      "howToApply": [
+        "The process is designed to be accessible. All you need to do is register on Santander Open Academy if you are not already registered, and complete a short application form.",
+        "Research funding of this kind can make a real difference, especially for early-career researchers and students whose work may not be covered by larger grant schemes. Several features make the program attractive:",
+        "Flexible funding: The cash award can be used across a wide range of research costs.",
+        "Open to all disciplines: Research in any field or discipline can be considered.",
+        "Inclusive eligibility: PGT, PGR, and doctoral students and university staff can all apply.",
+        "No banking requirement: You do not need to be a Santander customer.",
+        "Simple process: Registration and a short application form are all that is required."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 28 January 2027.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://app.santanderopenacademy.com/en/application/new/6acdffe456ccf90a0d02d317?utm_source=University&utm_medium=Referral&utm_campaign=UK_2026Research_Bangor",
+      "https://opportunitiesforyouth.org/2026/11/25/santander-research-grants-2026-2027-apply-for-one-of-50-1000-awards-for-uk-postgraduate-students-and-university-staff/"
+    ],
+    "lastVerified": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "discoveredAt": "2026-11-29",
+    "origin": "discovered"
+  },
+  {
     "id": "liverpool-john-moores-university-vice-chancellor-s-phd-scholarships-in",
     "title": "Liverpool John Moores University Vice-Chancellor’s PhD Scholarships in the UK",
     "provider": "ljmu.ac.uk",
@@ -4782,7 +4859,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -4869,7 +4946,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -4956,7 +5033,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -5102,7 +5179,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -5427,7 +5504,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -5513,7 +5590,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -5754,7 +5831,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -5912,7 +5989,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -6204,7 +6281,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -6288,7 +6365,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -6438,7 +6515,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -6525,7 +6602,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -6607,7 +6684,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -6750,7 +6827,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -6836,7 +6913,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -6918,7 +6995,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7006,7 +7083,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7099,7 +7176,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -7189,7 +7266,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7274,7 +7351,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7356,7 +7433,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7511,7 +7588,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7600,7 +7677,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7685,7 +7762,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -7772,7 +7849,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -7860,7 +7937,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -7939,7 +8016,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -8021,7 +8098,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -8110,7 +8187,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -8198,7 +8275,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "unreachable"
   },
   {
@@ -8283,7 +8360,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -8363,7 +8440,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   },
   {
@@ -8447,7 +8524,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-27",
+    "lastChecked": "2026-11-29",
     "checkStatus": "reachable"
   }
 ]
