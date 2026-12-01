@@ -786,166 +786,6 @@
     "origin": "discovered"
   },
   {
-    "id": "swiss-government-excellence-scholarships",
-    "title": "Swiss Government Excellence Scholarships",
-    "provider": "Swiss Confederation / Federal Commission for Scholarships for Foreign Students",
-    "country": "Switzerland",
-    "countries": [
-      "Switzerland"
-    ],
-    "level": [
-      "phd",
-      "postdoc"
-    ],
-    "fields": [
-      "any"
-    ],
-    "fundingType": "full",
-    "covers": "Monthly CHF 2,450 research stipend plus insurance/support benefits under country rules.",
-    "eligibility": {
-      "ethiopiansEligible": true,
-      "englishTest": "recommended",
-      "workYearsMin": 0,
-      "ageLimit": 35,
-      "nationalities": [
-        "ET"
-      ]
-    },
-    "deadline": "2026-11-30",
-    "deadlineConfirmed": false,
-    "deadlineText": "Applications opened 20 Aug 2026; Ethiopia-specific deadline should be confirmed in GO ESKAS or with the Swiss Embassy.",
-    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
-    "source": "web-research",
-    "tags": [
-      "fully-funded",
-      "estimated-deadline"
-    ],
-    "description": "Swiss Government Excellence Scholarships support early-career researchers from abroad who already hold a master’s degree. The official Swiss page says the programme is open to applicants from 183 countries and lists research scholarships at Swiss universities, universities of applied sciences and ETH-domain institutes. Applicants need a Swiss academic supervisor before applying. The scholarship is highly competitive and research-focused rather than a general taught master’s grant. Art scholarships are limited to certain countries, so Ethiopian applicants should focus on research routes unless the country page says otherwise.",
-    "status": "open",
-    "details": {
-      "overview": "Swiss Government Excellence Scholarships support early-career researchers from abroad who already hold a master’s degree. The official Swiss page says the programme is open to applicants from 183 countries and lists research scholarships at Swiss universities, universities of applied sciences and ETH-domain institutes. Applicants need a Swiss academic supervisor before applying. The scholarship is highly competitive and research-focused rather than a general taught master’s grant. Art scholarships are limited to certain countries, so Ethiopian applicants should focus on research routes unless the country page says otherwise.",
-      "whoCanApply": [
-        "Ethiopian early-career researchers if Ethiopia is included in the country call",
-        "Applicants with a master’s degree or equivalent before the scholarship starts",
-        "Applicants with a confirmed Swiss academic supervisor",
-        "Applicants normally not older than 35 for research scholarships"
-      ],
-      "benefits": [
-        "CHF 2,450 per month for research scholarship holders under the official overview",
-        "Swiss host-institution research environment",
-        "Health insurance or allowance depending on country rules",
-        "Possible flight allowance at the end of the scholarship for non-European grantees where applicable"
-      ],
-      "howToApply": [
-        "Read the Ethiopia country package in the official Swiss portal",
-        "Secure a supervisor at an eligible Swiss institution",
-        "Prepare a research proposal and supervisor support letter",
-        "Submit the complete dossier through the Swiss representation or GO ESKAS process by the country deadline"
-      ],
-      "documents": [
-        "Research proposal",
-        "Supervisor confirmation letter",
-        "CV",
-        "Master’s degree and transcripts",
-        "Recommendation letters",
-        "Medical certificate and passport copies if required"
-      ],
-      "selection": "Applications go first through Swiss diplomatic channels for formal checks. The Federal Commission assesses candidate profile, research quality and future cooperation potential. Awards are announced by the end of May at the latest.",
-      "ethiopiaTips": [
-        "Contact the Swiss Embassy in Addis Ababa or use GO ESKAS for Ethiopia-specific forms",
-        "Start supervisor outreach months before the deadline",
-        "Make the Ethiopia-Switzerland research cooperation value explicit",
-        "Beware of fake paid agents; official Swiss scholarship applications are free"
-      ],
-      "applicationOpens": "20 August 2026 for the 2027-2028 academic year"
-    },
-    "sources": [
-      "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
-      "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
-    ],
-    "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
-    "checkStatus": "reachable"
-  },
-  {
-    "id": "eth-zurich-excellence-scholarship",
-    "title": "ETH Zurich Excellence Scholarship & Opportunity Programme",
-    "provider": "ETH Zurich",
-    "country": "Switzerland",
-    "countries": [
-      "Switzerland"
-    ],
-    "level": [
-      "master"
-    ],
-    "fields": [
-      "any"
-    ],
-    "fundingType": "full",
-    "covers": "CHF 13,500 per semester stipend plus tuition fee waiver for the regular master’s duration.",
-    "eligibility": {
-      "ethiopiansEligible": true,
-      "englishTest": "required",
-      "workYearsMin": 0,
-      "nationalities": [
-        "ET"
-      ]
-    },
-    "deadline": "2026-11-30",
-    "deadlineConfirmed": true,
-    "deadlineText": "Official application window for 2027 entry is 1-30 Nov 2026.",
-    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
-    "source": "web-research",
-    "tags": [
-      "fully-funded"
-    ],
-    "description": "ETH Zurich’s Excellence Scholarship & Opportunity Programme supports outstanding applicants starting an ETH master’s degree. The official page states that applicants should be in the top 10 percent of their bachelor’s programme. Ethiopians are eligible because the scholarship is open to excellent international master’s applicants who meet programme admission requirements. The award combines a substantial semester stipend with a tuition fee waiver. Selection may include a phone or video interview in February.",
-    "status": "open",
-    "details": {
-      "overview": "ETH Zurich’s Excellence Scholarship & Opportunity Programme supports outstanding applicants starting an ETH master’s degree. The official page states that applicants should be in the top 10 percent of their bachelor’s programme. Ethiopians are eligible because the scholarship is open to excellent international master’s applicants who meet programme admission requirements. The award combines a substantial semester stipend with a tuition fee waiver. Selection may include a phone or video interview in February.",
-      "whoCanApply": [
-        "Applicants to an ETH Zurich master’s programme, including Ethiopian citizens",
-        "Students with very strong bachelor’s results, roughly top 10 percent or grade A",
-        "Applicants not already enrolled in an ETH master’s and not already holding a master’s degree",
-        "Applicants reachable for possible February interview"
-      ],
-      "benefits": [
-        "CHF 13,500 per semester stipend for living and study costs",
-        "Tuition fee waiver",
-        "Funding for the regular duration of the master’s programme, usually three or four semesters",
-        "Access to ETH Zurich academic networks"
-      ],
-      "howToApply": [
-        "Apply for an ETH Zurich master’s programme during the ESOP window",
-        "Upload the ESOP application documents in eApply",
-        "Submit a pre-proposal for the master’s thesis where required",
-        "Ensure referees submit references before the deadline"
-      ],
-      "documents": [
-        "Master’s application documents",
-        "ESOP motivation letter",
-        "CV",
-        "Bachelor’s transcripts showing excellent results",
-        "Master’s thesis pre-proposal",
-        "Two reference letters"
-      ],
-      "selection": "ETH departments and scholarship committees assess academic excellence, motivation and the thesis pre-proposal. Shortlisted applicants may be interviewed by phone or video in February. Awards are confirmed before the autumn start.",
-      "ethiopiaTips": [
-        "Ask your university to provide class-rank evidence if available",
-        "Write a technically strong thesis pre-proposal linked to ETH faculty strengths",
-        "Check whether your Ethiopian bachelor’s is recognised for the target ETH master’s",
-        "Prepare English or German language evidence according to the programme page"
-      ],
-      "applicationOpens": "1 November 2026 for 2027 entry"
-    },
-    "sources": [
-      "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
-    ],
-    "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
-    "checkStatus": "reachable"
-  },
-  {
     "id": "city-st-george-s-university-of-london-phd-studentship-in-economics",
     "title": "City St George’s University of London PhD Studentship in Economics",
     "provider": null,
@@ -976,7 +816,7 @@
       "auto-collected"
     ],
     "description": "Are you looking for a fully funded PhD scholarship in Economics in the United Kingdom? The City St George’s, University of London PhD Studentship in Economics offers an excellent opportunity for aspiring researchers to pursue doctoral studies at a leading London university. The programme provides access to research training, academic supervision, interdisciplinary collaboration, and potential funding opportunities covering tuition fees, living expenses, and research costs. For the 2027 entry cycle, the Department of Economics is offering four fully funded scholarships for eligible doctoral applicants.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Are you looking for a fully funded PhD scholarship in Economics in the United Kingdom? The City St George’s, University of London PhD Studentship in Economics offers an excellent opportunity for aspiring researchers to pursue doctoral studies at a leading London university. The programme provides access to research training, academic supervision, interdisciplinary collaboration, and potential funding opportunities covering tuition fees, living expenses, and research costs. For the 2027 entry cycle, the Department of Economics is offering four fully funded scholarships for eligible doctoral applicants.",
@@ -1054,7 +894,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2026 NNPC/SNEPCo National University Scholarship Programme. The Shell Nigeria Exploration and Production Company Limited (SNEPCo), on behalf of itself, Nigerian National Petroleum Company (NNPC) Limited, and its co-venture partners, hereby invites applications from qualified Nigerian students for the 2026 NNPC – SNEPCo National University Scholarship Programme. The programme aims at promoting academic excellence and improving the skills of young Nigerians. It provides a yearly grant to the successful applicants from their second year to the completion of their undergraduate degree programme. 2.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2026 NNPC/SNEPCo National University Scholarship Programme. The Shell Nigeria Exploration and Production Company Limited (SNEPCo), on behalf of itself, Nigerian National Petroleum Company (NNPC) Limited, and its co-venture partners, hereby invites applications from qualified Nigerian students for the 2026 NNPC – SNEPCo National University Scholarship Programme. The programme aims at promoting academic excellence and improving the skills of young Nigerians. It provides a yearly grant to the successful applicants from their second year to the completion of their undergraduate degree programme. 2.",
@@ -1121,7 +961,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2027 Hurford Youth Fellows Program. The Hurford Youth Fellows Program equips emerging democracy leaders from around the world with the skills, networks, and practical tools to turn youth energy into democratic change. Over the course of four months in Washington, D.C., fellows explore new ideas, initiatives, and innovations, share experiences and lessons learned with activists from other countries, and contribute to the global youth movement for democracy.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2027 Hurford Youth Fellows Program. The Hurford Youth Fellows Program equips emerging democracy leaders from around the world with the skills, networks, and practical tools to turn youth energy into democratic change. Over the course of four months in Washington, D.C., fellows explore new ideas, initiatives, and innovations, share experiences and lessons learned with activists from other countries, and contribute to the global youth movement for democracy.",
@@ -1191,7 +1031,7 @@
       "auto-collected"
     ],
     "description": "Are you an outstanding undergraduate student aspiring to pursue a fully funded Master’s degree at one of the world’s leading universities? The ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP) 2027–2028 offers an exceptional opportunity for academically excellent students from around the world to pursue postgraduate studies in Switzerland with comprehensive financial support.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Are you an outstanding undergraduate student aspiring to pursue a fully funded Master’s degree at one of the world’s leading universities? The ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP) 2027–2028 offers an exceptional opportunity for academically excellent students from around the world to pursue postgraduate studies in Switzerland with comprehensive financial support.",
@@ -1275,7 +1115,7 @@
       "auto-collected"
     ],
     "description": "New Zealand universities charge international students high tuition fees for Bachelor’s and Master’s degrees (about NZ$51,000 a year for a Bachelor of Arts or Bachelor of Commerce at the University of Auckland in 2027), but international PhD students pay the same fees as New Zealand students. The New Zealand Government and New Zealand universities offer a number of scholarships for international students, from fully funded government and doctoral scholarships to awards towards tuition fees. scholars4dev.com lists the top scholarships in New Zealand for international students below.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "New Zealand universities charge international students high tuition fees for Bachelor’s and Master’s degrees (about NZ$51,000 a year for a Bachelor of Arts or Bachelor of Commerce at the University of Auckland in 2027), but international PhD students pay the same fees as New Zealand students. The New Zealand Government and New Zealand universities offer a number of scholarships for international students, from fully funded government and doctoral scholarships to awards towards tuition fees. scholars4dev.com lists the top scholarships in New Zealand for international students below.",
@@ -1335,7 +1175,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2027 Funza Lushaka Bursary Programme. The Funza Lushaka Bursary is more than just financial aid — it’s a powerful gateway into one of the most impactful professions that inspire, lead and shape the young minds of our future. The Funza Lushaka Bursary covers all the essentials, so you can focus fully on your studies and your passion: Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2027 Funza Lushaka Bursary Programme. The Funza Lushaka Bursary is more than just financial aid — it’s a powerful gateway into one of the most impactful professions that inspire, lead and shape the young minds of our future. The Funza Lushaka Bursary covers all the essentials, so you can focus fully on your studies and your passion: Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
@@ -1750,6 +1590,83 @@
     "origin": "discovered"
   },
   {
+    "id": "sankofa-fusion-residency-ii-program-for-emerging-and-mid-career-creati",
+    "title": "Sankofa Fusion Residency II Program for emerging and mid-career creatives",
+    "provider": "tally.so",
+    "country": "Ghana",
+    "countries": [
+      "Ghana"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "business",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "After the residency, you will have a strengthened practice, an expanded network and concrete tools to grow your career",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2026-12-06",
+    "deadlineText": "Application deadline: 06 December 2026 (published on opportunitiesforafricans.com)",
+    "url": "https://tally.so/r/9N9yB5",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 Sankofa Fusion Residency II Program. The Fusion Residency II is a multidisciplinary programme dedicated to emerging and mid-career visual artists, fashion designers and musicians from Ghana, Togo and Côte d’Ivoire. The residency is part of the SANKOFA II project, funded by the European Union and implemented by Expertise France in Ghana (2025–2028), aiming at strengthening the country’s Cultural Heritage sector and Cultural & Creative Industries. Fusion Residency II is targeting artists who want to take their practice to the next level.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 Sankofa Fusion Residency II Program. The Fusion Residency II is a multidisciplinary programme dedicated to emerging and mid-career visual artists, fashion designers and musicians from Ghana, Togo and Côte d’Ivoire. The residency is part of the SANKOFA II project, funded by the European Union and implemented by Expertise France in Ghana (2025–2028), aiming at strengthening the country’s Cultural Heritage sector and Cultural & Creative Industries. Fusion Residency II is targeting artists who want to take their practice to the next level.",
+      "whoCanApply": [
+        "Musicians, fashion designers and visual artists at an emerging or mid-career stage",
+        "Artists from Togo, Ghana or Côte d’Ivoire.",
+        "Artists who can express themselves fluently in English and follow sessions in English.",
+        "Artists who are available for the full residency duration and the restitution event.",
+        "Artists who are willing to work in a group and share their experience with peers.",
+        "Artists aged 18 or over",
+        "Applications are reviewed by a selection committee composed of professionals from Ghana, Togo and Côte"
+      ],
+      "benefits": [
+        "After the residency, you will have a strengthened practice, an expanded network and concrete tools to grow your career.",
+        "A stronger practice: you work on your own immediate growth priorities with a lead mentor you choose.",
+        "A wider network: you will exchange with artists from Ghana, Togo and Côte d’Ivoire and meet professionals from the sector.",
+        "A quiet environment: you will have access to a quiet environment to create",
+        "Concrete tools: practical skills you can use as soon as you return to your studio or workshop.",
+        "A public stage: you present your works at the restitution event."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (tally.so)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 06 December 2026",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 06 December 2026.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://tally.so/r/9N9yB5",
+      "https://www.opportunitiesforafricans.com/the-sankofa-fusion-residency-ii-program-2027/"
+    ],
+    "lastVerified": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "discoveredAt": "2026-12-01",
+    "origin": "discovered"
+  },
+  {
     "id": "nnpc-limited-totalenergies-national-merit-scholarship-scheme-nmss-for",
     "title": "NNPC Limited / TotalEnergies National Merit Scholarship Scheme (NMSS) for young Nigerian students",
     "provider": "csr-ngscholarship.totalenergies.com",
@@ -2128,7 +2045,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -2502,7 +2419,7 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -2648,7 +2565,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -2736,7 +2653,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -2818,7 +2735,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -2958,6 +2875,96 @@
     "origin": "discovered"
   },
   {
+    "id": "oxford-university-announces-fully-funded-phd-scholarship-in-global-gov",
+    "title": "Oxford University Announces Fully Funded PhD Scholarship in Global Governance and Human Security for – Covers Tuition Fees and Living Costs",
+    "provider": "ox.ac.uk",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "public policy"
+    ],
+    "fundingType": "full",
+    "covers": "One of the most attractive aspects of this opportunity is its comprehensive financial support",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-07",
+    "deadlineText": "Application deadline: 07 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The University of Oxford, through Nuffield College, has announced an exciting fully funded doctoral scholarship opportunity for the 2027/2028 academic year. The PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s is designed to support an outstanding doctoral researcher interested in exploring the historical development of global governance, international cooperation, humanitarian interventions, human rights, international development, peacekeeping and global security.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The University of Oxford, through Nuffield College, has announced an exciting fully funded doctoral scholarship opportunity for the 2027/2028 academic year. The PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s is designed to support an outstanding doctoral researcher interested in exploring the historical development of global governance, international cooperation, humanitarian interventions, human rights, international development, peacekeeping and global security.",
+      "whoCanApply": [
+        "The scholarship is open to anyone applying for graduate research study in the DPhil in History programme at the University of Oxford, provided they meet the university’s academic admission requirements and demonstrate an appropriate research interest.",
+        "There is no nationality restriction stated in the scholarship announcement.",
+        "This means international applicants, including candidates from African countries, may apply.",
+        "However, applicants must satisfy the academic qualifications required for admission to the DPhil in History programme.",
+        "According to the scholarship announcement, prospective candidates should hold, or be predicted to achieve, the following UK qualifications or their recognised equivalents:",
+        "Kenya.",
+        "Uganda."
+      ],
+      "benefits": [
+        "One of the most attractive aspects of this opportunity is its comprehensive financial support.",
+        "The scholarship is designed to cover both tuition fees and living costs for the duration of the fee liability of the successful applicant’s course of study.",
+        "This is particularly important for international students who would otherwise face substantial expenses when undertaking doctoral research in the United Kingdom.",
+        "The scholarship covers the course fees at the overseas student rate.",
+        "The estimated annual value of the course fee component, based on the 2026/2027 rates, is £37,080.",
+        "This means that eligible international candidates will receive funding for their doctoral tuition fees rather than having to finance these costs independently.",
+        "The successful applicant will be offered a place at Nuffield College."
+      ],
+      "howToApply": [
+        "Yes.",
+        "The scholarship announcement specifically states that candidates may apply without having a prior master’s degree in History.",
+        "However, applicants in this situation should ensure that they clearly establish a connection between their proposed doctoral research and their previous academic expertise.",
+        "For example, a candidate with a master’s degree in a related discipline may need to demonstrate how their academic training, research experience and professional background prepare them to investigate a historical question concerning global governance or human security.",
+        "The important consideration is that the proposed research must demonstrate a credible academic connection with the applicant’s previous expertise and the DPhil in History programme.",
+        "Applicants should not assume that any unrelated master’s degree automatically satisfies the entry requirements. They should check the university’s qualification equivalencies and programme-specific admission requirements.",
+        "The scholarship announcement does not restrict eligibility to British citizens or residents of the United Kingdom."
+      ],
+      "documents": [
+        "Candidates should prepare all documentation required for the DPhil in History application.",
+        "Depending on the university’s admissions requirements, this may include:",
+        "Academic transcripts.",
+        "Degree certificates.",
+        "Research proposal.",
+        "Academic references.",
+        "Curriculum vitae, where required.",
+        "Written work or other academic materials."
+      ],
+      "selection": "Academic excellence. The quality of the proposed doctoral research. The relevance of the research to the scholarship’s subject.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 07 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history",
+      "https://opportunitiesforyouth.org/2026/11/30/oxford-university-announces-fully-funded-phd-scholarship-in-global-governance-and-human-security-for-2027-2028-covers-tuition-fees-and-living-costs/"
+    ],
+    "lastVerified": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "discoveredAt": "2026-12-01",
+    "origin": "discovered"
+  },
+  {
     "id": "clarendon-scholarships",
     "title": "Clarendon Scholarships",
     "provider": "University of Oxford Clarendon Fund",
@@ -3034,7 +3041,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -3472,6 +3479,68 @@
     "origin": "discovered"
   },
   {
+    "id": "lse-phd-studentships-for-international-students",
+    "title": "LSE PhD Studentships for International Students",
+    "provider": null,
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "economics"
+    ],
+    "fundingType": "full",
+    "covers": "LSE PhD Studentships last four years and cover full tuition fees plus an annual stipend, which was £23,805 for students starting in 2026",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-13",
+    "deadlineText": "Application deadline: 13 January 2027 (published on scholars4dev.com)",
+    "url": "https://www.scholars4dev.com/lse-phd-studentships/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The London School of Economics and Political Science (LSE) offers LSE PhD Studentships to new PhD students of all nationalities in every research area at the School. The studentships are awarded on outstanding academic merit and research potential, and there is no separate application: departments nominate candidates from the PhD applications they receive. MPhil/PhD and MRes/PhD programmes in any LSE discipline, such as economics, finance, management, political science, international relations, law, sociology, social policy, geography, philosophy, statistics and mathematics",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The London School of Economics and Political Science (LSE) offers LSE PhD Studentships to new PhD students of all nationalities in every research area at the School. The studentships are awarded on outstanding academic merit and research potential, and there is no separate application: departments nominate candidates from the PhD applications they receive. MPhil/PhD and MRes/PhD programmes in any LSE discipline, such as economics, finance, management, political science, international relations, law, sociology, social policy, geography, philosophy, statistics and mathematics",
+      "whoCanApply": [
+        "The studentships are for new full-time students on an LSE research programme. Awards are made only on outstanding academic merit and research potential, judged on your past academic record and your likely ability to complete a PhD in your chosen topic in the time allowed."
+      ],
+      "benefits": [
+        "LSE PhD Studentships last four years and cover full tuition fees plus an annual stipend, which was £23,805 for students starting in 2026. They are renewed each year on satisfactory academic performance. Some departments offer studentships with a higher stipend or longer funding, in some cases with teaching duties, so check your department’s funding page."
+      ],
+      "howToApply": [
+        "There is no separate application. To be considered, submit your complete MPhil/PhD application, including all supporting documents and references, by the funding deadline, which is 13 January 2027 for most programmes. Some departments set earlier deadlines or accept only funded students, so check your programme’s page. Departments then nominate candidates to a School panel.",
+        "It is important to visit the official website (link found below) for detailed information on how to apply for this scholarship."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 13 January 2027.",
+        "This entry was collected automatically from scholars4dev.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.scholars4dev.com/lse-phd-studentships/"
+    ],
+    "lastVerified": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "discoveredAt": "2026-12-01",
+    "origin": "discovered"
+  },
+  {
     "id": "kaist-international-scholarship",
     "title": "KAIST International Student Scholarship",
     "provider": "Korea Advanced Institute of Science and Technology (KAIST)",
@@ -3551,7 +3620,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -3630,7 +3699,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -3714,7 +3783,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -3797,7 +3866,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -4033,7 +4102,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -4252,6 +4321,79 @@
     "lastVerified": "2026-11-25",
     "lastChecked": "2026-11-25",
     "discoveredAt": "2026-11-25",
+    "origin": "discovered"
+  },
+  {
+    "id": "international-capital-market-association-icma-scholarship-programme-fo",
+    "title": "International Capital Market Association (ICMA) Scholarship Programme for young professionals",
+    "provider": "icmagroup.org",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "All scholarship courses are studied online over 12 months in a mix of self-study and virtual classroom formats, some of which include online exams",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-15",
+    "deadlineText": "Application deadline: 15 January 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme to 15 individuals between the ages of 19-30 from Africa, Asia Pacific and Latin America. This programme was established in 2021 to support junior or early-career market professionals who are unable to pursue a financial qualification due to their economic circumstances as part of ICMA’s mission to raise standards and support inclusion in financial markets.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme to 15 individuals between the ages of 19-30 from Africa, Asia Pacific and Latin America. This programme was established in 2021 to support junior or early-career market professionals who are unable to pursue a financial qualification due to their economic circumstances as part of ICMA’s mission to raise standards and support inclusion in financial markets.",
+      "whoCanApply": [
+        "Open to all citizens of:",
+        "Africa",
+        "Asia Pacific",
+        "Latin America",
+        "Candidates must be between 19 and 30 years old at time of application",
+        "Good level of education (not necessarily a university degree).",
+        "To start the process potential students must submit ALL of the following:"
+      ],
+      "benefits": [
+        "All scholarship courses are studied online over 12 months in a mix of self-study and virtual classroom formats, some of which include online exams. The ICMA Scholarship Programme will fully cover the course and examination fees for the relevant Diploma."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (icmagroup.org)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 15 January 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": "Candidates must meet the eligibility criteria A panel of ICMA staff will shortlist and make the final selection Selection is based on a number of factors, including academic merit, evidence of interest in financial markets, financial need, among others.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+      "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/"
+    ],
+    "lastVerified": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "discoveredAt": "2026-12-01",
     "origin": "discovered"
   },
   {
@@ -4859,7 +5001,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -4946,8 +5088,8 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-01",
+    "checkStatus": "unreachable"
   },
   {
     "id": "icipe-arppis-daad-phd-scholarships",
@@ -5033,7 +5175,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -5179,7 +5321,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -5259,6 +5401,88 @@
     "lastVerified": "2026-11-21",
     "lastChecked": "2026-11-21",
     "discoveredAt": "2026-11-21",
+    "origin": "discovered"
+  },
+  {
+    "id": "air-force-science-technology-fellowship-program-af-step",
+    "title": "Air Force Science & Technology Fellowship Program (AF STEP)",
+    "provider": "nationalacademies.org",
+    "country": "USA",
+    "countries": [
+      "USA"
+    ],
+    "level": [
+      "postdoc"
+    ],
+    "fields": [
+      "engineering",
+      "education",
+      "environment"
+    ],
+    "fundingType": "partial",
+    "covers": "The AF STFP offers a competitive financial package and professional support to enable researchers to concentrate on their proposed research activities",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-01",
+    "deadlineText": "Application deadline: 01 February 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.nationalacademies.org/programs/PGA-FP-18-P-27/application-process?utm_source=chatgpt.com",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "The Air Force Science & Technology Fellowship Program (AF STFP) offers an exceptional opportunity for postdoctoral researchers and experienced scientists to advance scientific discovery, contribute to cutting-edge technological innovation, and collaborate with leading researchers within the United States Air Force and Space Force research institutions. The programme provides nationally competitive fellowship awards to outstanding scientists who wish to undertake collaborative research with scientists and engineers working across several prestigious US defense research institutions.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Air Force Science & Technology Fellowship Program (AF STFP) offers an exceptional opportunity for postdoctoral researchers and experienced scientists to advance scientific discovery, contribute to cutting-edge technological innovation, and collaborate with leading researchers within the United States Air Force and Space Force research institutions. The programme provides nationally competitive fellowship awards to outstanding scientists who wish to undertake collaborative research with scientists and engineers working across several prestigious US defense research institutions.",
+      "whoCanApply": [
+        "Applicants must ensure that every required component of their application is submitted before the deadline.",
+        "The AF STFP is intended for highly qualified researchers with advanced academic qualifications and substantial research potential.",
+        "The programme offers awards at two principal career levels: postdoctoral researchers and senior researchers.",
+        "Applicants must have obtained one of the following doctoral qualifications before beginning their fellowship tenure:",
+        "Doctor of Philosophy (Ph.D.).",
+        "Doctor of Science (Sc.D.).",
+        "Doctor of Medicine (M.D.)."
+      ],
+      "benefits": [
+        "The AF STFP offers a competitive financial package and professional support to enable researchers to concentrate on their proposed research activities.",
+        "The fellowship benefits include the following.",
+        "The timeline varies depending on the sponsoring agency and laboratory.",
+        "Some award decisions may be made shortly after the review concludes, while others may take longer because of funding decisions and institutional requirements.",
+        "The Office of Fellowships aims to communicate award offers as early as possible.",
+        "Applicants will be contacted by the Office of Fellowships if an award is offered."
+      ],
+      "howToApply": [
+        "Applications are submitted through the InfoRAP online application system, which serves as the application portal for the AF STFP and the National Research Council Research Associateship Programs.",
+        "Prospective applicants should follow the programme’s application procedure carefully.",
+        "Yes, but the applicable waiting period depends on the outcome of the previous application.",
+        "Applicants who were recommended for an award but did not receive one because of funding limitations or other restrictions may reapply at any time.",
+        "Applicants who did not pass the review must wait one year before reapplying.",
+        "Applicants who need to reapply are encouraged to examine reviewer feedback and strengthen their applications.",
+        "Yes. Previous AF STFP Fellows may apply for another award if at least two years will have elapsed between the termination of their first fellowship and the proposed start of their second fellowship."
+      ],
+      "documents": [],
+      "selection": "Before an application proceeds to the National Academies’ expert panel review, the proposed research adviser examines the applicant’s submission. The assessment approach takes into account the applicant’s career stage. The importance of the proposed research to the laboratory’s mission.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 01 February 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.nationalacademies.org/programs/PGA-FP-18-P-27/application-process?utm_source=chatgpt.com",
+      "https://opportunitiesforyouth.org/2026/12/01/air-force-science-technology-fellowship-program-af-step-2027-earn-a-95000-annual-stipend-through-postdoctoral-and-senior-research-opportunities-in-the-united-states/"
+    ],
+    "lastVerified": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "discoveredAt": "2026-12-01",
     "origin": "discovered"
   },
   {
@@ -5504,7 +5728,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -5590,7 +5814,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -5831,7 +6055,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -5989,7 +6213,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -6281,7 +6505,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -6365,7 +6589,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -6515,7 +6739,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -6602,8 +6826,81 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
+  },
+  {
+    "id": "taiwanicdf-s-international-higher-education-undergraduate-graduate-and",
+    "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program for study in Taiwan",
+    "provider": "icdf.org.tw",
+    "country": "Taiwan",
+    "countries": [
+      "Taiwan"
+    ],
+    "level": [
+      "bachelor",
+      "phd"
+    ],
+    "fields": [
+      "education"
+    ],
+    "fundingType": "full",
+    "covers": "The TaiwanICDF scholarship helps cover major costs while you study",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-03-15",
+    "deadlineText": "Application deadline: 15 March 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://www.icdf.org.tw/wSite/ct?xItem=69338&ctNode=31566&mp=2",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 TaiwanICDF’s International Higher Education Scholarships. The TaiwanICDF collaborates with leading universities in Taiwan to offer scholarships for a wide range of English-taught programs. These fully funded opportunities cover tuition, living expenses, and other essential costs, enabling international students to pursue advanced studies in Taiwan with comprehensive support. The programs are thoughtfully designed to address the real development needs of the partner countries. All program is conducted in English, empowering recipients to strengthen their global communication abilities and expand their professional horizons.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 TaiwanICDF’s International Higher Education Scholarships. The TaiwanICDF collaborates with leading universities in Taiwan to offer scholarships for a wide range of English-taught programs. These fully funded opportunities cover tuition, living expenses, and other essential costs, enabling international students to pursue advanced studies in Taiwan with comprehensive support. The programs are thoughtfully designed to address the real development needs of the partner countries. All program is conducted in English, empowering recipients to strengthen their global communication abilities and expand their professional horizons.",
+      "whoCanApply": [
+        "Côte d’Ivoire · Djibouti · Eswatini * · Ethiopia · Kenya · Senegal · South Africa · Somaliland · Tanzania · Uganda",
+        "Check that you are a national of a country on the official eligible-country list.",
+        "Make sure you meet both the TaiwanICDF rules and your chosen university’s admission requirements.",
+        "Choose a program included in the 2027 TaiwanICDF program list.",
+        "If you want to apply for a bachelor’s degree, check the additional country restrictions.",
+        "Prepare genuine documents and meet the visa, health and enrollment requirements"
+      ],
+      "benefits": [
+        "The TaiwanICDF scholarship helps cover major costs while you study. Your award documents explain which tuition and university fees, accommodation, insurance, flights and monthly living allowances are included.",
+        "Tuition and approved fees: Support for eligible tuition and compulsory university fees.",
+        "Living allowance: A monthly stipend according to the awarded degree level and approved terms.",
+        "Accommodation: Accommodation arranged or designated by the host university for the recipient.",
+        "Insurance: Coverage under the approved student insurance arrangements.",
+        "Air travel: Eligible international airfare according to the scholarship rules."
+      ],
+      "howToApply": [
+        "You must apply to TaiwanICDF and to your chosen university. The two applications are separate, and their deadlines may differ. The chart below shows how both tracks come together."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 March 2027.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.icdf.org.tw/wSite/ct?xItem=69338&ctNode=31566&mp=2",
+      "https://www.opportunitiesforafricans.com/taiwanicdfs-international-higher-education-undergraduate-graduate-and-phd-scholarship-program-2027/"
+    ],
+    "lastVerified": "2026-12-01",
+    "lastChecked": "2026-12-01",
+    "discoveredAt": "2026-12-01",
+    "origin": "discovered"
   },
   {
     "id": "chinese-government-scholarship",
@@ -6684,7 +6981,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -6827,7 +7124,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -6913,7 +7210,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -6995,7 +7292,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7083,7 +7380,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7176,7 +7473,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -7266,7 +7563,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7351,7 +7648,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7433,7 +7730,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7588,7 +7885,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7677,7 +7974,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -7762,7 +8059,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -7849,7 +8146,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -7937,7 +8234,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -8016,7 +8313,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -8098,7 +8395,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -8187,7 +8484,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -8275,7 +8572,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "unreachable"
   },
   {
@@ -8360,7 +8657,168 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
+    "checkStatus": "reachable"
+  },
+  {
+    "id": "swiss-government-excellence-scholarships",
+    "title": "Swiss Government Excellence Scholarships",
+    "provider": "Swiss Confederation / Federal Commission for Scholarships for Foreign Students",
+    "country": "Switzerland",
+    "countries": [
+      "Switzerland"
+    ],
+    "level": [
+      "phd",
+      "postdoc"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "Monthly CHF 2,450 research stipend plus insurance/support benefits under country rules.",
+    "eligibility": {
+      "ethiopiansEligible": true,
+      "englishTest": "recommended",
+      "workYearsMin": 0,
+      "ageLimit": 35,
+      "nationalities": [
+        "ET"
+      ]
+    },
+    "deadline": "2027-11-30",
+    "deadlineConfirmed": false,
+    "deadlineText": "Applications opened 20 Aug 2026; Ethiopia-specific deadline should be confirmed in GO ESKAS or with the Swiss Embassy.",
+    "url": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+    "source": "web-research",
+    "tags": [
+      "fully-funded",
+      "estimated-deadline"
+    ],
+    "description": "Swiss Government Excellence Scholarships support early-career researchers from abroad who already hold a master’s degree. The official Swiss page says the programme is open to applicants from 183 countries and lists research scholarships at Swiss universities, universities of applied sciences and ETH-domain institutes. Applicants need a Swiss academic supervisor before applying. The scholarship is highly competitive and research-focused rather than a general taught master’s grant. Art scholarships are limited to certain countries, so Ethiopian applicants should focus on research routes unless the country page says otherwise.",
+    "status": "open",
+    "details": {
+      "overview": "Swiss Government Excellence Scholarships support early-career researchers from abroad who already hold a master’s degree. The official Swiss page says the programme is open to applicants from 183 countries and lists research scholarships at Swiss universities, universities of applied sciences and ETH-domain institutes. Applicants need a Swiss academic supervisor before applying. The scholarship is highly competitive and research-focused rather than a general taught master’s grant. Art scholarships are limited to certain countries, so Ethiopian applicants should focus on research routes unless the country page says otherwise.",
+      "whoCanApply": [
+        "Ethiopian early-career researchers if Ethiopia is included in the country call",
+        "Applicants with a master’s degree or equivalent before the scholarship starts",
+        "Applicants with a confirmed Swiss academic supervisor",
+        "Applicants normally not older than 35 for research scholarships"
+      ],
+      "benefits": [
+        "CHF 2,450 per month for research scholarship holders under the official overview",
+        "Swiss host-institution research environment",
+        "Health insurance or allowance depending on country rules",
+        "Possible flight allowance at the end of the scholarship for non-European grantees where applicable"
+      ],
+      "howToApply": [
+        "Read the Ethiopia country package in the official Swiss portal",
+        "Secure a supervisor at an eligible Swiss institution",
+        "Prepare a research proposal and supervisor support letter",
+        "Submit the complete dossier through the Swiss representation or GO ESKAS process by the country deadline"
+      ],
+      "documents": [
+        "Research proposal",
+        "Supervisor confirmation letter",
+        "CV",
+        "Master’s degree and transcripts",
+        "Recommendation letters",
+        "Medical certificate and passport copies if required"
+      ],
+      "selection": "Applications go first through Swiss diplomatic channels for formal checks. The Federal Commission assesses candidate profile, research quality and future cooperation potential. Awards are announced by the end of May at the latest.",
+      "ethiopiaTips": [
+        "Contact the Swiss Embassy in Addis Ababa or use GO ESKAS for Ethiopia-specific forms",
+        "Start supervisor outreach months before the deadline",
+        "Make the Ethiopia-Switzerland research cooperation value explicit",
+        "Beware of fake paid agents; official Swiss scholarship applications are free"
+      ],
+      "applicationOpens": "20 August 2026 for the 2027-2028 academic year"
+    },
+    "sources": [
+      "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+      "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
+    ],
+    "lastVerified": "2026-10-07",
+    "lastChecked": "2026-12-01",
+    "checkStatus": "reachable"
+  },
+  {
+    "id": "eth-zurich-excellence-scholarship",
+    "title": "ETH Zurich Excellence Scholarship & Opportunity Programme",
+    "provider": "ETH Zurich",
+    "country": "Switzerland",
+    "countries": [
+      "Switzerland"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "CHF 13,500 per semester stipend plus tuition fee waiver for the regular master’s duration.",
+    "eligibility": {
+      "ethiopiansEligible": true,
+      "englishTest": "required",
+      "workYearsMin": 0,
+      "nationalities": [
+        "ET"
+      ]
+    },
+    "deadline": "2027-11-30",
+    "deadlineConfirmed": false,
+    "deadlineText": "Official application window for 2027 entry is 1-30 Nov 2026.",
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "source": "web-research",
+    "tags": [
+      "fully-funded",
+      "estimated-deadline"
+    ],
+    "description": "ETH Zurich’s Excellence Scholarship & Opportunity Programme supports outstanding applicants starting an ETH master’s degree. The official page states that applicants should be in the top 10 percent of their bachelor’s programme. Ethiopians are eligible because the scholarship is open to excellent international master’s applicants who meet programme admission requirements. The award combines a substantial semester stipend with a tuition fee waiver. Selection may include a phone or video interview in February.",
+    "status": "open",
+    "details": {
+      "overview": "ETH Zurich’s Excellence Scholarship & Opportunity Programme supports outstanding applicants starting an ETH master’s degree. The official page states that applicants should be in the top 10 percent of their bachelor’s programme. Ethiopians are eligible because the scholarship is open to excellent international master’s applicants who meet programme admission requirements. The award combines a substantial semester stipend with a tuition fee waiver. Selection may include a phone or video interview in February.",
+      "whoCanApply": [
+        "Applicants to an ETH Zurich master’s programme, including Ethiopian citizens",
+        "Students with very strong bachelor’s results, roughly top 10 percent or grade A",
+        "Applicants not already enrolled in an ETH master’s and not already holding a master’s degree",
+        "Applicants reachable for possible February interview"
+      ],
+      "benefits": [
+        "CHF 13,500 per semester stipend for living and study costs",
+        "Tuition fee waiver",
+        "Funding for the regular duration of the master’s programme, usually three or four semesters",
+        "Access to ETH Zurich academic networks"
+      ],
+      "howToApply": [
+        "Apply for an ETH Zurich master’s programme during the ESOP window",
+        "Upload the ESOP application documents in eApply",
+        "Submit a pre-proposal for the master’s thesis where required",
+        "Ensure referees submit references before the deadline"
+      ],
+      "documents": [
+        "Master’s application documents",
+        "ESOP motivation letter",
+        "CV",
+        "Bachelor’s transcripts showing excellent results",
+        "Master’s thesis pre-proposal",
+        "Two reference letters"
+      ],
+      "selection": "ETH departments and scholarship committees assess academic excellence, motivation and the thesis pre-proposal. Shortlisted applicants may be interviewed by phone or video in February. Awards are confirmed before the autumn start.",
+      "ethiopiaTips": [
+        "Ask your university to provide class-rank evidence if available",
+        "Write a technically strong thesis pre-proposal linked to ETH faculty strengths",
+        "Check whether your Ethiopian bachelor’s is recognised for the target ETH master’s",
+        "Prepare English or German language evidence according to the programme page"
+      ],
+      "applicationOpens": "1 November 2026 for 2027 entry"
+    },
+    "sources": [
+      "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
+    ],
+    "lastVerified": "2026-10-07",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -8440,7 +8898,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   },
   {
@@ -8524,7 +8982,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-01",
     "checkStatus": "reachable"
   }
 ]
