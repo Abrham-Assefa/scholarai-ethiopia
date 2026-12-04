@@ -1251,7 +1251,7 @@
       "auto-collected"
     ],
     "description": "Are you an ambitious graduate from an eligible developing country looking to pursue a master’s degree in the United States but concerned about the cost of international education? The Asian Development Bank–Japan Scholarship Program (ADB-JSP) at the East-West Center, University of Hawaiʻi at Mānoa, offers an opportunity for eligible students to undertake postgraduate studies with financial support for tuition, living expenses and other essential educational costs.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Are you an ambitious graduate from an eligible developing country looking to pursue a master’s degree in the United States but concerned about the cost of international education? The Asian Development Bank–Japan Scholarship Program (ADB-JSP) at the East-West Center, University of Hawaiʻi at Mānoa, offers an opportunity for eligible students to undertake postgraduate studies with financial support for tuition, living expenses and other essential educational costs.",
@@ -1321,7 +1321,7 @@
       "auto-collected"
     ],
     "description": "The Harvard Kennedy School Equity Fellowship 2027 offers eligible students an opportunity to receive financial support toward a master’s degree at Harvard Kennedy School (HKS), Harvard University, in Cambridge, Massachusetts, United States. Administered by the Center for Public Leadership (CPL), the fellowship supports students who demonstrate leadership promise and a commitment to reducing disparities affecting underserved communities.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "The Harvard Kennedy School Equity Fellowship 2027 offers eligible students an opportunity to receive financial support toward a master’s degree at Harvard Kennedy School (HKS), Harvard University, in Cambridge, Massachusetts, United States. Administered by the Center for Public Leadership (CPL), the fellowship supports students who demonstrate leadership promise and a commitment to reducing disparities affecting underserved communities.",
@@ -1405,7 +1405,7 @@
       "auto-collected"
     ],
     "description": "Science, engineering and technology are among the best-funded fields for international students. Science faculties and technical universities offer their own scholarships to attract the strongest students, and governments and foundations fund PhD and research fellowships in these fields, many of them for researchers from developing countries. scholars4dev.com lists the top science, engineering and technology scholarships for international students below. KU Leuven’s Faculty of Science and its alumni association give Science@Leuven Scholarships to talented international students in the faculty’s English-taught Master’s programmes.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Science, engineering and technology are among the best-funded fields for international students. Science faculties and technical universities offer their own scholarships to attract the strongest students, and governments and foundations fund PhD and research fellowships in these fields, many of them for researchers from developing countries. scholars4dev.com lists the top science, engineering and technology scholarships for international students below. KU Leuven’s Faculty of Science and its alumni association give Science@Leuven Scholarships to talented international students in the faculty’s English-taught Master’s programmes.",
@@ -1468,7 +1468,7 @@
       "auto-collected"
     ],
     "description": "The E5 Doctoral Training Partnership (E5 DTP) PhD Studentships 2027 at the University of Edinburgh offer prospective doctoral researchers an opportunity to pursue PhD research through a structured doctoral training programme covering Earth, environmental, and ecological sciences. Applications for the 2027 entry cycle are now open, and interested candidates can explore a range of supervisor-led PhD research projects before submitting their applications. The E5 DTP provides a framework for doctoral training that brings together research supervision, academic development, and a supportive research community.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "The E5 Doctoral Training Partnership (E5 DTP) PhD Studentships 2027 at the University of Edinburgh offer prospective doctoral researchers an opportunity to pursue PhD research through a structured doctoral training programme covering Earth, environmental, and ecological sciences. Applications for the 2027 entry cycle are now open, and interested candidates can explore a range of supervisor-led PhD research projects before submitting their applications. The E5 DTP provides a framework for doctoral training that brings together research supervision, academic development, and a supportive research community.",
@@ -2045,7 +2045,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -2189,6 +2189,75 @@
     "lastVerified": "2026-11-21",
     "lastChecked": "2026-11-21",
     "discoveredAt": "2026-11-21",
+    "origin": "discovered"
+  },
+  {
+    "id": "astrazeneca-young-health-programme-afs-youth-assembly-scholarships-for",
+    "title": "AstraZeneca Young Health Programme AFS Youth Assembly Scholarships for young Leaders worldwide",
+    "provider": "youthassembly.org",
+    "country": "Switzerland",
+    "countries": [
+      "Switzerland"
+    ],
+    "level": [
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "health"
+    ],
+    "fundingType": "full",
+    "covers": "Fully funded",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2026-12-15",
+    "deadlineText": "Application deadline: 15 December 2026 (published on opportunitiesforafricans.com)",
+    "url": "https://www.youthassembly.org/scholarships/astrazeneca-2027",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leaders aged 18-35* around the world who are advocating for meaningful change to advance health equity, health systems resilience or climate and nature action. The AFS Youth Assembly is a global platform that cultivates an international network of young leaders and changemakers through exchange, education, action and impact. The AFS Youth Assembly brings together the world’s foremost young leaders and changemakers.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leaders aged 18-35* around the world who are advocating for meaningful change to advance health equity, health systems resilience or climate and nature action. The AFS Youth Assembly is a global platform that cultivates an international network of young leaders and changemakers through exchange, education, action and impact. The AFS Youth Assembly brings together the world’s foremost young leaders and changemakers.",
+      "whoCanApply": [
+        "Candidates must meet all of the requirements below to be considered eligible for this scholarship:",
+        "Ideal candidates are actively working, studying, or researching in the areas of Health equity, Health systems resilience and Climate and nature action",
+        "Have never attended the AFS Youth Assembly before",
+        "Be between 18 – 35 years old* at the time of program start date",
+        "Be able to actively participate in program sessions conducted in English",
+        "The program welcome candidates from any country around the world. All applicants must have the ability to secure a travel visa and travel to the United States (this is an in-person event)."
+      ],
+      "benefits": [],
+      "howToApply": [
+        "Read the full call on the official page (youthassembly.org)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 15 December 2026",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 December 2026.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.youthassembly.org/scholarships/astrazeneca-2027",
+      "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/"
+    ],
+    "lastVerified": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "discoveredAt": "2026-12-04",
     "origin": "discovered"
   },
   {
@@ -2418,9 +2487,9 @@
       "https://www.daad-ghana.org/en/2024/10/04/in-country-in-region-scholarship-programme-2025-26/",
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
-    "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-01",
-    "checkStatus": "unreachable"
+    "lastVerified": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "checkStatus": "reachable"
   },
   {
     "id": "nanyang-president-s-graduate-scholarship-npgs-at-ntu-singapore",
@@ -2484,6 +2553,77 @@
     "lastVerified": "2026-11-23",
     "lastChecked": "2026-11-23",
     "discoveredAt": "2026-11-23",
+    "origin": "discovered"
+  },
+  {
+    "id": "nlng-undergraduate-scholarship-award-for-young-nigerian-students",
+    "title": "NLNG Undergraduate Scholarship Award for young Nigerian students",
+    "provider": "nlngscholarships.smapply.io",
+    "country": "Nigeria",
+    "countries": [
+      "Nigeria"
+    ],
+    "level": [
+      "bachelor"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "Fully funded",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2026-12-31",
+    "deadlineText": "Application deadline: 31 December 2026 (published on opportunitiesforafricans.com)",
+    "url": "https://nlngscholarships.smapply.io/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2026/2027 NLNG Undergraduate Scholarship Award. NLNG invites applications from eligible first-year undergraduates in the 2026/2027 academic session for the 2026 NLNG Undergraduate Scholarship Scheme (UGSS). The UGSS aims to support exceptional students at Nigerian universities to excel academically and contribute to the nation’s advancement. Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2026/2027 NLNG Undergraduate Scholarship Award. NLNG invites applications from eligible first-year undergraduates in the 2026/2027 academic session for the 2026 NLNG Undergraduate Scholarship Scheme (UGSS). The UGSS aims to support exceptional students at Nigerian universities to excel academically and contribute to the nation’s advancement. Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
+      "whoCanApply": [
+        "Be a citizen of the Federal Republic of Nigeria and reside in Nigeria.",
+        "Be a full-time first year undergraduate in the 2026/2027 academic session at a federal ог state-owned university in Nigeria.",
+        "Have obtained at least five O-Level credits, including Mathematics and English Language, in one sitting WASSCE/NECO (SSCE).",
+        "Have scored at least 200 in the 2026 JAMB Unified Tertiary Matriculation Examination (UTME).",
+        "Be aged between 16 and 25 years at the time of application.",
+        "Not be a beneficiary of any other scholarship, bursary, or grant from any organisation.",
+        "Not be a spouse, child, ward, or direct relation of an NLNG staff."
+      ],
+      "benefits": [],
+      "howToApply": [
+        "Apply online at https://nlngscholarships.smapply.io/prog/ugss and complete the application form.",
+        "Upload a recent passport photo without glasses against a white background and the required documents: WASSCE/NECO (SSCE) and JAMB UTME results, JAMB Admission Letter, LGA Certification of Origin, and Birth Certificate.",
+        "Eligible applicants will be invited for an online proctored selection test. Only shortlisted candidates will be contacted.",
+        "Qualified candidates will be required to submit additional mandatory documents after the test.",
+        "Scholarships will be awarded only to candidates who satisfy all eligibility criteria and selection requirements for the UGSS."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 31 December 2026.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://nlngscholarships.smapply.io/",
+      "https://www.opportunitiesforafricans.com/nlng-undergraduate-scholarship-award-2026-2027-for-young-nigerian-students/"
+    ],
+    "lastVerified": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "discoveredAt": "2026-12-04",
     "origin": "discovered"
   },
   {
@@ -2565,7 +2705,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -2653,7 +2793,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -2735,7 +2875,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -3041,7 +3181,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "unreachable"
   },
   {
@@ -3401,6 +3541,71 @@
     "origin": "discovered"
   },
   {
+    "id": "u-s-department-of-state-global-undergraduate-exchange-program-global-u",
+    "title": "U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) for Study in the United States",
+    "provider": "worldlearning.org",
+    "country": "USA",
+    "countries": [
+      "USA"
+    ],
+    "level": [
+      "bachelor"
+    ],
+    "fields": [
+      "education"
+    ],
+    "fundingType": "full",
+    "covers": "Fully funded",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "recommended"
+    },
+    "deadline": "2027-01-11",
+    "deadlineText": "Application deadline: 11 January 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department of State, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergraduate student leaders from over 50 countries and other areas to the United States. They participate in a one-semester, non-degree exchange at U.S. higher education institutions to enhance students’ academic knowledge and professional skills and learn about U.S. values and perspectives.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department of State, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergraduate student leaders from over 50 countries and other areas to the United States. They participate in a one-semester, non-degree exchange at U.S. higher education institutions to enhance students’ academic knowledge and professional skills and learn about U.S. values and perspectives.",
+      "whoCanApply": [
+        "Eligible undergraduate students from participating countries/areas are encouraged to apply for the Global UGRAD Program, a unique opportunity to complete a one-semester academic exchange at a U.S. institution of higher education"
+      ],
+      "benefits": [],
+      "howToApply": [
+        "Read the full call on the official page (worldlearning.org)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 11 January 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 11 January 2027.",
+        "Book IELTS/TOEFL in Addis Ababa early — test dates fill up weeks ahead.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.worldlearning.org/program/global-undergraduate-exchange-program/",
+      "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/"
+    ],
+    "lastVerified": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "discoveredAt": "2026-12-04",
+    "origin": "discovered"
+  },
+  {
     "id": "lse-mphil-phd-demography-social-formal-28",
     "title": "LSE MPhil/PhD Demography (Social/Formal) /28",
     "provider": "lse.ac.uk",
@@ -3620,7 +3825,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -3699,7 +3904,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -3783,7 +3988,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -3866,7 +4071,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "unreachable"
   },
   {
@@ -4102,7 +4307,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -4397,6 +4602,89 @@
     "origin": "discovered"
   },
   {
+    "id": "fully-funded-ghent-university-doctoral-scholarships-for-global-south-s",
+    "title": "Fully Funded Ghent University Doctoral Scholarships for Global South Students in Belgium",
+    "provider": "ugent.be",
+    "country": "Belgium",
+    "countries": [
+      "Belgium"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "The Ghent University BOF Doctoral Scholarships provide a total doctoral research period of 48 months, equivalent to four years",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-15",
+    "deadlineText": "Application deadline: 15 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.ugent.be/nl/onderzoek/financiering/bof/dos/application.doc",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportunity is designed to support promising doctoral researchers from eligible developing countries who wish to pursue international research collaborations and obtain a PhD degree through a unique partnership between Ghent University and a university or research institution in their home country. Through this doctoral scholarship initiative, Ghent University awards 15 PhD sandwich scholarships annually to outstanding candidates from selected Global South countries.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportunity is designed to support promising doctoral researchers from eligible developing countries who wish to pursue international research collaborations and obtain a PhD degree through a unique partnership between Ghent University and a university or research institution in their home country. Through this doctoral scholarship initiative, Ghent University awards 15 PhD sandwich scholarships annually to outstanding candidates from selected Global South countries.",
+      "whoCanApply": [
+        "Candidates must start and end their doctoral research with a research stay at Ghent University.",
+        "Each research stay at Ghent University must last between 3 and 12 months.",
+        "The first research stay at Ghent University must begin between 1 October 2027 and 28 February 2028.",
+        "At least 24 months of locally funded doctoral research in the Global South must take place between the first and final research stays at Ghent University.",
+        "This arrangement ensures that candidates receive academic guidance and research support from both institutions throughout their doctoral studies.",
+        "One of the advantages of the Ghent University BOF Doctoral Scholarships is that applicants are not restricted to a specific academic discipline.",
+        "The university welcomes doctoral research proposals from different fields."
+      ],
+      "benefits": [
+        "The Ghent University BOF Doctoral Scholarships provide a total doctoral research period of 48 months, equivalent to four years.",
+        "However, the funding is divided between Ghent University and the partner institution in the Global South.",
+        "Ghent University provides doctoral scholarship funding for a total of 24 months.",
+        "During this period, successful candidates conduct part of their doctoral research at the university in Belgium.",
+        "They benefit from access to the university’s academic environment, research expertise, and facilities while working under the supervision of their Ghent University promoter.",
+        "The research stay in Belgium is divided into two periods under the program’s mandatory mobility arrangement.",
+        "The remaining 24 months of doctoral research must be funded by a partner university or research center in an eligible Global South country."
+      ],
+      "howToApply": [
+        "The application process requires applicants to establish academic partnerships and prepare several supporting documents before submitting the official application.",
+        "Unlike some doctoral scholarships that allow candidates to apply independently, this program requires collaboration between the candidate and supervisors from both institutions.",
+        "The following steps explain how to prepare an application."
+      ],
+      "documents": [
+        "The scholarship aims to identify and support promising researchers from selected Global South countries who demonstrate the potential to contribute to academic research and development.",
+        "By providing funding for part of their doctoral studies in Belgium, Ghent University helps these researchers gain international research experience and access academic resources that may strengthen their future careers.",
+        "Applicants must complete the official application form in English.",
+        "In addition to the application form, the Ghent University supervisor must submit two additional documents before the application deadline.",
+        "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fresearchtips.ugent.be%2Fmedia%2Fuploads%2Fethische_vragenlijst_bof_iof_2026-08-25.docx%26wdOrigin=BROWSELINK",
+        "Applicants should review the following official resources before preparing their applications."
+      ],
+      "selection": "Applications for the Ghent University BOF Doctoral Scholarships will undergo an evaluation and selection process. The university will assess submitted applications to identify candidates whose academic profiles and research proposals meet the objectives and requirements of the scholarship. The program seeks promising doctoral researchers capable of undertaking high-quality research and contributing to international academic collaboration.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 January 2027.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.ugent.be/nl/onderzoek/financiering/bof/dos/application.doc",
+      "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/"
+    ],
+    "lastVerified": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "discoveredAt": "2026-12-04",
+    "origin": "discovered"
+  },
+  {
     "id": "center-for-effective-global-action-cega-visiting-fellowship-for-africa",
     "title": "Center for Effective Global Action (CEGA) Visiting Fellowship for African researchers",
     "provider": "cega.submittable.com",
@@ -4598,6 +4886,72 @@
     "lastVerified": "2026-11-15",
     "lastChecked": "2026-11-15",
     "discoveredAt": "2026-11-15",
+    "origin": "discovered"
+  },
+  {
+    "id": "bocconi-university-phd-fellowships-for-international-students",
+    "title": "Bocconi University PhD Fellowships for International Students",
+    "provider": "unibocconi.it",
+    "country": "Italy",
+    "countries": [
+      "Italy"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "business",
+      "law"
+    ],
+    "fundingType": "partial",
+    "covers": "The fellowship pays €27,000 gross a year (subject to Italian social security contributions), and fellowship holders are exempt from tuition fees",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-18",
+    "deadlineText": "Application deadline: 18 January 2027 (published on scholars4dev.com)",
+    "url": "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Bocconi University in Milan offers 59 PhD fellowships in its 43rd PhD cycle (academic year 2027-28). The call is open to candidates of any citizenship, and fellowship holders do not pay tuition fees. Applying is free. The fellowship pays €27,000 gross a year (subject to Italian social security contributions), and fellowship holders are exempt from tuition fees. It lasts four years, or three years for Legal Studies. Some programmes can extend it by 6 or 12 months. All PhD students pay a regional tax of €190 a year.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Bocconi University in Milan offers 59 PhD fellowships in its 43rd PhD cycle (academic year 2027-28). The call is open to candidates of any citizenship, and fellowship holders do not pay tuition fees. Applying is free. The fellowship pays €27,000 gross a year (subject to Italian social security contributions), and fellowship holders are exempt from tuition fees. It lasts four years, or three years for Legal Studies. Some programmes can extend it by 6 or 12 months. All PhD students pay a regional tax of €190 a year.",
+      "whoCanApply": [
+        "Applicants must have completed, or be completing, a Master’s-level degree (an Italian second-level degree or an equivalent foreign degree, such as EQF level 7) and have English at B2 level or above. Final-year students must be awarded their degree by 31 October 2027."
+      ],
+      "benefits": [
+        "The fellowship pays €27,000 gross a year (subject to Italian social security contributions), and fellowship holders are exempt from tuition fees. It lasts four years, or three years for Legal Studies. Some programmes can extend it by 6 or 12 months. All PhD students pay a regional tax of €190 a year."
+      ],
+      "howToApply": [
+        "Results for all programmes are sent by email by 15 March 2027.",
+        "It is important to visit the official website (link found below) for detailed information on how to apply for this scholarship."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 18 January 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks.",
+        "This entry was collected automatically from scholars4dev.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.unibocconi.it/en/programs/phd/admission-phd-programs/preparing-apply",
+      "https://www.scholars4dev.com/bocconi-university-phd-fellowships/"
+    ],
+    "lastVerified": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "discoveredAt": "2026-12-04",
     "origin": "discovered"
   },
   {
@@ -5001,7 +5355,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -5088,8 +5442,8 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-04",
+    "checkStatus": "reachable"
   },
   {
     "id": "icipe-arppis-daad-phd-scholarships",
@@ -5175,7 +5529,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -5321,7 +5675,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -5728,7 +6082,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -5814,7 +6168,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -6055,7 +6409,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -6213,7 +6567,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -6505,7 +6859,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -6589,7 +6943,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -6739,7 +7093,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -6826,7 +7180,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "unreachable"
   },
   {
@@ -6981,7 +7335,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "unreachable"
   },
   {
@@ -7124,7 +7478,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7210,7 +7564,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7292,7 +7646,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7380,7 +7734,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7473,7 +7827,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "unreachable"
   },
   {
@@ -7563,7 +7917,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7648,7 +8002,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7730,7 +8084,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7885,7 +8239,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -7974,7 +8328,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8059,8 +8413,8 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-04",
+    "checkStatus": "reachable"
   },
   {
     "id": "koica-scholarship-program",
@@ -8146,7 +8500,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "unreachable"
   },
   {
@@ -8234,7 +8588,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8313,7 +8667,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8395,7 +8749,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8484,7 +8838,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8572,8 +8926,8 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-04",
+    "checkStatus": "reachable"
   },
   {
     "id": "ashesi-university-mcf-scholars",
@@ -8657,7 +9011,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8739,7 +9093,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8818,7 +9172,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8898,7 +9252,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   },
   {
@@ -8982,7 +9336,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-01",
+    "lastChecked": "2026-12-04",
     "checkStatus": "reachable"
   }
 ]
