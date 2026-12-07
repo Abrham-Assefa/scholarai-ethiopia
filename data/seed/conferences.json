@@ -797,7 +797,7 @@
     "url": "https://www.obama.org/programs/leaders",
     "ethiopiansEligible": true,
     "description": "Obama Foundation Leaders: Africa in Johannesburg + virtual (Apply Jan–Feb). Funding: Full. For: Emerging leaders.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable",
     "deadline": "2026-12-04",
     "status": "open",
@@ -868,7 +868,7 @@
     "url": "https://www.icann.org/fellowshipprogram/",
     "ethiopiansEligible": true,
     "description": "Applications are now open for the ICANN89 Policy Forum Fellowship Program 2027. The goal of the ICANN Fellowship Program is to strengthen the representation of the multistakeholder model by fostering opportunities for individuals from underserved and underrepresented communities to become active participants in the ICANN community. Fellows are exposed to the workings of the ICANN community, are assigned a mentor, and receive training across different areas of knowledge and skill building before, during, and after an ICANN Public Meeting. Travel assistance to attend the meeting is also provided.",
-    "status": "open",
+    "status": "closed",
     "details": {
       "overview": "Applications are now open for the ICANN89 Policy Forum Fellowship Program 2027. The goal of the ICANN Fellowship Program is to strengthen the representation of the multistakeholder model by fostering opportunities for individuals from underserved and underrepresented communities to become active participants in the ICANN community. Fellows are exposed to the workings of the ICANN community, are assigned a mentor, and receive training across different areas of knowledge and skill building before, during, and after an ICANN Public Meeting. Travel assistance to attend the meeting is also provided.",
       "whoCanApply": [
@@ -891,7 +891,7 @@
       "https://www.opportunitiesforafricans.com/the-internet-corporation-for-assigned-names-and-numbers-icann89-policy-forum-fellowship-program-2027/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-11",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -914,7 +914,7 @@
     "url": "https://winir.org/wys-innovation-institutions-inclusion/",
     "ethiopiansEligible": true,
     "description": "Applications are now open for the WINIR Young Scholars Pre-Conference Workshop on Innovation, Institutions & Inclusion. WINIR invite early career researchers to submit abstracts for the WINIR Young Scholars Pre-Conference Workshop on Innovation, Institutions & Inclusion: Technology & Development in the Global South that will be held in São Paulo on 31 May 2027. The workshop seeks to create a forum for emerging scholarly voices working across disciplines and jurisdictions, with particular attention to research engaging with the Global South and perspectives that remain underrepresented in mainstreams debates on technology and innovation.",
-    "status": "open",
+    "status": "closed",
     "details": {
       "overview": "Applications are now open for the WINIR Young Scholars Pre-Conference Workshop on Innovation, Institutions & Inclusion. WINIR invite early career researchers to submit abstracts for the WINIR Young Scholars Pre-Conference Workshop on Innovation, Institutions & Inclusion: Technology & Development in the Global South that will be held in São Paulo on 31 May 2027. The workshop seeks to create a forum for emerging scholarly voices working across disciplines and jurisdictions, with particular attention to research engaging with the Global South and perspectives that remain underrepresented in mainstreams debates on technology and innovation.",
       "whoCanApply": [
@@ -938,7 +938,7 @@
       "https://www.opportunitiesforafricans.com/the-winir-young-scholars-pre-conference-workshop-on-innovation-institutions-inclusion/"
     ],
     "lastVerified": "2026-11-25",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-25",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -997,7 +997,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/crossculture-programfully-funded-to-germany/"
     ],
     "lastVerified": "2026-10-21",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-10-21",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1054,7 +1054,7 @@
       "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/"
     ],
     "lastVerified": "2026-12-04",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-04",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1112,7 +1112,7 @@
       "https://opportunitiesforyouth.org/2026/10/12/iaffes-2nd-feminist-economics-school-call-for-applicationsfully-funded/"
     ],
     "lastVerified": "2026-10-17",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-10-17",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1165,7 +1165,7 @@
       "https://opportunitiesforyouth.org/2026/10/22/young-southeast-asian-leaders-initiative-professional-fellows-program-2023-call-for-applications-fully-fundedusa/"
     ],
     "lastVerified": "2026-10-23",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-10-23",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1206,7 +1206,7 @@
       "https://www.opportunitiesforafricans.com/the-friedrich-ebert-stiftung-young-leaders-programme-2027-for-young-cameroonians/"
     ],
     "lastVerified": "2026-11-05",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-05",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1258,10 +1258,11 @@
       "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
-    "dateConfirmed": false
+    "dateConfirmed": false,
+    "checkStatus": "reachable"
   },
   {
     "id": "astrazeneca-young-health-programme-afs-youth-assembly-scholarships-for",
@@ -1309,7 +1310,7 @@
       "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/"
     ],
     "lastVerified": "2026-12-01",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-01",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1350,10 +1351,53 @@
       "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
-    "dateConfirmed": true
+    "dateConfirmed": true,
+    "checkStatus": "reachable"
+  },
+  {
+    "id": "core-mh-african-migration-health-policy-dialogue-and-training-workshop",
+    "title": "CoRE-MH African Migration & Health Policy Dialogue and Training Workshop for early-career researchers",
+    "location": "Addis Ababa, Ethiopia",
+    "when": "Apply by 15 Dec 2026",
+    "startDate": null,
+    "deadline": "2026-12-15",
+    "funding": "Fully funded",
+    "fundingType": "full",
+    "audience": "Up to 36 years",
+    "age": {
+      "min": null,
+      "max": 36
+    },
+    "url": "https://mighealth-au-eu.org/call-for-applications-african-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+    "ethiopiansEligible": true,
+    "description": "Applications are now open for the 2027 African Migration & Health Policy Dialogue and Training Workshop. Following the 2025 Winter School and the 2026 Spring School, the CoRE-MH is running an African Migration & Health Policy Dialogue and Training Workshop in March 2027, organised with Uppsala University and Addis Ababa University.",
+    "status": "open",
+    "details": {
+      "overview": "Applications are now open for the 2027 African Migration & Health Policy Dialogue and Training Workshop. Following the 2025 Winter School and the 2026 Spring School, the CoRE-MH is running an African Migration & Health Policy Dialogue and Training Workshop in March 2027, organised with Uppsala University and Addis Ababa University.",
+      "whoCanApply": [],
+      "benefits": [
+        "The workshop takes place in-person at Addis Ababa University, Ethiopia, 15–19 March 2027 (arrival 14 March, departure 19 or 20 March). Around 20 early career researchers will be selected.",
+        "For successful applicants, CoRE-MH will book and cover return flights to Addis Ababa from within Africa, accommodation, travel insurance, airport transfers and all meals."
+      ],
+      "howToApply": [
+        "Applications are submitted online.",
+        "Selection will be based on academic excellence and alignment with CoRE-MH research interests, demonstrated commitment to evidence-informed policymaking or knowledge translation, potential to apply what is learned in your institution or network, and geographic, gender, disciplinary and institutional diversity.",
+        "Questions can be sent to [email protected] until 15 December 2026."
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://mighealth-au-eu.org/call-for-applications-african-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+      "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
+    "origin": "discovered",
+    "dateConfirmed": false
   },
   {
     "id": "french-african-foundation-young-leaders-program-for-young-africans",
@@ -1392,7 +1436,7 @@
       "https://www.opportunitiesforafricans.com/the-french-african-foundation-young-leaders-program-2027/"
     ],
     "lastVerified": "2026-11-19",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-19",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1439,7 +1483,7 @@
       "https://www.opportunitiesforafricans.com/the-microsoft-datacenter-academy-skilling-bootcamp-for-africans-and-emea-learners/"
     ],
     "lastVerified": "2026-11-19",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-19",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1490,7 +1534,7 @@
       "https://opportunitiesforyouth.org/2026/11/27/sara-davies-young-entrepreneurs-academy-2027-win-a-1000-business-development-bursary-expert-coaching-and-six-months-of-mentoring-in-the-uk/"
     ],
     "lastVerified": "2026-11-29",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-29",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1543,11 +1587,53 @@
       "https://www.opportunitiesforafricans.com/the-acumen-green-rise-east-africa-fellowship-2027-6-month-leadership-program/"
     ],
     "lastVerified": "2026-11-25",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-25",
     "origin": "discovered",
     "dateConfirmed": false,
     "checkStatus": "reachable"
+  },
+  {
+    "id": "eabc-consultancy",
+    "title": "EABC Consultancy",
+    "location": "See official site",
+    "when": "Apply by 28 Dec 2026",
+    "startDate": null,
+    "deadline": "2026-12-28",
+    "funding": "Partial funding — see official page",
+    "fundingType": "partial",
+    "audience": "This opportunity is intended for qualified consulting firms or consortia with demonstrable experience in industrial…",
+    "age": {
+      "min": null,
+      "max": null
+    },
+    "url": "https://eabc-online.com/tenders/",
+    "ethiopiansEligible": true,
+    "description": "The East African Business Council (EABC), with support from the African Development Bank (AfDB), has announced a consultancy opportunity for qualified consulting firms and consortia to undertake an assessment of climate risks, energy and resource efficiency, and the development of bankable investment opportunities across the textiles, leather and edible oils value chains in the East African Community (EAC).",
+    "status": "open",
+    "details": {
+      "overview": "The East African Business Council (EABC), with support from the African Development Bank (AfDB), has announced a consultancy opportunity for qualified consulting firms and consortia to undertake an assessment of climate risks, energy and resource efficiency, and the development of bankable investment opportunities across the textiles, leather and edible oils value chains in the East African Community (EAC).",
+      "whoCanApply": [
+        "This opportunity is intended for qualified consulting firms or consortia with demonstrable experience in industrial energy and resource efficiency, climate risk assessment, cleaner production, greenhouse gas accounting and green finance.",
+        "Proposals will be assessed using a combined technical and financial evaluation system."
+      ],
+      "benefits": [
+        "The assessment will cover:"
+      ],
+      "howToApply": [
+        "Interested consulting firms and consortia must submit their proposals electronically to the East African Business Council."
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://eabc-online.com/tenders/",
+      "https://opportunitiesforyouth.org/2026/12/07/eabc-consultancy-2026-apply-for-climate-risk-energy-efficiency-and-green-investment-assessment-across-east-africa/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
+    "origin": "discovered",
+    "dateConfirmed": false
   },
   {
     "id": "internet-governance-forum-youth-fellowship",
@@ -1565,7 +1651,7 @@
     "url": "https://www.intgovforum.org",
     "ethiopiansEligible": true,
     "description": "Internet Governance Forum (IGF) Youth Fellowship in Rotates (Dec). Funding: Full. For: 18–35.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -1584,7 +1670,7 @@
     "url": "https://blackinai.github.io",
     "ethiopiansEligible": true,
     "description": "AfricArXiv / Black in AI workshop (NeurIPS) in Global (Dec). Funding: Travel grants. For: Researchers.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -1603,7 +1689,7 @@
     "url": "https://www.nobelpeacecenter.org",
     "ethiopiansEligible": false,
     "description": "Nobel Peace Prize Forum / Nobel Week Dialogue youth in Norway / Sweden (Dec). Funding: Travel grants. For: Youth.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -1700,7 +1786,7 @@
       "https://opportunitiesforyouth.org/2026/11/19/camp-rising-sun-by-the-louis-august-jonas-foundation-fully-funded-summer-leadership-program-in-new-york/"
     ],
     "lastVerified": "2026-11-21",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-21",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1748,7 +1834,7 @@
       "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/"
     ],
     "lastVerified": "2026-12-04",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-04",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1802,7 +1888,7 @@
       "https://www.opportunitiesforafricans.com/the-changemakers-for-responsible-tech-ai-programme-2027/"
     ],
     "lastVerified": "2026-12-01",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-01",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1851,7 +1937,7 @@
       "https://www.opportunitiesforafricans.com/the-robertson-foundation-for-government-rfg-global-governance-leadership-lab-2027/"
     ],
     "lastVerified": "2026-11-25",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-25",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1907,7 +1993,7 @@
       "https://www.opportunitiesforafricans.com/the-international-institute-for-applied-systems-analysis-iiasa-young-scientists-summer-program-2027/"
     ],
     "lastVerified": "2026-10-21",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-10-21",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1958,7 +2044,7 @@
       "https://www.opportunitiesforafricans.com/the-international-agency-for-research-on-cancer-iarc-summer-school-2027/"
     ],
     "lastVerified": "2026-11-27",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-27",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2010,10 +2096,11 @@
       "https://www.opportunitiesforafricans.com/idice-digital-and-creative-skills-bootcamp-2027-for-young-nigerians/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
-    "dateConfirmed": false
+    "dateConfirmed": false,
+    "checkStatus": "reachable"
   },
   {
     "id": "youth-action-summit-2027",
@@ -2031,7 +2118,7 @@
     "url": "https://cda.org",
     "ethiopiansEligible": false,
     "description": "Youth Action Summit 2027 in Germany (11–14 Jan 2027). Funding: Full/partial. For: 18–35.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2080,7 +2167,7 @@
       "https://www.opportunitiesforafricans.com/the-itu-secretary-generals-youth-advisory-board-cohort-2/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-23",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2129,10 +2216,11 @@
       "https://www.opportunitiesforafricans.com/the-unaoc-generation-dialogue-2027-for-young-peacebuilders-and-youth-led-organizations-across-africa/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
-    "dateConfirmed": false
+    "dateConfirmed": false,
+    "checkStatus": "unreachable"
   },
   {
     "id": "st-gallen-symposium-global-ideas-competition-chf-20-000-prize-expenses",
@@ -2181,7 +2269,7 @@
       "https://www.opportunitiesforafricans.com/st-gallen-symposium-global-ideas-competition-2027/"
     ],
     "lastVerified": "2026-11-03",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-03",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2235,7 +2323,7 @@
       "https://www.opportunitiesforafricans.com/the-heidelberg-laureate-forum-2027/"
     ],
     "lastVerified": "2026-11-27",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-27",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -2257,7 +2345,7 @@
     "url": "https://www.hpair.org",
     "ethiopiansEligible": false,
     "description": "Harvard Project for Asian & International Relations (HPAIR) in Asia / Boston (Aug / Feb). Funding: Scholarships available. For: University students.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2276,7 +2364,7 @@
     "url": "https://www.tonyelumelufoundation.org",
     "ethiopiansEligible": true,
     "description": "Tony Elumelu Foundation Entrepreneurship Programme in Online + Lagos forum (Jan–Mar apply). Funding: $5,000 seed + training. For: 18+.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2295,7 +2383,7 @@
     "url": "https://ecosoc.un.org",
     "ethiopiansEligible": true,
     "description": "UN Youth Forum (ECOSOC) in New York (April). Funding: Partial/full via sponsors. For: 18–30.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2314,7 +2402,7 @@
     "url": "https://www.cugh.org",
     "ethiopiansEligible": false,
     "description": "Global Health Conference – CUGH travel awards in USA (Mar–Apr). Funding: Travel grants. For: Students.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2363,7 +2451,7 @@
       "https://opportunitiesforyouth.org/2026/11/05/european-youth-event-2027-eye2027-european-parliament-opens-call-for-youth-groups-to-receive-financial-support-to-participate-in-strasbourg/"
     ],
     "lastVerified": "2026-11-13",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "discoveredAt": "2026-11-13",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2385,7 +2473,7 @@
     "url": "https://www.datascienceafrica.org",
     "ethiopiansEligible": true,
     "description": "Data Science Africa Summer School in Africa (Jun–Jul). Funding: Travel grants. For: Students.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2404,7 +2492,7 @@
     "url": "https://deeplearningindaba.com",
     "ethiopiansEligible": true,
     "description": "Google / Deep Learning Indaba in Africa (rotates) (Aug–Sept). Funding: Travel grants. For: Students, researchers.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2423,7 +2511,7 @@
     "url": "https://www.mandelawashingtonfellowship.org",
     "ethiopiansEligible": true,
     "description": "Mandela Washington Fellowship (YALI) in USA (Jun–Jul 2027 (apply Sept–Oct 2026)). Funding: Full. For: 25–35.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2443,7 +2531,7 @@
     "url": "https://www.oneyoungworld.com",
     "ethiopiansEligible": true,
     "description": "One Young World Summit – Leading Africa Scholarship in Cape Town, South Africa (3–6 Nov 2026). Funding: Full (flights, hotel, fees). For: 18–30.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2463,7 +2551,7 @@
     "url": "https://www.coe.int/en/web/world-forum-democracy",
     "ethiopiansEligible": true,
     "description": "World Forum for Democracy (Council of Europe) in Strasbourg, France (31 Oct – 4 Nov 2026). Funding: Full for youth delegates. For: 18–30.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable",
     "dateConfirmed": false
   },
@@ -2483,7 +2571,7 @@
     "url": "https://www.sdgsummit.org",
     "ethiopiansEligible": false,
     "description": "SDG Innovation Summit in Malaysia (19–22 Nov 2026). Funding: Flights, visa, hotel, meals. For: Students / youth.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable",
     "dateConfirmed": false
   },
@@ -2503,7 +2591,7 @@
     "url": "https://asef.org",
     "ethiopiansEligible": false,
     "description": "ASEF LinkUp / ASEF Seminar in Slovenia / Mongolia (Oct–Nov 2026). Funding: Full. For: 18–30 (check country list).",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2523,7 +2611,7 @@
     "url": "https://falling-walls.com",
     "ethiopiansEligible": true,
     "description": "Falling Walls Lab Ethiopia -> Berlin Finale in Addis -> Berlin (Nov). Funding: Full for winner. For: Students / researchers.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2543,7 +2631,7 @@
     "url": "https://afrileadnetwork.org",
     "ethiopiansEligible": true,
     "description": "DLL Conference (AfriLead Network) in Zanzibar, Tanzania (2026). Funding: Full. For: Young African professionals.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2562,7 +2650,7 @@
     "url": "https://yalieastafrica.org",
     "ethiopiansEligible": true,
     "description": "YALI Regional Leadership Center East Africa in Nairobi, Kenya (Multiple cohorts). Funding: Full. For: 18–35.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2581,7 +2669,7 @@
     "url": "https://au.int/en/youth",
     "ethiopiansEligible": true,
     "description": "Africa Youth Summit / AU Youth Forum in Rotates (Addis often) (Yearly). Funding: Full. For: 15–35.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -2600,7 +2688,7 @@
     "url": "https://www.itu.int/generationconnect",
     "ethiopiansEligible": true,
     "description": "ITU Generation Connect in Global (Various). Funding: Travel grants. For: 18–29.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2619,7 +2707,7 @@
     "url": "https://gsw.mit.edu",
     "ethiopiansEligible": false,
     "description": "MIT Global Startup Workshop / MIT Africa Innovate in Rotates (Spring). Funding: Partial. For: Entrepreneurs.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2638,7 +2726,7 @@
     "url": "https://acumen.org/fellowships",
     "ethiopiansEligible": true,
     "description": "Ashoka / Acumen Fellowships in Global/East Africa (Rolling). Funding: Full. For: Social entrepreneurs.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2657,7 +2745,7 @@
     "url": "https://careers.un.org",
     "ethiopiansEligible": true,
     "description": "WHO / UNICEF / UNDP Youth Internships & Forums in Addis (UNECA, AU HQ) (Rolling). Funding: Stipend. For: 18–32.",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {

@@ -1621,7 +1621,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2027 Sankofa Fusion Residency II Program. The Fusion Residency II is a multidisciplinary programme dedicated to emerging and mid-career visual artists, fashion designers and musicians from Ghana, Togo and Côte d’Ivoire. The residency is part of the SANKOFA II project, funded by the European Union and implemented by Expertise France in Ghana (2025–2028), aiming at strengthening the country’s Cultural Heritage sector and Cultural & Creative Industries. Fusion Residency II is targeting artists who want to take their practice to the next level.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2027 Sankofa Fusion Residency II Program. The Fusion Residency II is a multidisciplinary programme dedicated to emerging and mid-career visual artists, fashion designers and musicians from Ghana, Togo and Côte d’Ivoire. The residency is part of the SANKOFA II project, funded by the European Union and implemented by Expertise France in Ghana (2025–2028), aiming at strengthening the country’s Cultural Heritage sector and Cultural & Creative Industries. Fusion Residency II is targeting artists who want to take their practice to the next level.",
@@ -2113,6 +2113,74 @@
     "origin": "discovered"
   },
   {
+    "id": "top-10-scholarships-in-australia-for-international-students",
+    "title": "Top 10+ Scholarships in Australia for International Students",
+    "provider": null,
+    "country": "Australia",
+    "countries": [
+      "Australia"
+    ],
+    "level": [
+      "bachelor",
+      "master"
+    ],
+    "fields": [
+      "health",
+      "engineering",
+      "business",
+      "education"
+    ],
+    "fundingType": "full",
+    "covers": "See also the Australia Awards Masters Scholarships for Africa description",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2026-12-14",
+    "deadlineText": "Application deadline: 14 December 2026 (published on scholars4dev.com)",
+    "url": "https://www.scholars4dev.com/australia-scholarships/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The Australian Government and Australian universities offer many scholarships for international students who want to study in Australia, from government awards for developing countries to research scholarships with a living stipend and university scholarships that cut tuition fees by half or more. scholars4dev.com lists the top Australia scholarships for international students below.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Australian Government and Australian universities offer many scholarships for international students who want to study in Australia, from government awards for developing countries to research scholarships with a living stipend and university scholarships that cut tuition fees by half or more. scholars4dev.com lists the top Australia scholarships for international students below.",
+      "whoCanApply": [],
+      "benefits": [
+        "See also the Australia Awards Masters Scholarships for Africa description",
+        "See also the Sydney International Undergraduate Academic Excellence Scholarship description"
+      ],
+      "howToApply": [
+        "Read the full call on the official page (scholars4dev.com)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 14 December 2026",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 14 December 2026.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from scholars4dev.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.scholars4dev.com/australia-scholarships/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
+    "origin": "discovered"
+  },
+  {
     "id": "african-union-pan-african-university",
     "title": "Pan African University Scholarships",
     "provider": "African Union Commission",
@@ -2201,7 +2269,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -2644,8 +2712,8 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-05",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-07",
+    "checkStatus": "unreachable"
   },
   {
     "id": "nanyang-president-s-graduate-scholarship-npgs-at-ntu-singapore",
@@ -2861,7 +2929,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -3013,7 +3081,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -3095,7 +3163,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -3401,7 +3469,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -4045,7 +4113,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -4124,7 +4192,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -4208,7 +4276,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -4291,7 +4359,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -4527,7 +4595,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -4902,6 +4970,87 @@
     "lastVerified": "2026-12-04",
     "lastChecked": "2026-12-04",
     "discoveredAt": "2026-12-04",
+    "origin": "discovered"
+  },
+  {
+    "id": "scar-instant-fellowship",
+    "title": "SCAR INSTANT Fellowship",
+    "provider": null,
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "The 2027 SCAR INSTANT Fellowship provides financial support to selected early-career researchers to undertake approved activities connected to Antarctic…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-15",
+    "deadlineText": "Application deadline: 15 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://opportunitiesforyouth.org/2026/12/07/2027-scar-instant-fellowship-receive-5000-in-funding-for-early-career-antarctic-researchers-applications-now-open/",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Are you an early-career researcher, PhD candidate, or postdoctoral scientist interested in Antarctic research, international scientific collaboration, and polar environmental studies? The Scientific Committee on Antarctic Research (SCAR) has announced the 2027 SCAR INSTANT Fellowship, offering four research fellowships worth USD $5,000 each to support early-career researchers (ECRs) working on activities related to Antarctic research and the INSTANT programme.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Are you an early-career researcher, PhD candidate, or postdoctoral scientist interested in Antarctic research, international scientific collaboration, and polar environmental studies? The Scientific Committee on Antarctic Research (SCAR) has announced the 2027 SCAR INSTANT Fellowship, offering four research fellowships worth USD $5,000 each to support early-career researchers (ECRs) working on activities related to Antarctic research and the INSTANT programme.",
+      "whoCanApply": [
+        "The 2027 fellowship allows applicants to propose different activities depending on their research interests, professional development needs, and the scientific priorities of INSTANT.",
+        "The following are examples of activities that may be supported.",
+        "The fellowship is specifically designed for PhD candidates and early-career researchers who meet the eligibility requirements outlined by SCAR INSTANT.",
+        "There are two main applicant categories.",
+        "Establish whether you qualify as a currently enrolled PhD candidate or an early-career researcher who obtained a PhD within the previous seven years, taking eligible career breaks into account."
+      ],
+      "benefits": [
+        "The 2027 SCAR INSTANT Fellowship provides financial support to selected early-career researchers to undertake approved activities connected to Antarctic research and INSTANT priorities.",
+        "The competition will award four fellowships, meaning that four successful applicants will receive funding under the 2027 edition.",
+        "SCAR INSTANT encourages applicants to seek additional financial support from other sources.",
+        "Co-funding can help researchers expand the scope of their proposed activities and potentially support additional research or professional development components.",
+        "Applicants who have access to institutional support, research grants, collaborative funding, or other financial resources may consider combining these sources with the fellowship funding, subject to the relevant funding conditions.",
+        "The proposed budget should clearly explain how the USD $5,000 award will be used and how any additional financial support will contribute to the planned activities."
+      ],
+      "howToApply": [
+        "Applications must be submitted through the official online application form provided by SCAR INSTANT.",
+        "Applicants should follow the prescribed application procedure and ensure that all required supporting documents are correctly prepared before submission."
+      ],
+      "documents": [
+        "Applicants are expected to propose activities that address the objectives and priority questions outlined in the INSTANT Science and Implementation Plan.",
+        "Applications should also demonstrate alignment with the objectives of the relevant INSTANT subcommittees and research themes.",
+        "This means that applicants should not simply propose general research or professional development activities. Their proposals should establish a clear connection between the planned activities and the scientific priorities of INSTANT.",
+        "Researchers are therefore encouraged to consult the INSTANT website, review its research themes, and identify how their proposed projects or activities can contribute to the programme.",
+        "Another eligible area involves research and activities that support participation in policy decision-making processes.",
+        "This can include activities that help researchers understand how scientific evidence is used in policy discussions and how research findings can contribute to decisions relating to Antarctic science and environmental management.",
+        "Applicants must prepare several documents before beginning the online application process.",
+        "SCAR INSTANT specifically advises applicants to have all required materials ready before completing the application form."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://opportunitiesforyouth.org/2026/12/07/2027-scar-instant-fellowship-receive-5000-in-funding-for-early-career-antarctic-researchers-applications-now-open/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
     "origin": "discovered"
   },
   {
@@ -5575,7 +5724,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -5662,8 +5811,8 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-07",
+    "checkStatus": "reachable"
   },
   {
     "id": "icipe-arppis-daad-phd-scholarships",
@@ -5749,7 +5898,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -5895,7 +6044,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -6057,6 +6206,75 @@
     "lastVerified": "2026-12-01",
     "lastChecked": "2026-12-01",
     "discoveredAt": "2026-12-01",
+    "origin": "discovered"
+  },
+  {
+    "id": "nordic-africa-institute-claude-ake-visiting-chair-scholarship-for-afri",
+    "title": "Nordic Africa Institute Claude Ake Visiting Chair Scholarship for African Researchers",
+    "provider": "nai.uu.se",
+    "country": "Italy",
+    "countries": [
+      "Italy"
+    ],
+    "level": [
+      "bachelor",
+      "master"
+    ],
+    "fields": [
+      "business"
+    ],
+    "fundingType": "partial",
+    "covers": "The opportunity to pursue your own research",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-01",
+    "deadlineText": "Application deadline: 01 February 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://nai.uu.se/opportunities/claudeake.html",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 Nordic Africa Institute Claude Ake Visiting Chair Scholarship. The Claude Ake Visiting Chair is designed for social scientists from African universities who champion social justice and specialise in areas such as war, peace, conflict resolution, human rights, democracy and development. The Claude Ake Visiting Chair is a co-financed collaboration between the Nordic Africa Institute and the Department of Peace and Conflict Research at Uppsala UniversityExternal link, opens in new window.. It was set up in 2003 in memory of Professor Claude Ake, a distinguished scholar, philosopher, teacher and humanist.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 Nordic Africa Institute Claude Ake Visiting Chair Scholarship. The Claude Ake Visiting Chair is designed for social scientists from African universities who champion social justice and specialise in areas such as war, peace, conflict resolution, human rights, democracy and development. The Claude Ake Visiting Chair is a co-financed collaboration between the Nordic Africa Institute and the Department of Peace and Conflict Research at Uppsala UniversityExternal link, opens in new window.. It was set up in 2003 in memory of Professor Claude Ake, a distinguished scholar, philosopher, teacher and humanist.",
+      "whoCanApply": [
+        "Internationally recognised senior scholars with professorial competence (professor or associate professor)."
+      ],
+      "benefits": [
+        "The opportunity to pursue your own research.",
+        "Three months in Uppsala with a tax-free stipend/scholarship.",
+        "Access to an international network of researchers.",
+        "Travel and accommodation grants, plus other benefits."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (nai.uu.se)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 01 February 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 01 February 2027.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://nai.uu.se/opportunities/claudeake.html",
+      "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
     "origin": "discovered"
   },
   {
@@ -6222,6 +6440,84 @@
     "origin": "discovered"
   },
   {
+    "id": "beit-trust-postgraduate-scholarships-for-study-in-south-africa-the-uni",
+    "title": "Beit Trust Postgraduate Scholarships for study in South Africa & the United Kingdom",
+    "provider": "beittrust.org.uk",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "health"
+    ],
+    "fundingType": "full",
+    "covers": "UK Partner Universities: Academic year starting September 2027",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-12",
+    "deadlineText": "Application deadline: 12 February 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://beittrust.org.uk/beit-trust-scholarships/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027/2028 Beit Trust Postgraduate Scholarships. Beit Trust Scholarships are for postgraduate study only. You must upload all documents in one sitting. You cannot save and return to the application form later, but you can preview it before filling it in. Send referees the reference link once you’ve submitted your application – you will receive this automatically. If referees cannot use the link, you may download and forward the",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027/2028 Beit Trust Postgraduate Scholarships. Beit Trust Scholarships are for postgraduate study only. You must upload all documents in one sitting. You cannot save and return to the application form later, but you can preview it before filling it in. Send referees the reference link once you’ve submitted your application – you will receive this automatically. If referees cannot use the link, you may download and forward the",
+      "whoCanApply": [
+        "Applicants who already hold a postgraduate degree are generally not considered, except in exceptional cases.",
+        "The Trust aims to support candidates who have not yet had the opportunity to pursue postgraduate study."
+      ],
+      "benefits": [
+        "UK Partner Universities: Academic year starting September 2027",
+        "South African Partner Universities: Academic year starting January 2028",
+        "Full tuition and academic fees, paid directly to the university.",
+        "Living allowance.",
+        "UK Visa and Health Surcharge, TB test and Biometric costs.",
+        "Additional allowances for Arrival, Laptop, Departure.",
+        "Economy-class flights to and from your study destination."
+      ],
+      "howToApply": [
+        "Submit only one application, via the link below.",
+        "Apply to more than one Partner University to improve your chances.",
+        "Your application may include up to four degree courses, at UK and/or South African Partner Universities.",
+        "If applying to both UK and South African Partner Universities, please wait until you have received your UK offer(s) before submitting. Only when you have the UK offer(s) should you add your South African options, and submit together.",
+        "Upload all required documents, as listed below."
+      ],
+      "documents": [
+        "You must upload all documents in one sitting. You cannot save and return to the application form later, but you can preview it before filling it in."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 12 February 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://beittrust.org.uk/beit-trust-scholarships/",
+      "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
+    "origin": "discovered"
+  },
+  {
     "id": "brunei-government-scholarship",
     "title": "Government of Brunei Darussalam Scholarship to Foreign Students",
     "provider": "Ministry of Foreign Affairs, Brunei Darussalam",
@@ -6302,7 +6598,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -6388,7 +6684,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -6549,6 +6845,81 @@
     "origin": "discovered"
   },
   {
+    "id": "dw-akademie-international-media-studies-ims-programme-for-media-profes",
+    "title": "DW Akademie International Media Studies (IMS) Programme for media professionals to study in Germany (Scholarships Available)",
+    "provider": "akademie.dw.com",
+    "country": "Germany",
+    "countries": [
+      "Germany"
+    ],
+    "level": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "business"
+    ],
+    "fundingType": "partial",
+    "covers": "www.stipendiumplus.de",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-15",
+    "deadlineText": "Application deadline: 15 February 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://akademie.dw.com/en/international-media-studies-applications/a-3766411",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 DW Akademie International Media Studies (IMS) Programme. The full-time, four-semester program offers an unparalleled mix of research, lectures and practical experience and prepares students for communications and media industry careers. The interdisciplinary program curriculum covers a multitude of topics, such as media and development, journalism, communication science and media management. Since its launch in 2009, more than 290 students from 74 countries have successfully completed the master’s program.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 DW Akademie International Media Studies (IMS) Programme. The full-time, four-semester program offers an unparalleled mix of research, lectures and practical experience and prepares students for communications and media industry careers. The interdisciplinary program curriculum covers a multitude of topics, such as media and development, journalism, communication science and media management. Since its launch in 2009, more than 290 students from 74 countries have successfully completed the master’s program.",
+      "whoCanApply": [
+        "Applicants must have completed a bachelor’s degree or an equivalent and have at least one year of media experience after obtaining their first degree.",
+        "They must also provide proof of advanced English language skills.",
+        "Highly qualified candidates from developing and emerging countries can apply for a scholarship and will complete a fourth semester internship in their home countries.",
+        "Letter of motivation (in English, max. 700 words; font: Arial, font size: 10; line spacing: 1.5, dated)",
+        "Current CV (in English, in Europass format, dated)",
+        "University degree certificate of the first academic degree (including list of grades)",
+        "APS certificate – if university degree obtained in China, India or Vietnam"
+      ],
+      "benefits": [
+        "www.stipendiumplus.de",
+        "www.mystipendium.de"
+      ],
+      "howToApply": [
+        "Read the full call on the official page (akademie.dw.com)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 15 February 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 February 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://akademie.dw.com/en/international-media-studies-applications/a-3766411",
+      "https://www.opportunitiesforafricans.com/dw-akademie-international-media-studies-ims-programme-2027-for-media-professionals/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
+    "origin": "discovered"
+  },
+  {
     "id": "turkiye-burslari",
     "title": "Türkiye Scholarships (Türkiye Bursları)",
     "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
@@ -6629,7 +7000,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -6787,7 +7158,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7079,7 +7450,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7163,7 +7534,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7313,7 +7684,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7400,7 +7771,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -7474,6 +7845,93 @@
     "lastVerified": "2026-12-01",
     "lastChecked": "2026-12-01",
     "discoveredAt": "2026-12-01",
+    "origin": "discovered"
+  },
+  {
+    "id": "bloomberg-philanthropies-scholarship-28-at-lse",
+    "title": "Bloomberg Philanthropies Scholarship /28 at LSE",
+    "provider": null,
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "economics"
+    ],
+    "fundingType": "full",
+    "covers": "The Bloomberg Philanthropies Scholarship for Public Service provides full tuition fee coverage for the Executive MSc in Cities programme",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "workYearsMin": 10
+    },
+    "deadline": "2027-03-24",
+    "deadlineText": "Application deadline: 24 March 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public Service 2027/28 at the London School of Economics and Political Science (LSE), United Kingdom. Funded by Bloomberg Philanthropies, this scholarship supports outstanding professionals working in national, regional and local government who demonstrate a strong commitment to public service and have the experience and leadership potential to address complex urban challenges.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public Service 2027/28 at the London School of Economics and Political Science (LSE), United Kingdom. Funded by Bloomberg Philanthropies, this scholarship supports outstanding professionals working in national, regional and local government who demonstrate a strong commitment to public service and have the experience and leadership potential to address complex urban challenges.",
+      "whoCanApply": [
+        "The scholarship is intended for experienced public sector professionals who demonstrate a strong commitment to public service and leadership.",
+        "Applicants must satisfy all the stated eligibility conditions.",
+        "The scholarship is particularly relevant to experienced professionals working in public institutions who want to strengthen their leadership capabilities and contribute to better urban governance.",
+        "One of the most significant features of the Bloomberg Philanthropies Scholarship for Public Service is its international eligibility.",
+        "According to the official eligibility information provided, the scholarship is open to applicants of all nationalities and geographic locations.",
+        "There is no nationality-based restriction specified in the announcement.",
+        "Africa."
+      ],
+      "benefits": [
+        "The Bloomberg Philanthropies Scholarship for Public Service provides full tuition fee coverage for the Executive MSc in Cities programme.",
+        "This means selected scholarship recipients receive financial support covering the tuition fees associated with undertaking the programme.",
+        "For experienced public sector professionals, this can provide an important opportunity to access postgraduate executive education without having to independently finance the programme’s tuition costs.",
+        "Full tuition fees for the Executive MSc in Cities programme.",
+        "The scholarship is intended to reduce the financial barrier to accessing advanced education for public sector professionals who demonstrate leadership potential and a commitment to public service but require financial assistance.",
+        "Applicants should carefully understand that the scholarship does not provide a comprehensive living-cost or travel package.",
+        "Applicants must require financial assistance to undertake the Executive MSc in Cities programme."
+      ],
+      "howToApply": [
+        "One of the most important aspects of this scholarship is that candidates must complete the Executive MSc in Cities programme application before submitting their scholarship application.",
+        "The scholarship application cannot be considered independently of the corresponding programme application.",
+        "Applicants should therefore carefully follow the required sequence.",
+        "The first step is to submit an application for admission to the Executive MSc in Cities at LSE.",
+        "Applicants must review the programme’s admission requirements and prepare all required supporting documents.",
+        "These may include the documents requested by LSE as part of its programme admissions process.",
+        "Candidates should consult the official programme page for the current application requirements:"
+      ],
+      "documents": [
+        "Applicants must ensure that all documents required for their programme application have been submitted.",
+        "This includes any references required by LSE.",
+        "The scholarship announcement specifically emphasizes that all supporting documents, including references, must be received by the scholarship application deadline.",
+        "Submitting the main programme application without the required references or other supporting documents will not be sufficient."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 24 March 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/"
+    ],
+    "lastVerified": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "discoveredAt": "2026-12-07",
     "origin": "discovered"
   },
   {
@@ -7555,7 +8013,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -7698,7 +8156,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7784,7 +8242,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7866,7 +8324,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -7954,7 +8412,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8047,7 +8505,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -8137,7 +8595,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8222,7 +8680,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8304,7 +8762,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8459,7 +8917,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8548,7 +9006,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8633,8 +9091,8 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-07",
+    "checkStatus": "unreachable"
   },
   {
     "id": "koica-scholarship-program",
@@ -8720,7 +9178,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "unreachable"
   },
   {
@@ -8808,7 +9266,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8887,7 +9345,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -8969,7 +9427,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -9058,7 +9516,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -9146,8 +9604,8 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-07",
+    "checkStatus": "unreachable"
   },
   {
     "id": "ashesi-university-mcf-scholars",
@@ -9231,7 +9689,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -9313,7 +9771,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -9392,7 +9850,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -9472,7 +9930,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   },
   {
@@ -9556,7 +10014,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-05",
+    "lastChecked": "2026-12-07",
     "checkStatus": "reachable"
   }
 ]
