@@ -1697,7 +1697,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2026/2027 NNPC Limited / TotalEnergies National Merit Scholarship Scheme. NNPL Limited and TotalEnergies Upstream Nigeria Limited (TUPNI), operator of PML 2/3/4 and PPL261, together with their corporate partners, in pursuance of their commitment to corporate social responsibility, invite suitably qualified Nigerian students to apply. The scheme supports first-year and second-year full-time undergraduates, irrespective of course of study, in financing their education. Follow the document requirements shown in your programme’s application. Upload clear, readable documents.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2026/2027 NNPC Limited / TotalEnergies National Merit Scholarship Scheme. NNPL Limited and TotalEnergies Upstream Nigeria Limited (TUPNI), operator of PML 2/3/4 and PPL261, together with their corporate partners, in pursuance of their commitment to corporate social responsibility, invite suitably qualified Nigerian students to apply. The scheme supports first-year and second-year full-time undergraduates, irrespective of course of study, in financing their education. Follow the document requirements shown in your programme’s application. Upload clear, readable documents.",
@@ -1766,7 +1766,7 @@
       "auto-collected"
     ],
     "description": "The University of Exeter is inviting applications for its Engineering and Physical Sciences Research Council (EPSRC) Doctoral Landscape Award (DLA) PhD Studentships for September 2027 entry. These competitive doctoral studentships are designed for outstanding applicants who want to pursue advanced research in engineering, science, technology, and interdisciplinary research areas at one of the United Kingdom’s research-intensive universities. The studentships offer an opportunity for eligible candidates to undertake doctoral research while receiving financial support through a maintenance stipend, university tuition fee coverage at the UK Home-fee rate, and a Research Training Support Grant.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "The University of Exeter is inviting applications for its Engineering and Physical Sciences Research Council (EPSRC) Doctoral Landscape Award (DLA) PhD Studentships for September 2027 entry. These competitive doctoral studentships are designed for outstanding applicants who want to pursue advanced research in engineering, science, technology, and interdisciplinary research areas at one of the United Kingdom’s research-intensive universities. The studentships offer an opportunity for eligible candidates to undertake doctoral research while receiving financial support through a maintenance stipend, university tuition fee coverage at the UK Home-fee rate, and a Research Training Support Grant.",
@@ -2269,7 +2269,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -2712,7 +2712,7 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -2929,8 +2929,95 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "stanford-king-center-predoctoral-research-fellowship",
+    "title": "Stanford King Center Predoctoral Research Fellowship",
+    "provider": "kingcenter.stanford.edu",
+    "country": "USA",
+    "countries": [
+      "USA"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "health"
+    ],
+    "fundingType": "full",
+    "covers": "Living stipend, eligible course tuition, health insurance and services, and transportation assistance",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "required"
+    },
+    "deadline": "2027-01-04",
+    "deadlineText": "Application deadline: 04 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://kingcenter.stanford.edu/opportunities/prospective-predoctoral-research-fellows/frequently-asked-questions-predoctoral",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle. Recent graduates interested in academic research, international development, poverty alleviation, and doctoral studies have an opportunity to gain advanced research experience at one of the world’s leading universities.. Based at Stanford University in the United States, the programme is a two-year, full-time research fellowship designed to prepare recent university graduates for careers in academic research.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle. Recent graduates interested in academic research, international development, poverty alleviation, and doctoral studies have an opportunity to gain advanced research experience at one of the world’s leading universities.. Based at Stanford University in the United States, the programme is a two-year, full-time research fellowship designed to prepare recent university graduates for careers in academic research.",
+      "whoCanApply": [
+        "Recent university graduates with a bachelor’s degree or foreign equivalent",
+        "The fellowship is intended for recent university graduates who want to develop their research capabilities and prepare for doctoral study or other advanced research careers.",
+        "Applicants must satisfy the programme’s academic requirements and demonstrate the potential to contribute meaningfully to research projects.",
+        "Applicants must have completed an undergraduate degree, equivalent to a bachelor’s degree, by June 2027.",
+        "Candidates with master’s degrees are also eligible to apply.",
+        "The programme welcomes applicants from different academic disciplines. There is no requirement to have studied a particular subject, provided the proposed research experience would offer useful preparation for doctoral study or advanced research in the candidate’s chosen field.",
+        "Applicants with international degrees should review Stanford University’s requirements for foreign academic credentials. Stanford assesses international qualifications based on factors including the national education system, the institution attended, and the level of study completed."
+      ],
+      "benefits": [
+        "Living stipend, eligible course tuition, health insurance and services, and transportation assistance",
+        "One of the most attractive aspects of the Stanford King Center Predoctoral Research Fellows Program is its financial support.",
+        "The fellowship provides a living stipend and covers several important costs associated with participating in the programme.",
+        "According to the King Center’s published FAQ, the annual living stipend is US$62,990, based on the 2026–2027 rate.",
+        "The stipend is distributed monthly to support fellows financially throughout the programme.",
+        "Applicants should understand that US$62,990 is the published 2026–2027 rate. The precise stipend applicable to the 2027–2028 and 2028–2029 fellowship years should be confirmed with the King Center rather than assumed to remain unchanged.",
+        "Fellows may take up to one Stanford course per quarter during the autumn, winter, and spring quarters, subject to consultation with their faculty mentor."
+      ],
+      "howToApply": [
+        "The application process requires candidates to review available research opportunities, select their preferences, prepare the necessary documents, and submit the application through SlideRoom.",
+        "The following steps provide a practical guide.",
+        "Yes. The programme welcomes international applicants. Eligible successful candidates may receive support for obtaining a J-1 Research Scholar visa.",
+        "Yes. Applicants from all academic disciplines are welcome, provided the research experience would be useful preparation for doctoral study or advanced research in their chosen field.",
+        "Yes. Candidates with master’s degrees are eligible, provided they have not already started a doctoral programme or obtained a doctoral degree.",
+        "Yes. Formal research assistant experience is not compulsory. Applicants without it must explain how their academic background, skills, and experience prepare them to succeed in research.",
+        "The King Center states that applicants do not need to contact proposed faculty mentors at this stage."
+      ],
+      "documents": [
+        "Applicants should prepare their application materials carefully because the selection process considers academic preparation, research interests, relevant skills, and potential fit with available research projects.",
+        "The application is submitted through Stanford’s SlideRoom platform.",
+        "The required materials include the following."
+      ],
+      "selection": "After the application deadline, the King Center reviews submissions and identifies candidates for further assessment. The programme’s published selection timeline provides the following guidance. Shortlisted applicants are typically contacted by mid-February for a phone or video interview.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 04 January 2027.",
+        "Book IELTS/TOEFL in Addis Ababa early — test dates fill up weeks ahead.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://kingcenter.stanford.edu/opportunities/prospective-predoctoral-research-fellows/frequently-asked-questions-predoctoral",
+      "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/"
+    ],
+    "lastVerified": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "discoveredAt": "2026-12-09",
+    "origin": "discovered"
   },
   {
     "id": "professional-provident-society-pps-pioneer-scholarship-for-young-south",
@@ -3081,7 +3168,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -3163,7 +3250,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -3469,7 +3556,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -3633,6 +3720,89 @@
     "lastVerified": "2026-11-25",
     "lastChecked": "2026-11-25",
     "discoveredAt": "2026-11-25",
+    "origin": "discovered"
+  },
+  {
+    "id": "university-of-galway-government-of-ireland-phd-scholarships",
+    "title": "University of Galway Government of Ireland PhD Scholarships",
+    "provider": "universityofgalway.ie",
+    "country": "Ireland",
+    "countries": [
+      "Ireland"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "The University of Galway Government of Ireland PhD Scholarships 2027 provide substantial financial assistance to successful doctoral candidates, allowing them…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-08",
+    "deadlineText": "Application deadline: 08 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.universityofgalway.ie/media/hardiman/files/galwayphd/Full-Application-Form.docx",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded through the Research Ireland Empower Programme, this prestigious doctoral funding initiative brings together the University of Galway’s flagship PhD scholarship opportunities, including the Hardiman PhD Scholarships and Government of Ireland-funded awards, under one enhanced scholarship programme.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded through the Research Ireland Empower Programme, this prestigious doctoral funding initiative brings together the University of Galway’s flagship PhD scholarship opportunities, including the Hardiman PhD Scholarships and Government of Ireland-funded awards, under one enhanced scholarship programme.",
+      "whoCanApply": [
+        "The University of Galway is seeking outstanding candidates who demonstrate the academic ability, research potential, creativity, and intellectual curiosity necessary to undertake doctoral-level research.",
+        "The scholarship is intended for individuals who are motivated to expand existing knowledge, explore innovative research questions, and contribute to addressing important challenges affecting society.",
+        "Applicants must satisfy the university’s academic, supervisory, and language requirements to be considered for the scholarship.",
+        "The following eligibility conditions apply.",
+        "Applicants must secure the support of an eligible primary supervisor at the University of Galway before proceeding with their scholarship application.",
+        "This is one of the most important requirements of the application process.",
+        "Candidates are responsible for identifying potential supervisors whose academic expertise and research interests align with their proposed doctoral projects."
+      ],
+      "benefits": [
+        "The University of Galway Government of Ireland PhD Scholarships 2027 provide substantial financial assistance to successful doctoral candidates, allowing them to concentrate on their academic research and professional development.",
+        "The scholarship package includes the following benefits.",
+        "Successful candidates will receive scholarship funding for a period of four years.",
+        "This funding period provides doctoral researchers with an opportunity to undertake an extensive research project, develop their academic expertise, participate in research activities, and complete their Structured PhD programme.",
+        "Each successful scholarship recipient will receive an annual stipend of €25,000.",
+        "The stipend is intended to provide financial support throughout the doctoral research period and assist scholars with their living expenses while undertaking their PhD studies in Ireland.",
+        "Over the standard four-year funding period, this represents a total stipend allocation of €100,000, subject to the scholarship’s applicable funding conditions."
+      ],
+      "howToApply": [
+        "The application process involves several important steps.",
+        "Applicants should carefully follow the university’s instructions and ensure that all documents are prepared and submitted within the specified deadlines.",
+        "Yes. Applications are welcomed from outstanding candidates across all academic disciplines, provided the proposed research can be undertaken within an eligible University of Galway research programme and the applicant satisfies the relevant requirements.",
+        "Yes. Applicants must secure the support of an eligible primary supervisor at the University of Galway.",
+        "No. Individuals who are already registered for a PhD are not eligible to apply.",
+        "No. Individuals who have previously been awarded a PhD are not eligible."
+      ],
+      "documents": [
+        "Applicants should keep the following official documents and resources accessible throughout the application process."
+      ],
+      "selection": "Shortlisted candidates will be invited to participate in interviews scheduled between 16 and 27 April 2027. Applicants should prepare to discuss their academic backgrounds, research interests, proposed doctoral projects, research methodologies, and motivation for pursuing doctoral studies. Candidates shortlisted for the next stage will be invited to attend an interview.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 08 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.universityofgalway.ie/media/hardiman/files/galwayphd/Full-Application-Form.docx",
+      "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/"
+    ],
+    "lastVerified": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "discoveredAt": "2026-12-09",
     "origin": "discovered"
   },
   {
@@ -4113,7 +4283,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -4192,7 +4362,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -4276,7 +4446,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -4359,7 +4529,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -4595,7 +4765,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -5724,7 +5894,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -5811,8 +5981,8 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-09",
+    "checkStatus": "unreachable"
   },
   {
     "id": "icipe-arppis-daad-phd-scholarships",
@@ -5898,7 +6068,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -5966,6 +6136,94 @@
     "lastVerified": "2026-11-13",
     "lastChecked": "2026-11-13",
     "discoveredAt": "2026-11-13",
+    "origin": "discovered"
+  },
+  {
+    "id": "university-of-bonn-stibet-degree-completion-scholarship-for-internatio",
+    "title": "University of Bonn STIBET Degree Completion Scholarship for International Students in Germany",
+    "provider": "uni-bonn.de",
+    "country": "Germany",
+    "countries": [
+      "Germany"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "Since the scholarship is designed to assist international students experiencing financial hardship, the application process requires applicants to disclose…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-31",
+    "deadlineText": "Application deadline: 31 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.uni-bonn.de/en/studying/international-students/costs-and-financing-for-international-students/stibet-degree-completion",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "International students pursuing undergraduate or postgraduate degrees at the University of Bonn in Germany have an opportunity to apply for the STIBET Degree Completion Scholarship, a financial support programme designed to help students experiencing financial hardship complete their academic programmes. Funded by the German Academic Exchange Service (DAAD), with resources provided by the Federal Foreign Office, the scholarship supports international students who have demonstrated good to very good academic performance but are facing financial difficulties through no fault of their own.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "International students pursuing undergraduate or postgraduate degrees at the University of Bonn in Germany have an opportunity to apply for the STIBET Degree Completion Scholarship, a financial support programme designed to help students experiencing financial hardship complete their academic programmes. Funded by the German Academic Exchange Service (DAAD), with resources provided by the Federal Foreign Office, the scholarship supports international students who have demonstrated good to very good academic performance but are facing financial difficulties through no fault of their own.",
+      "whoCanApply": [
+        "The STIBET Degree Completion Scholarship is intended for international students pursuing a degree at the University of Bonn.",
+        "The application form requests applicants to provide details of their degree programme and intended qualification. The listed degree categories include:",
+        "Bachelor’s degree: Applicants pursuing an undergraduate qualification at the University of Bonn.",
+        "State Examination: Students enrolled in a programme leading to a German State Examination.",
+        "Master’s degree: Applicants pursuing a postgraduate qualification at the university.",
+        "Applicants must also provide their expected completion date, indicating when they anticipate finishing their degree programmes.",
+        "A compulsory requirement is the submission of a certificate of enrolment from the University of Bonn for the winter semester 2026/27."
+      ],
+      "benefits": [
+        "Since the scholarship is designed to assist international students experiencing financial hardship, the application process requires applicants to disclose their existing financial arrangements.",
+        "A completed self-declaration concerning the applicant’s financial situation is compulsory.",
+        "This document is particularly important because the scholarship targets students experiencing financial hardship. Applicants should ensure that the information provided accurately reflects their financial circumstances.",
+        "Students from countries outside the European Union are generally required to demonstrate that they have sufficient financial resources to support themselves in Germany.",
+        "This evidence may be requested during the visa application process or, at the latest, when applying for a residence permit.",
+        "According to the University of Bonn’s published information, since October 1, 2024, the minimum required amount has been €992 per month or €11,904 per year.",
+        "The university identifies several accepted forms of financial evidence:"
+      ],
+      "howToApply": [
+        "Interested applicants should complete the official STIBET Degree Completion Scholarship application form provided by the University of Bonn.",
+        "Review the eligibility requirements: Confirm that you are an international student pursuing a degree at the University of Bonn, have good to very good academic performance and are experiencing financial hardship through no fault of your own.",
+        "Prepare your personal information: Gather the information required for the application, including your nationality, contact details and details of any relevant special circumstances.",
+        "Prepare your academic information: Provide your degree programme, intended qualification and expected completion date.",
+        "Gather the compulsory documents: Prepare your one-to-two-page letter of motivation, CV, certificate of enrolment for winter semester 2026/27, current transcript of records, proof of academic progress, identification document, university entrance qualification and financial self-declaration.",
+        "Prepare additional evidence where applicable: If you have special circumstances, are employed or undertake exceptional voluntary work, prepare the relevant supporting documents.",
+        "Upload your documents: Submit the required documents in PDF format. Each file must not exceed 1.5 MB."
+      ],
+      "documents": [
+        "Applicants must prepare several documents to support their applications. The University of Bonn identifies the following documents as compulsory:",
+        "A copy of an identification document is compulsory.",
+        "Applicants may submit a copy of their passport or national identity card.",
+        "In addition to the compulsory documents, applicants may submit further evidence where relevant.",
+        "These documents are optional and depend on the applicant’s circumstances."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 31 January 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.uni-bonn.de/en/studying/international-students/costs-and-financing-for-international-students/stibet-degree-completion",
+      "https://opportunitiesforyouth.org/2026/12/08/university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-students-in-germany/"
+    ],
+    "lastVerified": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "discoveredAt": "2026-12-09",
     "origin": "discovered"
   },
   {
@@ -6044,7 +6302,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -6598,7 +6856,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -6684,7 +6942,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -7000,7 +7258,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -7158,7 +7416,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -7371,6 +7629,100 @@
     "origin": "discovered"
   },
   {
+    "id": "university-of-chinese-academy-of-sciences-ucas-scholarships-in-china-f",
+    "title": "University of Chinese Academy of Sciences (UCAS) Scholarships in China – Fully Funded Master’s and PhD Scholarships for International Students",
+    "provider": "english.ucas.ac.cn",
+    "country": "China",
+    "countries": [
+      "China"
+    ],
+    "level": [
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "education",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "One of the most important features of the 2027 UCAS admission cycle is the availability of multiple scholarship routes for international postgraduate students",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "required"
+    },
+    "deadline": "2027-02-28",
+    "deadlineText": "Application deadline: 28 February 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://english.ucas.ac.cn/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "International students seeking fully funded postgraduate study opportunities in China can now explore the University of Chinese Academy of Sciences (UCAS) Scholarships 2027. The university is accepting applications for its 2027 Master’s and Doctoral degree programmes, offering qualified international candidates the opportunity to pursue advanced academic training and research in one of China’s major scientific research environments. The 2027 admission cycle is particularly attractive to students interested in research-driven postgraduate education.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "International students seeking fully funded postgraduate study opportunities in China can now explore the University of Chinese Academy of Sciences (UCAS) Scholarships 2027. The university is accepting applications for its 2027 Master’s and Doctoral degree programmes, offering qualified international candidates the opportunity to pursue advanced academic training and research in one of China’s major scientific research environments. The 2027 admission cycle is particularly attractive to students interested in research-driven postgraduate education.",
+      "whoCanApply": [
+        "The 2027 UCAS Scholarship has additional age restrictions that applicants should not overlook:",
+        "Master’s applicants must have been born on or after January 1, 1997.",
+        "PhD applicants must have been born on or after January 1, 1992.",
+        "Applicants must also meet the university’s nationality, academic, health and language requirements. Scholarship recipients are not permitted to take up other assignments during the scholarship period.",
+        "Candidates should read the official call carefully because the UCAS Scholarship has conditions beyond the general admission requirements.",
+        "Applicants must satisfy the general admission requirements established by UCAS. Those seeking scholarships must also meet the additional eligibility conditions of their selected funding programme.",
+        "Candidates applying for a Master’s degree must hold a Bachelor’s degree or an academic qualification equivalent to a Chinese Bachelor’s degree."
+      ],
+      "benefits": [
+        "One of the most important features of the 2027 UCAS admission cycle is the availability of multiple scholarship routes for international postgraduate students.",
+        "The full scholarship exempts successful recipients from the published tuition fees:",
+        "Master’s programmes: RMB 30,000 per academic year.",
+        "Doctoral programmes: RMB 40,000 per academic year.",
+        "The published 2027 UCAS call identifies the following funding components:",
+        "Tuition fee coverage.",
+        "Application fee exemption."
+      ],
+      "howToApply": [
+        "The Chinese Government Scholarship requires applicants to complete procedures in two systems:",
+        "The Chinese Scholarship Council (CSC) online application system.",
+        "The UCAS online admission system.",
+        "Applicants must complete the CSC application and generate the relevant application form. They must also submit the UCAS admission application and select the Chinese Government Scholarship category.",
+        "The UCAS agency number for the scholarship application is 80001.",
+        "Candidates should ensure that the information entered in both systems is consistent. Where a pre-admission letter or provisional supervisor acceptance form is required, applicants must follow the relevant instructions in the official call.",
+        "The UCAS application process involves selecting a suitable postgraduate programme, preparing the required documents and submitting an online admission application."
+      ],
+      "documents": [
+        "Applicants must prepare their supporting documents before submitting an application through the UCAS online admission system.",
+        "The university’s application process requires candidates to provide evidence of their identity, academic qualifications, previous studies and suitability for their intended programme.",
+        "Applicants should not assume that uploading the documents for university admission automatically completes every scholarship requirement.",
+        "Some funding programmes have additional procedures, forms or online application systems. The Chinese Government Scholarship, for example, requires a separate CSC application in addition to the UCAS admission application.",
+        "Candidates should prepare their documents early and review the relevant scholarship instructions before submitting anything.",
+        "Gather your passport, photograph, CV, academic certificates, transcripts, language evidence, motivation letter and recommendation letters.",
+        "Doctoral candidates should pay particular attention to presenting their research experience and academic interests clearly."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 28 February 2027.",
+        "Book IELTS/TOEFL in Addis Ababa early — test dates fill up weeks ahead.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://english.ucas.ac.cn/",
+      "https://opportunitiesforyouth.org/2026/12/07/university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-funded-masters-and-phd-scholarships-for-international-students/"
+    ],
+    "lastVerified": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "discoveredAt": "2026-12-09",
+    "origin": "discovered"
+  },
+  {
     "id": "global-korea-scholarship",
     "title": "Global Korea Scholarship (GKS)",
     "provider": "National Institute for International Education (NIIED), Republic of Korea",
@@ -7450,7 +7802,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -7534,7 +7886,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -7684,7 +8036,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -7771,7 +8123,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -8013,7 +8365,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -8156,7 +8508,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8242,7 +8594,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8324,7 +8676,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8412,7 +8764,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8505,8 +8857,87 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
+  },
+  {
+    "id": "american-university-of-beirut-aub-online-graduate-scholarships",
+    "title": "American University of Beirut (AUB) Online Graduate Scholarships",
+    "provider": "graduateadmissions.aub.edu.lb",
+    "country": "USA",
+    "countries": [
+      "USA"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "engineering",
+      "business",
+      "education"
+    ],
+    "fundingType": "full",
+    "covers": "The scholarship programme offers full scholarships for eligible students admitted to the selected online master’s degree programmes for Fall 2027–2028",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "ageLimit": 35,
+      "englishTest": "required"
+    },
+    "deadline": "2027-05-17",
+    "deadlineText": "Application deadline: 17 May 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://graduateadmissions.aub.edu.lb/Pages/Login.aspx?ReturnUrl=/Pages/Applications.aspx",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The American University of Beirut (AUB) Online Graduate Scholarship Programme for the 2027–2028 academic year, is officially opened and is offering full scholarships to eligible African students seeking to pursue online master’s degree programmes. The scholarship opportunity is designed to support talented individuals from across the African continent who demonstrate strong academic performance, leadership potential, and a commitment to community engagement but face financial limitations in accessing postgraduate education.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The American University of Beirut (AUB) Online Graduate Scholarship Programme for the 2027–2028 academic year, is officially opened and is offering full scholarships to eligible African students seeking to pursue online master’s degree programmes. The scholarship opportunity is designed to support talented individuals from across the African continent who demonstrate strong academic performance, leadership potential, and a commitment to community engagement but face financial limitations in accessing postgraduate education.",
+      "whoCanApply": [
+        "Important: Each master’s programme may have additional academic and admission requirements. Applicants must consult the respective programme webpages to establish whether they meet the requirements for their preferred course of study.",
+        "The AUB Online Graduate Scholarship Programme is open to applicants who are citizens of countries on the African continent.",
+        "However, meeting the geographical requirement alone does not guarantee eligibility. Applicants must also satisfy the scholarship’s age, academic, financial, leadership, and English-language requirements.",
+        "Applicants must demonstrate strong academic standing in their previous degree.",
+        "The scholarship seeks candidates with a strong academic background and the ability to successfully undertake graduate-level studies.",
+        "Additionally, applicants must not already hold another master’s degree.",
+        "This means the scholarship is intended for candidates who have not previously obtained a master’s qualification."
+      ],
+      "benefits": [
+        "The scholarship programme offers full scholarships for eligible students admitted to the selected online master’s degree programmes for Fall 2027–2028.",
+        "This provides successful candidates with an opportunity to pursue postgraduate education at the American University of Beirut with full scholarship support.",
+        "In addition to their academic studies, selected scholars will be expected to participate in additional learning experiences and workshops organised under the Scholars Program.",
+        "These activities form part of the broader scholarship experience and are intended to support the development of scholars beyond their formal academic programmes.",
+        "Applicants should consult the official scholarship announcement and AUB Online website for further details about the scholarship coverage and programme arrangements.",
+        "Applicants must demonstrate talent that exceeds their financial resources.",
+        "This criterion highlights the programme’s commitment to supporting academically capable individuals whose financial circumstances may prevent them from accessing postgraduate education without scholarship assistance."
+      ],
+      "howToApply": [
+        "Interested and eligible applicants can access the official graduate application portal through the link below:"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 17 May 2027.",
+        "Book IELTS/TOEFL in Addis Ababa early — test dates fill up weeks ahead.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://graduateadmissions.aub.edu.lb/Pages/Login.aspx?ReturnUrl=/Pages/Applications.aspx",
+      "https://opportunitiesforyouth.org/2026/12/08/american-university-of-beirut-aub-online-graduate-scholarships-2027-2028-fully-funded-online-masters-degrees-for-african-students/"
+    ],
+    "lastVerified": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "discoveredAt": "2026-12-09",
+    "origin": "discovered"
   },
   {
     "id": "joint-japan-world-bank-graduate-scholarship",
@@ -8595,7 +9026,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8680,7 +9111,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8762,7 +9193,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -8917,7 +9348,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9006,7 +9437,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9091,7 +9522,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -9178,7 +9609,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -9266,7 +9697,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9345,7 +9776,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9427,7 +9858,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9516,7 +9947,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9604,7 +10035,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "unreachable"
   },
   {
@@ -9689,7 +10120,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9771,7 +10202,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9850,7 +10281,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -9930,7 +10361,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   },
   {
@@ -10014,7 +10445,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-07",
+    "lastChecked": "2026-12-09",
     "checkStatus": "reachable"
   }
 ]
