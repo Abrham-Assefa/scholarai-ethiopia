@@ -797,7 +797,7 @@
     "url": "https://www.obama.org/programs/leaders",
     "ethiopiansEligible": true,
     "description": "Obama Foundation Leaders: Africa in Johannesburg + virtual (Apply Jan–Feb). Funding: Full. For: Emerging leaders.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable",
     "deadline": "2026-12-04",
     "status": "open",
@@ -1077,7 +1077,7 @@
     "url": "https://airtable.com/appSKWCJ79zOxP7Kx/pagcNt0IpCzXz8i2M/form",
     "ethiopiansEligible": true,
     "description": "Applications are invited for the 5th International Association for Feminist Economics (IAFFE) Feminist Economics School 2027, an intensive educational programme designed for individuals who want to deepen their understanding of feminist economics, its research methods, and its practical applications in policy, activism, and professional work. The 2027 Feminist Economics School will take place from 29 June to 1 July 2027 at Okayama University in Okayama, Japan. The programme will bring together participants for two and a half days of interactive workshops focused on feminist economic thought, methodologies, and policy applications.",
-    "status": "open",
+    "status": "closed",
     "details": {
       "overview": "Applications are invited for the 5th International Association for Feminist Economics (IAFFE) Feminist Economics School 2027, an intensive educational programme designed for individuals who want to deepen their understanding of feminist economics, its research methods, and its practical applications in policy, activism, and professional work. The 2027 Feminist Economics School will take place from 29 June to 1 July 2027 at Okayama University in Okayama, Japan. The programme will bring together participants for two and a half days of interactive workshops focused on feminist economic thought, methodologies, and policy applications.",
       "whoCanApply": [
@@ -1112,7 +1112,7 @@
       "https://opportunitiesforyouth.org/2026/10/12/iaffes-2nd-feminist-economics-school-call-for-applicationsfully-funded/"
     ],
     "lastVerified": "2026-10-17",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-10-17",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1135,7 +1135,7 @@
     "url": "https://ais.americancouncils.org/cgi-bin/WebObjects/AIR.woa/wa/login?brand=ysealipe",
     "ethiopiansEligible": true,
     "description": "The Young Southeast Asian Leaders Initiative Professional Exchange (YSEALI PE) is inviting eligible young professionals from Southeast Asia to apply for an international exchange programme designed to strengthen leadership, professional development, and collaboration between Southeast Asian and American organisations. Supported by the U.S. Department of State and funded by the U.S. Government, the YSEALI Professional Exchange provides participants with an opportunity to work alongside public, private, and nonprofit organisations in the United States.",
-    "status": "open",
+    "status": "closed",
     "details": {
       "overview": "The Young Southeast Asian Leaders Initiative Professional Exchange (YSEALI PE) is inviting eligible young professionals from Southeast Asia to apply for an international exchange programme designed to strengthen leadership, professional development, and collaboration between Southeast Asian and American organisations. Supported by the U.S. Department of State and funded by the U.S. Government, the YSEALI Professional Exchange provides participants with an opportunity to work alongside public, private, and nonprofit organisations in the United States.",
       "whoCanApply": [
@@ -1165,7 +1165,7 @@
       "https://opportunitiesforyouth.org/2026/10/22/young-southeast-asian-leaders-initiative-professional-fellows-program-2023-call-for-applications-fully-fundedusa/"
     ],
     "lastVerified": "2026-10-23",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-10-23",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1188,7 +1188,7 @@
     "url": "https://kamerun.fes.de/e/jeunes-leaders-young-leaders-2027.html",
     "ethiopiansEligible": true,
     "description": "Applications are now open for the 2027 Friedrich-Ebert-Stiftung Young Leaders Programme, an initiative dedicated to strengthening the political participation of young men and women involved in civil society, trade unions, and political parties in Cameroon. For the 2027 edition, 25 young women and men will be selected to participate in 8 two-day training sessions (Thursday to Friday), organized at the end of each month from March to December 2027, either in person or online (Zoom). These sessions will cover a variety of topics: political leadership, strategic communication, democratic values, and operational management tools.",
-    "status": "open",
+    "status": "closed",
     "details": {
       "overview": "Applications are now open for the 2027 Friedrich-Ebert-Stiftung Young Leaders Programme, an initiative dedicated to strengthening the political participation of young men and women involved in civil society, trade unions, and political parties in Cameroon. For the 2027 edition, 25 young women and men will be selected to participate in 8 two-day training sessions (Thursday to Friday), organized at the end of each month from March to December 2027, either in person or online (Zoom). These sessions will cover a variety of topics: political leadership, strategic communication, democratic values, and operational management tools.",
       "whoCanApply": [],
@@ -1206,7 +1206,7 @@
       "https://www.opportunitiesforafricans.com/the-friedrich-ebert-stiftung-young-leaders-programme-2027-for-young-cameroonians/"
     ],
     "lastVerified": "2026-11-05",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-05",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1258,7 +1258,7 @@
       "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1310,7 +1310,7 @@
       "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/"
     ],
     "lastVerified": "2026-12-01",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-01",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1351,7 +1351,7 @@
       "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1394,7 +1394,7 @@
       "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/"
     ],
     "lastVerified": "2026-12-07",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-07",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1437,7 +1437,7 @@
       "https://www.opportunitiesforafricans.com/the-french-african-foundation-young-leaders-program-2027/"
     ],
     "lastVerified": "2026-11-19",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-19",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1484,7 +1484,7 @@
       "https://www.opportunitiesforafricans.com/the-microsoft-datacenter-academy-skilling-bootcamp-for-africans-and-emea-learners/"
     ],
     "lastVerified": "2026-11-19",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-19",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1535,7 +1535,7 @@
       "https://opportunitiesforyouth.org/2026/11/27/sara-davies-young-entrepreneurs-academy-2027-win-a-1000-business-development-bursary-expert-coaching-and-six-months-of-mentoring-in-the-uk/"
     ],
     "lastVerified": "2026-11-29",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-29",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1588,7 +1588,7 @@
       "https://www.opportunitiesforafricans.com/the-acumen-green-rise-east-africa-fellowship-2027-6-month-leadership-program/"
     ],
     "lastVerified": "2026-11-25",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-25",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1631,7 +1631,7 @@
       "https://opportunitiesforyouth.org/2026/12/07/eabc-consultancy-2026-apply-for-climate-risk-energy-efficiency-and-green-investment-assessment-across-east-africa/"
     ],
     "lastVerified": "2026-12-07",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-07",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1653,7 +1653,7 @@
     "url": "https://www.intgovforum.org",
     "ethiopiansEligible": true,
     "description": "Internet Governance Forum (IGF) Youth Fellowship in Rotates (Dec). Funding: Full. For: 18–35.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "unreachable"
   },
   {
@@ -1672,7 +1672,7 @@
     "url": "https://blackinai.github.io",
     "ethiopiansEligible": true,
     "description": "AfricArXiv / Black in AI workshop (NeurIPS) in Global (Dec). Funding: Travel grants. For: Researchers.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -1691,7 +1691,7 @@
     "url": "https://www.nobelpeacecenter.org",
     "ethiopiansEligible": false,
     "description": "Nobel Peace Prize Forum / Nobel Week Dialogue youth in Norway / Sweden (Dec). Funding: Travel grants. For: Youth.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -1788,7 +1788,7 @@
       "https://opportunitiesforyouth.org/2026/11/19/camp-rising-sun-by-the-louis-august-jonas-foundation-fully-funded-summer-leadership-program-in-new-york/"
     ],
     "lastVerified": "2026-11-21",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-21",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -1836,11 +1836,59 @@
       "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/"
     ],
     "lastVerified": "2026-12-04",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-04",
     "origin": "discovered",
     "dateConfirmed": false,
     "checkStatus": "reachable"
+  },
+  {
+    "id": "nature-positive-universities-student-ambassador-programme-27",
+    "title": "Nature Positive Universities Student Ambassador Programme /27",
+    "location": "See official site",
+    "when": "2 Feb 2027",
+    "startDate": "2027-02-02",
+    "deadline": "2027-01-03",
+    "funding": "Partial funding — see official page",
+    "fundingType": "partial",
+    "audience": "The programme is open to students who are currently studying at a university, college, or other higher education…",
+    "age": {
+      "min": null,
+      "max": null
+    },
+    "url": "https://www.naturepositiveuniversities.net/student-ambassadors/",
+    "ethiopiansEligible": true,
+    "description": "Are you a university student passionate about environmental sustainability, biodiversity conservation, climate action, and protecting nature? The Nature Positive Universities Student Ambassador Programme 2026/27 is inviting applications from students currently enrolled at universities, colleges, and other higher education institutions around the world. The international programme offers students an opportunity to become part of a global network of young environmental advocates working to make their campuses and communities more nature-positive.",
+    "status": "open",
+    "details": {
+      "overview": "Are you a university student passionate about environmental sustainability, biodiversity conservation, climate action, and protecting nature? The Nature Positive Universities Student Ambassador Programme 2026/27 is inviting applications from students currently enrolled at universities, colleges, and other higher education institutions around the world. The international programme offers students an opportunity to become part of a global network of young environmental advocates working to make their campuses and communities more nature-positive.",
+      "whoCanApply": [
+        "The programme is open to students who are currently studying at a university, college, or other higher education institution.",
+        "This is an important eligibility condition: the opportunity is specifically intended for currently enrolled students and is not presented as a general programme for graduates or members of the public who are no longer studying.",
+        "Students from institutions that have not made a Nature Positive Pledge are also welcome to participate. There is no limit to the number of students who can sign up from the same institution.",
+        "Although support from staff members at a student’s institution is encouraged, it is not compulsory.",
+        "The announcement does not specify a particular academic discipline, nationality, or country restriction. Its invitation is directed towards students from universities, colleges, and higher education institutions internationally."
+      ],
+      "benefits": [
+        "The 2026/27 programme will cover several topics connected to biodiversity, sustainability, environmental responsibility, and the development of green skills."
+      ],
+      "howToApply": [
+        "Interested students should visit the official Nature Positive Universities Student Ambassador Programme webpage and complete the online application form using the application link provided on the page.",
+        "Before applying, prospective participants should review the programme details, including the six-month duration, weekly volunteering commitment, workshop expectations, and certification requirements.",
+        "Applicants should ensure that they are currently enrolled at a university, college, or other higher education institution, as the programme is specifically open to students.",
+        "Application deadline: Sunday, 3 January 2027."
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.naturepositiveuniversities.net/student-ambassadors/",
+      "https://opportunitiesforyouth.org/2026/12/11/nature-positive-universities-student-ambassador-programme-2026-27-applications-open-for-students-worldwide/"
+    ],
+    "lastVerified": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "discoveredAt": "2026-12-11",
+    "origin": "discovered",
+    "dateConfirmed": true
   },
   {
     "id": "changemakers-for-responsible-tech-ai-programme-for-young-changemakers",
@@ -1890,7 +1938,7 @@
       "https://www.opportunitiesforafricans.com/the-changemakers-for-responsible-tech-ai-programme-2027/"
     ],
     "lastVerified": "2026-12-01",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-01",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1939,7 +1987,7 @@
       "https://www.opportunitiesforafricans.com/the-robertson-foundation-for-government-rfg-global-governance-leadership-lab-2027/"
     ],
     "lastVerified": "2026-11-25",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-25",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -1995,7 +2043,7 @@
       "https://www.opportunitiesforafricans.com/the-international-institute-for-applied-systems-analysis-iiasa-young-scientists-summer-program-2027/"
     ],
     "lastVerified": "2026-10-21",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-10-21",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2046,7 +2094,7 @@
       "https://www.opportunitiesforafricans.com/the-international-agency-for-research-on-cancer-iarc-summer-school-2027/"
     ],
     "lastVerified": "2026-11-27",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-27",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2098,7 +2146,7 @@
       "https://www.opportunitiesforafricans.com/idice-digital-and-creative-skills-bootcamp-2027-for-young-nigerians/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2120,8 +2168,58 @@
     "url": "https://cda.org",
     "ethiopiansEligible": false,
     "description": "Youth Action Summit 2027 in Germany (11–14 Jan 2027). Funding: Full/partial. For: 18–35.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "vienna-biocenter-summer-school-talents-for-future-program-for-young-sc",
+    "title": "Vienna BioCenter Summer School Talents for Future Program for Young Scientists from Developing Countries",
+    "location": "Vienna, Austria",
+    "when": "31 Aug 2027",
+    "startDate": "2027-08-31",
+    "deadline": "2027-01-11",
+    "funding": "Fully funded",
+    "fundingType": "full",
+    "audience": "Be enrolled in a university degree in a life science or related field, or have written confirmation of intended…",
+    "age": {
+      "min": null,
+      "max": null
+    },
+    "url": "https://training.vbc.ac.at/summer-school/talents-for-future/",
+    "ethiopiansEligible": true,
+    "description": "Applications are now open for the 2027 Vienna BioCenter Summer School. Talents for Future fellows join the Vienna BioCenter for three months – one of Europe’s most dynamic life-science campuses, home to six world-class institutes. This three-month, fully funded research placement is for students who have the curiosity and drive to pursue a research career but haven’t yet had access to international research infrastructure, mentorship, or the professional networks that more resourced peers take for granted. No prior lab experience required. What matters is your motivation, your scientific potential, and your commitment to learning.",
+    "status": "open",
+    "details": {
+      "overview": "Applications are now open for the 2027 Vienna BioCenter Summer School. Talents for Future fellows join the Vienna BioCenter for three months – one of Europe’s most dynamic life-science campuses, home to six world-class institutes. This three-month, fully funded research placement is for students who have the curiosity and drive to pursue a research career but haven’t yet had access to international research infrastructure, mentorship, or the professional networks that more resourced peers take for granted. No prior lab experience required. What matters is your motivation, your scientific potential, and your commitment to learning.",
+      "whoCanApply": [
+        "Be enrolled in a university degree in a life science or related field, or have written confirmation of intended enrollment from your university’s registrar",
+        "Have completed at least 2 full years of university study",
+        "Not be enrolled in, nor have completed, a PhD",
+        "Be available for the full program: 1 June – 31 August 2027",
+        "Study at one of the countries listed (see below).",
+        "No prior lab experience needed. We’re looking for motivation and potential – not an impressive CV.",
+        "The program especially welcome applications from first-generation university students; students at institutions with limited research infrastructure; students with no prior research placements or scientific mentors; and students from countries where access to world-class research training is genuinely constrained."
+      ],
+      "benefits": [
+        "Monthly stipend of approximately €820 net (amount after tax), fully funded accommodation, a Vienna public transport card, visa cost coverage, and travel reimbursement. Medical insurance is part of the employment contract. No application fee."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (training.vbc.ac.at)",
+        "Prepare a short CV and a motivation statement",
+        "Submit the application before 11 January 2027",
+        "Start your visa appointment early once accepted — Ethiopian passports need visas for most hosts"
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://training.vbc.ac.at/summer-school/talents-for-future/",
+      "https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/"
+    ],
+    "lastVerified": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "discoveredAt": "2026-12-11",
+    "origin": "discovered",
+    "dateConfirmed": true
   },
   {
     "id": "the-itu-secretary-general-s-youth-advisory-board-cohort-2-for-young-le",
@@ -2169,7 +2267,7 @@
       "https://www.opportunitiesforafricans.com/the-itu-secretary-generals-youth-advisory-board-cohort-2/"
     ],
     "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-23",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2218,11 +2316,112 @@
       "https://www.opportunitiesforafricans.com/the-unaoc-generation-dialogue-2027-for-young-peacebuilders-and-youth-led-organizations-across-africa/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-12-05",
     "origin": "discovered",
     "dateConfirmed": false,
     "checkStatus": "unreachable"
+  },
+  {
+    "id": "united-nations-convention-to-combat-desertification-unccd-land-heroes",
+    "title": "United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative for youth-led/serving organizations (USD 1,000 grant)",
+    "location": "See official site",
+    "when": "Apply by 15 Jan 2027",
+    "startDate": null,
+    "deadline": "2027-01-15",
+    "funding": "Fully funded",
+    "fundingType": "full",
+    "audience": "This global call is open to individuals aged 18 to 32 and to youth-led or youth-serving organizations",
+    "age": {
+      "min": null,
+      "max": null
+    },
+    "url": "https://www.unccd.int/news-stories/notifications/call-applications-become-next-unccd-land-hero",
+    "ethiopiansEligible": true,
+    "description": "Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part of the Land for Life Programme, the UNCCD Land Heroes initiative recognizes and supports young people who lead action against desertification, land degradation and drought. Its goal is to raise awareness, share success stories and engage young people in implementing the Convention. The first cohort of 10 Land Heroes was selected in 2020. The second cohort was announced on Desertification and Drought Day, 17 June 2024, in Bonn.",
+    "status": "open",
+    "details": {
+      "overview": "Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part of the Land for Life Programme, the UNCCD Land Heroes initiative recognizes and supports young people who lead action against desertification, land degradation and drought. Its goal is to raise awareness, share success stories and engage young people in implementing the Convention. The first cohort of 10 Land Heroes was selected in 2020. The second cohort was announced on Desertification and Drought Day, 17 June 2024, in Bonn.",
+      "whoCanApply": [
+        "This global call is open to individuals aged 18 to 32 and to youth-led or youth-serving organizations. You may apply directly or nominate a young person or an eligible organization, following the consent requirements outlined in the application form."
+      ],
+      "benefits": [
+        "The proposed programme combines recognition, learning opportunities and a chance to contribute to the work of the Convention. The final package of benefits is expected to include:",
+        "Visibility through UNCCD interviews, website and social media, with opportunities for media engagement",
+        "Mentorship in leadership, communication and project management",
+        "Opportunities to contribute to advocacy, youth talks, workshops, consultations and content creation, including blogs and opinion pieces",
+        "Exchanges with other Land Heroes, including potential joint projects",
+        "Opportunities to participate in UNCCD meetings, including COP and CRIC sessions or youth forums",
+        "Each selected Land Hero will receive a grant of USD 1,000 to further develop their activities. Participation in meetings and forums, travel support, invitations and external media coverage remain subject to relevant arrangements and the availability of funds."
+      ],
+      "howToApply": [
+        "Complete the application form. Select the category that best describes your initiative and explain its impact, your leadership role, the innovative approaches you use, the partnerships established through your work and how you communicate with your audience.",
+        "Applications and supporting materials should be submitted in English.",
+        "Photos or a short video can help illustrate your work. Multimedia is optional and production quality is not part of the selection criteria. Consult the form for approved formats, file limits and consent requirements.",
+        "Apply by 15 January 2027 at 23:59 Central European Time (CET).",
+        "For questions about eligibility, the application process or difficulties accessing the form, please contact [email protected]."
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.unccd.int/news-stories/notifications/call-applications-become-next-unccd-land-hero",
+      "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/"
+    ],
+    "lastVerified": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "discoveredAt": "2026-12-11",
+    "origin": "discovered",
+    "dateConfirmed": false
+  },
+  {
+    "id": "create-regional-journalist-resilience-training-program-for-southern-af",
+    "title": "CREATE Regional Journalist Resilience Training Program for Southern African Journalists",
+    "location": "Johannesburg, South Africa",
+    "when": "Apply by 31 Jan 2027",
+    "startDate": null,
+    "deadline": "2027-01-31",
+    "funding": "Fully funded",
+    "fundingType": "full",
+    "audience": "Up to 35 years",
+    "age": {
+      "min": null,
+      "max": 35
+    },
+    "url": "https://sanef.org.za/call-for-applications-create-regional-journalist-resilience-training-2027/",
+    "ethiopiansEligible": true,
+    "description": "Applications are now open for the 2027 CREATE Regional Journalist Resilience Training Program. The CREATE (Capacitating Resilience, Enhancing Accountability and Transforming the Environment) Project invites applications from journalists in South Africa, Zimbabwe, Botswana, Namibia and Eswatini to participate in the CREATE Regional Journalist Resilience training. Implemented by Lawyers for Human Rights (LHR), Amnesty International South Africa (AISA) and the South African National Editors’ Forum (SANEF), the CREATE Project seeks to strengthen the protection, resilience and professional capacity of journalists as human rights defenders across the Southern African region.",
+    "status": "open",
+    "details": {
+      "overview": "Applications are now open for the 2027 CREATE Regional Journalist Resilience Training Program. The CREATE (Capacitating Resilience, Enhancing Accountability and Transforming the Environment) Project invites applications from journalists in South Africa, Zimbabwe, Botswana, Namibia and Eswatini to participate in the CREATE Regional Journalist Resilience training. Implemented by Lawyers for Human Rights (LHR), Amnesty International South Africa (AISA) and the South African National Editors’ Forum (SANEF), the CREATE Project seeks to strengthen the protection, resilience and professional capacity of journalists as human rights defenders across the Southern African region.",
+      "whoCanApply": [
+        "Journalists",
+        "Freelance journalists",
+        "Community media practitioners",
+        "Editors",
+        "Investigative journalists",
+        "Radio journalists",
+        "Television journalists"
+      ],
+      "benefits": [
+        "The FirstRand Laurie Dippenaar International postgraduate study Scholarships 2021 for..."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (sanef.org.za)",
+        "Prepare a short CV and a motivation statement",
+        "Submit the application before 31 January 2027",
+        "Start your visa appointment early once accepted — Ethiopian passports need visas for most hosts"
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://sanef.org.za/call-for-applications-create-regional-journalist-resilience-training-2027/",
+      "https://www.opportunitiesforafricans.com/the-create-regional-journalist-resilience-training-program-2027/"
+    ],
+    "lastVerified": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "discoveredAt": "2026-12-11",
+    "origin": "discovered",
+    "dateConfirmed": false
   },
   {
     "id": "st-gallen-symposium-global-ideas-competition-chf-20-000-prize-expenses",
@@ -2271,11 +2470,61 @@
       "https://www.opportunitiesforafricans.com/st-gallen-symposium-global-ideas-competition-2027/"
     ],
     "lastVerified": "2026-11-03",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-03",
     "origin": "discovered",
     "dateConfirmed": false,
     "checkStatus": "reachable"
+  },
+  {
+    "id": "critical-emerging-technologies-exchange-programme-for-emerging-technol",
+    "title": "Critical Emerging Technologies Exchange Programme for Emerging Technology Professionals",
+    "location": "USA",
+    "when": "Apply by 02 Feb 2027",
+    "startDate": null,
+    "deadline": "2027-02-02",
+    "funding": "Fully funded",
+    "fundingType": "full",
+    "audience": "Be a citizen and resident of one of an eligible country: Australia, Argentina, Costa Rica, Finland, India, Japan,…",
+    "age": {
+      "min": null,
+      "max": null
+    },
+    "url": "https://www.techleaderscetexchange.org/",
+    "ethiopiansEligible": true,
+    "description": "Applications are now open for the 2027 TechLeaders Professional Exchange Programme. TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a U.S. Department of State exchange program designed to strengthen partnerships between emerging tech professionals between 25 and 40 years old from any of the 16 TechLeaders countries and the United States in sectors such as super intelligence, space technology, biotechnology/health technology, supply chain/cold chain technology, and agricultural technology.",
+    "status": "open",
+    "details": {
+      "overview": "Applications are now open for the 2027 TechLeaders Professional Exchange Programme. TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a U.S. Department of State exchange program designed to strengthen partnerships between emerging tech professionals between 25 and 40 years old from any of the 16 TechLeaders countries and the United States in sectors such as super intelligence, space technology, biotechnology/health technology, supply chain/cold chain technology, and agricultural technology.",
+      "whoCanApply": [
+        "Be a citizen and resident of one of an eligible country: Australia, Argentina, Costa Rica, Finland, India, Japan, Jordan, Kenya, Kyrgyz Republic, Mexico, Morocco, Netherlands, Pakistan, Peru, Republic of Korea, or Sweden. Applicants living outside of the 16 eligible countries or on a long-term program will not be considered eligible to apply.",
+        "Be 25 to 40 years old at the time of application (Born between December 2, 1985 and February 2, 2002).",
+        "Have at least two years of professional experience and be currently employed in a critical emerging technology sector: Super Intelligence, Space Technology, Biotechnology/Health Technology, Supply Chain/Cold Chain Technology, or Agricultural Technology.",
+        "Demonstrate strong leadership potential and a commitment to innovation in their field.",
+        "Be proficient in spoken and written English.",
+        "Be able to travel to the United States for the full seven-week exchange program.",
+        "Be willing to collaborate with a U.S. mentor to design a reciprocal exchange project."
+      ],
+      "benefits": [
+        "If selected as a finalist, the U.S. Department of State will cover costs associated with international travel, visa, and living costs in the U.S. There are no required costs to participants."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (techleaderscetexchange.org)",
+        "Prepare a short CV and a motivation statement",
+        "Submit the application before 02 February 2027",
+        "Start your visa appointment early once accepted — Ethiopian passports need visas for most hosts"
+      ],
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.techleaderscetexchange.org/",
+      "https://www.opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027/"
+    ],
+    "lastVerified": "2026-12-11",
+    "lastChecked": "2026-12-11",
+    "discoveredAt": "2026-12-11",
+    "origin": "discovered",
+    "dateConfirmed": false
   },
   {
     "id": "heidelberg-laureate-forum-for-young-researchers-in-computer-science-an",
@@ -2325,7 +2574,7 @@
       "https://www.opportunitiesforafricans.com/the-heidelberg-laureate-forum-2027/"
     ],
     "lastVerified": "2026-11-27",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-27",
     "origin": "discovered",
     "dateConfirmed": true,
@@ -2347,7 +2596,7 @@
     "url": "https://www.hpair.org",
     "ethiopiansEligible": false,
     "description": "Harvard Project for Asian & International Relations (HPAIR) in Asia / Boston (Aug / Feb). Funding: Scholarships available. For: University students.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2366,7 +2615,7 @@
     "url": "https://www.tonyelumelufoundation.org",
     "ethiopiansEligible": true,
     "description": "Tony Elumelu Foundation Entrepreneurship Programme in Online + Lagos forum (Jan–Mar apply). Funding: $5,000 seed + training. For: 18+.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2385,7 +2634,7 @@
     "url": "https://ecosoc.un.org",
     "ethiopiansEligible": true,
     "description": "UN Youth Forum (ECOSOC) in New York (April). Funding: Partial/full via sponsors. For: 18–30.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2404,7 +2653,7 @@
     "url": "https://www.cugh.org",
     "ethiopiansEligible": false,
     "description": "Global Health Conference – CUGH travel awards in USA (Mar–Apr). Funding: Travel grants. For: Students.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2453,7 +2702,7 @@
       "https://opportunitiesforyouth.org/2026/11/05/european-youth-event-2027-eye2027-european-parliament-opens-call-for-youth-groups-to-receive-financial-support-to-participate-in-strasbourg/"
     ],
     "lastVerified": "2026-11-13",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "discoveredAt": "2026-11-13",
     "origin": "discovered",
     "dateConfirmed": false,
@@ -2475,7 +2724,7 @@
     "url": "https://www.datascienceafrica.org",
     "ethiopiansEligible": true,
     "description": "Data Science Africa Summer School in Africa (Jun–Jul). Funding: Travel grants. For: Students.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2494,7 +2743,7 @@
     "url": "https://deeplearningindaba.com",
     "ethiopiansEligible": true,
     "description": "Google / Deep Learning Indaba in Africa (rotates) (Aug–Sept). Funding: Travel grants. For: Students, researchers.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2513,7 +2762,7 @@
     "url": "https://www.mandelawashingtonfellowship.org",
     "ethiopiansEligible": true,
     "description": "Mandela Washington Fellowship (YALI) in USA (Jun–Jul 2027 (apply Sept–Oct 2026)). Funding: Full. For: 25–35.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2533,7 +2782,7 @@
     "url": "https://www.oneyoungworld.com",
     "ethiopiansEligible": true,
     "description": "One Young World Summit – Leading Africa Scholarship in Cape Town, South Africa (3–6 Nov 2026). Funding: Full (flights, hotel, fees). For: 18–30.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2553,7 +2802,7 @@
     "url": "https://www.coe.int/en/web/world-forum-democracy",
     "ethiopiansEligible": true,
     "description": "World Forum for Democracy (Council of Europe) in Strasbourg, France (31 Oct – 4 Nov 2026). Funding: Full for youth delegates. For: 18–30.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "unreachable",
     "dateConfirmed": false
   },
@@ -2573,7 +2822,7 @@
     "url": "https://www.sdgsummit.org",
     "ethiopiansEligible": false,
     "description": "SDG Innovation Summit in Malaysia (19–22 Nov 2026). Funding: Flights, visa, hotel, meals. For: Students / youth.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "unreachable",
     "dateConfirmed": false
   },
@@ -2593,7 +2842,7 @@
     "url": "https://asef.org",
     "ethiopiansEligible": false,
     "description": "ASEF LinkUp / ASEF Seminar in Slovenia / Mongolia (Oct–Nov 2026). Funding: Full. For: 18–30 (check country list).",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2613,7 +2862,7 @@
     "url": "https://falling-walls.com",
     "ethiopiansEligible": true,
     "description": "Falling Walls Lab Ethiopia -> Berlin Finale in Addis -> Berlin (Nov). Funding: Full for winner. For: Students / researchers.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable",
     "dateConfirmed": false
   },
@@ -2633,8 +2882,8 @@
     "url": "https://afrileadnetwork.org",
     "ethiopiansEligible": true,
     "description": "DLL Conference (AfriLead Network) in Zanzibar, Tanzania (2026). Funding: Full. For: Young African professionals.",
-    "lastChecked": "2026-12-09",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-11",
+    "checkStatus": "unreachable"
   },
   {
     "id": "yali-regional-leadership-center-east-africa",
@@ -2652,7 +2901,7 @@
     "url": "https://yalieastafrica.org",
     "ethiopiansEligible": true,
     "description": "YALI Regional Leadership Center East Africa in Nairobi, Kenya (Multiple cohorts). Funding: Full. For: 18–35.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2671,7 +2920,7 @@
     "url": "https://au.int/en/youth",
     "ethiopiansEligible": true,
     "description": "Africa Youth Summit / AU Youth Forum in Rotates (Addis often) (Yearly). Funding: Full. For: 15–35.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "unreachable"
   },
   {
@@ -2690,7 +2939,7 @@
     "url": "https://www.itu.int/generationconnect",
     "ethiopiansEligible": true,
     "description": "ITU Generation Connect in Global (Various). Funding: Travel grants. For: 18–29.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2709,7 +2958,7 @@
     "url": "https://gsw.mit.edu",
     "ethiopiansEligible": false,
     "description": "MIT Global Startup Workshop / MIT Africa Innovate in Rotates (Spring). Funding: Partial. For: Entrepreneurs.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2728,7 +2977,7 @@
     "url": "https://acumen.org/fellowships",
     "ethiopiansEligible": true,
     "description": "Ashoka / Acumen Fellowships in Global/East Africa (Rolling). Funding: Full. For: Social entrepreneurs.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
@@ -2747,7 +2996,7 @@
     "url": "https://careers.un.org",
     "ethiopiansEligible": true,
     "description": "WHO / UNICEF / UNDP Youth Internships & Forums in Addis (UNECA, AU HQ) (Rolling). Funding: Stipend. For: 18–32.",
-    "lastChecked": "2026-12-09",
+    "lastChecked": "2026-12-11",
     "checkStatus": "reachable"
   },
   {
