@@ -1919,7 +1919,7 @@
       "auto-collected"
     ],
     "description": "The University of Barcelona School of Economics, in collaboration with the Institut d’Economia de Barcelona (IEB), is inviting applications for its PhD Fellowship in Energy and Climate Economics 2027 in Spain. This is an excellent opportunity for qualified graduates with a strong academic background in economics who wish to pursue doctoral research in energy economics, climate economics, behavioural economics, and the transition towards renewable energy.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "The University of Barcelona School of Economics, in collaboration with the Institut d’Economia de Barcelona (IEB), is inviting applications for its PhD Fellowship in Energy and Climate Economics 2027 in Spain. This is an excellent opportunity for qualified graduates with a strong academic background in economics who wish to pursue doctoral research in energy economics, climate economics, behavioural economics, and the transition towards renewable energy.",
@@ -2269,7 +2269,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -2792,7 +2792,7 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -3009,7 +3009,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -3248,7 +3248,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -3330,7 +3330,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -3467,6 +3467,92 @@
     "lastVerified": "2026-11-17",
     "lastChecked": "2026-11-17",
     "discoveredAt": "2026-11-17",
+    "origin": "discovered"
+  },
+  {
+    "id": "lund-university-phd-positions-in-political-science-and-sustainability",
+    "title": "Lund University PhD Positions in Political Science and Sustainability Science – Fully Funded 4-Year Doctoral Opportunities in Sweden",
+    "provider": "lu.varbi.com",
+    "country": "Sweden",
+    "countries": [
+      "Sweden"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "The PhD programme in Political Science consists of 240 credits, equivalent to four years of full-time doctoral studies",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "required"
+    },
+    "deadline": "2027-01-06",
+    "deadlineText": "Application deadline: 06 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://lu.varbi.com/en/what:job/jobID:999008/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The Lund University PhD Positions in Political Science and Sustainability Science 2027 are inviting applications from qualified graduates and prospective researchers interested in pursuing doctoral studies in climate policy, environmental governance, climate justice, political science and sustainability research. Lund University in Sweden is recruiting two doctoral researchers to join its FORMAS-funded Centre for Residual Emissions Studies (CREST), a multidisciplinary research centre investigating the role of greenhouse gas emissions that may remain in a net-zero society.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Lund University PhD Positions in Political Science and Sustainability Science 2027 are inviting applications from qualified graduates and prospective researchers interested in pursuing doctoral studies in climate policy, environmental governance, climate justice, political science and sustainability research. Lund University in Sweden is recruiting two doctoral researchers to join its FORMAS-funded Centre for Residual Emissions Studies (CREST), a multidisciplinary research centre investigating the role of greenhouse gas emissions that may remain in a net-zero society.",
+      "whoCanApply": [
+        "Applicants must satisfy Lund University’s general and specific admission requirements for third-cycle doctoral studies.",
+        "Applicants must meet at least one of the following educational requirements:",
+        "Have been awarded a second-cycle qualification, such as a Master’s degree.",
+        "Have completed courses comprising at least 240 credits, of which at least 60 credits were awarded at the second-cycle level.",
+        "Have acquired substantially equivalent knowledge through education or academic qualifications obtained in Sweden or another country.",
+        "Applicants must also demonstrate that they have the academic ability required to benefit from doctoral studies.",
+        "Have completed at least 60 credits in Political Science or an equivalent amount of relevant academic study."
+      ],
+      "benefits": [
+        "The PhD programme in Political Science consists of 240 credits, equivalent to four years of full-time doctoral studies.",
+        "The programme concludes with the public defence of a printed doctoral thesis.",
+        "The successful candidate will receive a salary from Lund University throughout the four-year employment period.",
+        "The main responsibility of the doctoral student is to complete the PhD programme and conduct the research required for the doctoral thesis.",
+        "However, the position may also involve departmental responsibilities, particularly teaching, amounting to a maximum of 20 per cent of full-time working hours.",
+        "Where departmental duties are included, the doctoral appointment will be extended accordingly.",
+        "The Sustainability Science PhD programme consists of 240 credits, equivalent to four years of full-time doctoral studies."
+      ],
+      "howToApply": [
+        "The two positions are designed for candidates with different academic interests and research backgrounds.",
+        "The Political Science PhD is particularly relevant to applicants interested in political institutions, climate governance, public policy, political economy, corporate climate strategies and the role of different societal actors in shaping environmental decisions.",
+        "It is a suitable research direction for candidates who want to investigate how political and economic interests influence climate policy and how institutions justify decisions about residual emissions.",
+        "The Sustainability Science PhD is more suitable for candidates interested in climate justice, environmental law, political ecology, environmental justice and the distribution of responsibilities associated with climate change.",
+        "It is particularly relevant to applicants who want to investigate questions about fairness, legal obligations, environmental rights and the societal consequences of climate policy.",
+        "Although the two positions overlap in their broader interest in residual emissions, applicants should pay close attention to their different academic entry requirements and research expectations before deciding which opportunity to pursue.",
+        "Both applications must be submitted electronically through Lund University’s recruitment system."
+      ],
+      "documents": [
+        "Applicants may submit any other documentation they consider relevant to supporting their application."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 06 January 2027.",
+        "Book IELTS/TOEFL in Addis Ababa early — test dates fill up weeks ahead.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://lu.varbi.com/en/what:job/jobID:999008/",
+      "https://opportunitiesforyouth.org/2026/12/13/lund-university-phd-positions-in-political-science-and-sustainability-science-2027-fully-funded-4-year-doctoral-opportunities-in-sweden/"
+    ],
+    "lastVerified": "2026-12-13",
+    "lastChecked": "2026-12-13",
+    "discoveredAt": "2026-12-13",
     "origin": "discovered"
   },
   {
@@ -3636,7 +3722,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -4445,8 +4531,8 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-13",
+    "checkStatus": "reachable"
   },
   {
     "id": "erasmus-mundus-joint-masters",
@@ -4524,7 +4610,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -4608,7 +4694,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -4691,7 +4777,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -4926,8 +5012,8 @@
       "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
-    "lastVerified": "2026-11-23",
-    "lastChecked": "2026-12-11",
+    "lastVerified": "2026-12-13",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -6056,7 +6142,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -6143,7 +6229,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -6230,7 +6316,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -6464,7 +6550,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -7018,7 +7104,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -7104,7 +7190,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -7420,7 +7506,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -7578,7 +7664,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -7964,8 +8050,8 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-13",
+    "checkStatus": "reachable"
   },
   {
     "id": "african-leadership-university-mcf",
@@ -8048,7 +8134,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -8198,7 +8284,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -8285,7 +8371,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -8527,7 +8613,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -8670,7 +8756,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -8756,7 +8842,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -8838,7 +8924,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -8926,7 +9012,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -9019,7 +9105,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -9188,7 +9274,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -9273,7 +9359,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -9355,7 +9441,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -9510,7 +9596,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -9599,7 +9685,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -9684,7 +9770,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -9771,7 +9857,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -9859,8 +9945,8 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-13",
+    "checkStatus": "reachable"
   },
   {
     "id": "chevening-scholarships",
@@ -9938,7 +10024,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10020,7 +10106,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10109,7 +10195,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10197,7 +10283,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "unreachable"
   },
   {
@@ -10282,7 +10368,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10364,7 +10450,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10443,7 +10529,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10523,7 +10609,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   },
   {
@@ -10607,7 +10693,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-11",
+    "lastChecked": "2026-12-13",
     "checkStatus": "reachable"
   }
 ]
