@@ -2001,7 +2001,7 @@
       "auto-collected"
     ],
     "description": "Are you passionate about engineering, innovation, technology, and solving real-world problems? The Dyson Institute of Engineering and Technology offers an exciting opportunity for aspiring engineers to pursue an undergraduate engineering programme while gaining practical experience in an innovative engineering environment. Applications for the 2027 entry Undergraduate Engineer Programme are scheduled to open on 16 November 2026, giving prospective applicants an opportunity to begin preparing for the admissions process. The programme is highly competitive and features a comprehensive selection process designed to identify students who can succeed both academically and professionally.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Are you passionate about engineering, innovation, technology, and solving real-world problems? The Dyson Institute of Engineering and Technology offers an exciting opportunity for aspiring engineers to pursue an undergraduate engineering programme while gaining practical experience in an innovative engineering environment. Applications for the 2027 entry Undergraduate Engineer Programme are scheduled to open on 16 November 2026, giving prospective applicants an opportunity to begin preparing for the admissions process. The programme is highly competitive and features a comprehensive selection process designed to identify students who can succeed both academically and professionally.",
@@ -2071,7 +2071,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2027 UNHCR Duolingo University Access Programme. The Duolingo University Access Program supports talented students in navigating international university admissions by providing guidance, resources, and support throughout the application process. The program aims to help students access higher education opportunities at universities around the world. The Duolingo University Access Program is an initiative of Duolingo in partnership with UNHCR. The program supports academically talented refugee students in accessing undergraduate education at universities around the world.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2027 UNHCR Duolingo University Access Programme. The Duolingo University Access Program supports talented students in navigating international university admissions by providing guidance, resources, and support throughout the application process. The program aims to help students access higher education opportunities at universities around the world. The Duolingo University Access Program is an initiative of Duolingo in partnership with UNHCR. The program supports academically talented refugee students in accessing undergraduate education at universities around the world.",
@@ -2147,7 +2147,7 @@
       "auto-collected"
     ],
     "description": "The Australian Government and Australian universities offer many scholarships for international students who want to study in Australia, from government awards for developing countries to research scholarships with a living stipend and university scholarships that cut tuition fees by half or more. scholars4dev.com lists the top Australia scholarships for international students below.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "The Australian Government and Australian universities offer many scholarships for international students who want to study in Australia, from government awards for developing countries to research scholarships with a living stipend and university scholarships that cut tuition fees by half or more. scholars4dev.com lists the top Australia scholarships for international students below.",
@@ -2269,7 +2269,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -2791,9 +2791,9 @@
       "https://www.daad-ghana.org/en/2024/10/04/in-country-in-region-scholarship-programme-2025-26/",
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
-    "lastVerified": "2026-12-05",
-    "lastChecked": "2026-12-13",
-    "checkStatus": "unreachable"
+    "lastVerified": "2026-12-15",
+    "lastChecked": "2026-12-15",
+    "checkStatus": "reachable"
   },
   {
     "id": "nanyang-president-s-graduate-scholarship-npgs-at-ntu-singapore",
@@ -3009,7 +3009,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -3248,7 +3248,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -3330,7 +3330,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -3722,7 +3722,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "unreachable"
   },
   {
@@ -4531,7 +4531,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -4610,7 +4610,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -4694,7 +4694,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -4777,7 +4777,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "unreachable"
   },
   {
@@ -5013,7 +5013,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -5469,6 +5469,66 @@
     "lastVerified": "2026-12-07",
     "lastChecked": "2026-12-07",
     "discoveredAt": "2026-12-07",
+    "origin": "discovered"
+  },
+  {
+    "id": "new-scholarships-in-the-netherlands-korea-singapore-and-sweden",
+    "title": "New Scholarships in the Netherlands, Korea, Singapore and Sweden",
+    "provider": null,
+    "country": "Netherlands",
+    "countries": [
+      "Netherlands"
+    ],
+    "level": [
+      "bachelor"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "Fully funded",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-15",
+    "deadlineText": "Application deadline: 15 January 2027 (published on scholars4dev.com)",
+    "url": "https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. Bachelors/Masters/PhD Degree. Study online with UK university partners. Several start dates each year. 13 scholarships from the Dutch government, international programmes and Dutch universities, many covering full tuition.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. Bachelors/Masters/PhD Degree. Study online with UK university partners. Several start dates each year. 13 scholarships from the Dutch government, international programmes and Dutch universities, many covering full tuition.",
+      "whoCanApply": [],
+      "benefits": [],
+      "howToApply": [
+        "Read the full call on the official page (scholars4dev.com)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 15 January 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 15 January 2027.",
+        "This entry was collected automatically from scholars4dev.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.scholars4dev.com/new-scholarships-in-the-netherlands-korea-singapore-and-sweden/"
+    ],
+    "lastVerified": "2026-12-15",
+    "lastChecked": "2026-12-15",
+    "discoveredAt": "2026-12-15",
     "origin": "discovered"
   },
   {
@@ -6142,7 +6202,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -6229,7 +6289,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -6316,7 +6376,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -6550,7 +6610,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -7104,7 +7164,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -7190,7 +7250,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -7426,6 +7486,66 @@
     "origin": "discovered"
   },
   {
+    "id": "asean-undergraduate-scholarships-at-national-university-of-singapore",
+    "title": "ASEAN Undergraduate Scholarships at National University of Singapore",
+    "provider": null,
+    "country": "Singapore",
+    "countries": [
+      "Singapore"
+    ],
+    "level": [
+      "bachelor"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "Not specified",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-17",
+    "deadlineText": "Application deadline: 17 February 2027 (published on scholars4dev.com)",
+    "url": "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "The National University of Singapore (NUS) offers the ASEAN Undergraduate Scholarship to outstanding students from ASEAN countries other than Singapore who start a full-time Bachelor’s degree at NUS. It pays 100% of subsidised tuition fees, an annual living allowance, an annual accommodation allowance and a one-time computer allowance. There is no separate scholarship application: all eligible students who apply for NUS undergraduate admission are considered. Full-time undergraduate (Bachelor’s) degree programmes at NUS, including double degree and joint degree programmes. The scholarship cannot be transferred to Dentistry, Law, Medicine or Music. Not specified.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The National University of Singapore (NUS) offers the ASEAN Undergraduate Scholarship to outstanding students from ASEAN countries other than Singapore who start a full-time Bachelor’s degree at NUS. It pays 100% of subsidised tuition fees, an annual living allowance, an annual accommodation allowance and a one-time computer allowance. There is no separate scholarship application: all eligible students who apply for NUS undergraduate admission are considered. Full-time undergraduate (Bachelor’s) degree programmes at NUS, including double degree and joint degree programmes. The scholarship cannot be transferred to Dentistry, Law, Medicine or Music. Not specified.",
+      "whoCanApply": [],
+      "benefits": [
+        "Not specified. NUS may decide not to award the scholarship if no candidate is of sufficient merit."
+      ],
+      "howToApply": [
+        "You do not need a separate scholarship application. Apply online for NUS undergraduate admission; for applicants with international qualifications or the IB Diploma, the application period is 16 December 2026 to 17 February 2027. Shortlisted candidates are invited by email to selection interviews, which are held between January and July, and are told the outcome by mid-July.",
+        "It is important to visit the official website (link found below) for detailed information on how to apply for this scholarship."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 17 February 2027.",
+        "This entry was collected automatically from scholars4dev.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.scholars4dev.com/asean-undergraduate-scholarships-national-university-of-singapore/"
+    ],
+    "lastVerified": "2026-12-15",
+    "lastChecked": "2026-12-15",
+    "discoveredAt": "2026-12-15",
+    "origin": "discovered"
+  },
+  {
     "id": "turkiye-burslari",
     "title": "Türkiye Scholarships (Türkiye Bursları)",
     "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
@@ -7506,7 +7626,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -7664,7 +7784,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -8050,7 +8170,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -8134,7 +8254,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -8284,7 +8404,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -8371,7 +8491,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "unreachable"
   },
   {
@@ -8613,7 +8733,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "unreachable"
   },
   {
@@ -8756,7 +8876,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -8842,7 +8962,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -8924,7 +9044,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9012,7 +9132,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9105,7 +9225,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "unreachable"
   },
   {
@@ -9274,7 +9394,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9359,7 +9479,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9441,7 +9561,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9596,7 +9716,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9685,7 +9805,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -9770,8 +9890,8 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-15",
+    "checkStatus": "reachable"
   },
   {
     "id": "koica-scholarship-program",
@@ -9857,7 +9977,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "unreachable"
   },
   {
@@ -9945,7 +10065,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10024,7 +10144,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10106,7 +10226,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10195,7 +10315,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10283,8 +10403,8 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
-    "checkStatus": "unreachable"
+    "lastChecked": "2026-12-15",
+    "checkStatus": "reachable"
   },
   {
     "id": "ashesi-university-mcf-scholars",
@@ -10368,7 +10488,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10450,7 +10570,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10529,8 +10649,80 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "olam-food-ingredients-ofi-regional-management-trainee-program-for-mba",
+    "title": "Olam Food Ingredients (ofi) Regional Management Trainee Program for MBA graduates",
+    "provider": "careers.ofi.com",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "business"
+    ],
+    "fundingType": "full",
+    "covers": "Learning & Development opportunities for both soft skills and professional skills",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "workYearsMin": 2
+    },
+    "deadline": "2027-12-31",
+    "deadlineText": "Application deadline: 31 December 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://careers.ofi.com/job/Accra-Regional-Management-Trainee-Programme/1457475600/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 Olam Food Ingredients (ofi) Regional Management Trainee Program. The ofi Regional Management Trainee Program 2027 is designed for MBA graduates with 0-2 years of experience who are passionate about building their career in the Agri Supply Chain Industry and Business Management. Selected candidates will embark on a 12-month intensive training program in key business operations. This training will offer a comprehensive understanding of Supply Chain Management and Business Operations, focusing on products like Coffee, Spices, and Edible Nuts, as well as essential support functions.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 Olam Food Ingredients (ofi) Regional Management Trainee Program. The ofi Regional Management Trainee Program 2027 is designed for MBA graduates with 0-2 years of experience who are passionate about building their career in the Agri Supply Chain Industry and Business Management. Selected candidates will embark on a 12-month intensive training program in key business operations. This training will offer a comprehensive understanding of Supply Chain Management and Business Operations, focusing on products like Coffee, Spices, and Edible Nuts, as well as essential support functions.",
+      "whoCanApply": [
+        "Have an MBA degree.",
+        "Up to 2 years of post-qualification experience",
+        "Strong communication skills having proficiency in both oral and written English.",
+        "Must be aspirational, have strong interpersonal skills, good aptitude and entrepreneur mindset.",
+        "Mobile across region",
+        "Strong Analytical Skills",
+        "Commercially minded"
+      ],
+      "benefits": [
+        "Learning & Development opportunities for both soft skills and professional skills.",
+        "Prospects for career development."
+      ],
+      "howToApply": [
+        "Application receiving: 10th Dec 2026 – 31st Jan 2027",
+        "Applications to be sent to the OFI Career Site .",
+        "Expected Joining period: July 2027"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 31 December 2027.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://careers.ofi.com/job/Accra-Regional-Management-Trainee-Programme/1457475600/",
+      "https://www.opportunitiesforafricans.com/the-olam-food-ingredients-ofi-regional-management-trainee-program-2027-for-mba-graduates/"
+    ],
+    "lastVerified": "2026-12-15",
+    "lastChecked": "2026-12-15",
+    "discoveredAt": "2026-12-15",
+    "origin": "discovered"
   },
   {
     "id": "mastercard-foundation-scholars-program",
@@ -10609,7 +10801,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   },
   {
@@ -10693,7 +10885,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-15",
     "checkStatus": "reachable"
   }
 ]
