@@ -2181,98 +2181,6 @@
     "origin": "discovered"
   },
   {
-    "id": "african-union-pan-african-university",
-    "title": "Pan African University Scholarships",
-    "provider": "African Union Commission",
-    "country": "Multiple",
-    "countries": [
-      "Algeria",
-      "Cameroon",
-      "Kenya",
-      "Nigeria"
-    ],
-    "level": [
-      "master",
-      "phd"
-    ],
-    "fields": [
-      "engineering",
-      "science",
-      "governance",
-      "water",
-      "energy",
-      "health",
-      "agriculture"
-    ],
-    "fundingType": "full",
-    "covers": "Tuition and training costs with monthly stipend and support that varies by PAU institute.",
-    "eligibility": {
-      "ethiopiansEligible": true,
-      "englishTest": "required",
-      "workYearsMin": 0,
-      "ageLimit": 30,
-      "nationalities": [
-        "ET"
-      ]
-    },
-    "deadline": "2026-12-15",
-    "deadlineConfirmed": false,
-    "deadlineText": "Recent calls have opened mid-November and closed mid-December; next call expected Dec 2026.",
-    "url": "https://www.au-pau.org/submission/",
-    "source": "web-research",
-    "tags": [
-      "fully-funded",
-      "estimated-deadline"
-    ],
-    "description": "The Pan African University is an African Union postgraduate training network hosted by institutes across Africa. It offers scholarships for master and PhD programmes in strategic fields such as science, technology, water, energy, governance and life sciences. Ethiopians are eligible as citizens of an AU member state. The scholarship is competitive and seeks candidates committed to African development. Age limits are strict and differ by gender and level.",
-    "status": "upcoming",
-    "details": {
-      "overview": "The Pan African University is an African Union postgraduate training network hosted by institutes across Africa. It offers scholarships for master and PhD programmes in strategic fields such as science, technology, water, energy, governance and life sciences. Ethiopians are eligible as citizens of an AU member state. The scholarship is competitive and seeks candidates committed to African development. Age limits are strict and differ by gender and level.",
-      "whoCanApply": [
-        "Citizen of an African Union member state, including Ethiopia",
-        "Master applicants usually need a relevant bachelor degree and must meet age limits",
-        "PhD applicants need a relevant master degree and must meet age limits",
-        "Commitment to serve Africa after graduation"
-      ],
-      "benefits": [
-        "Tuition and academic training support",
-        "Monthly stipend or living allowance under PAU rules",
-        "Accommodation support at some institutes",
-        "Research and supervision within PAU thematic institutes"
-      ],
-      "howToApply": [
-        "Apply through the PAU online submission portal",
-        "Choose a programme and institute matching your background",
-        "Upload certified academic documents and references",
-        "Complete any written or oral exam if shortlisted"
-      ],
-      "documents": [
-        "Passport or national ID",
-        "Certified diplomas and transcripts",
-        "CV",
-        "Passport photograph",
-        "Recommendation letter",
-        "Referee contacts",
-        "Motivation statement or research concept"
-      ],
-      "selection": "PAU screens applications centrally and through host institutes. Shortlisted candidates may take written or oral examinations. Final selected scholars are assigned to PAU institutes and receive admission instructions before enrolment.",
-      "ethiopiaTips": [
-        "Do not miss the age limits; PAU applies them strictly",
-        "Use AU official call PDFs rather than reposted scholarship blogs",
-        "Prepare certified copies and referee contacts before the short call window",
-        "Choose institutes aligned with Ethiopia’s priority sectors such as water, energy and agriculture"
-      ],
-      "applicationOpens": "Usually mid-November"
-    },
-    "sources": [
-      "https://www.au-pau.org/submission/",
-      "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
-    ],
-    "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
-    "checkStatus": "reachable"
-  },
-  {
     "id": "epfl-excellence-fellowships-for-bachelor-s-and-master-s-students",
     "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
     "provider": null,
@@ -2304,7 +2212,7 @@
       "auto-collected"
     ],
     "description": "École Polytechnique Fédérale de Lausanne (EPFL) offers a limited number of Excellence Fellowships at Bachelor’s and Master’s level to the most deserving students, chosen on academic excellence, qualifications and motivation. Some fellowships are funded by EPFL and others through partnerships with foundations and companies. Bachelor’s and Master’s programmes at EPFL, in fields such as engineering, computer and communication sciences, the basic sciences, life sciences, architecture, civil and environmental engineering, and management of technology",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "École Polytechnique Fédérale de Lausanne (EPFL) offers a limited number of Excellence Fellowships at Bachelor’s and Master’s level to the most deserving students, chosen on academic excellence, qualifications and motivation. Some fellowships are funded by EPFL and others through partnerships with foundations and companies. Bachelor’s and Master’s programmes at EPFL, in fields such as engineering, computer and communication sciences, the basic sciences, life sciences, architecture, civil and environmental engineering, and management of technology",
@@ -2366,7 +2274,7 @@
       "auto-collected"
     ],
     "description": "Aspiring journalists and media professionals looking to advance their education in the United States have an opportunity to pursue postgraduate studies at the Craig Newmark Graduate School of Journalism at the City University of New York (CUNY). Through its Tuition-Free for New Yorkers initiative, Newmark J-School offers admitted students who qualify as New York State residents the opportunity to study in eligible Master’s degree programmes without paying tuition or mandatory institutional fees. For the Fall 2027 academic intake, the journalism school has also announced a waiver of its $75 application fee for all applicants.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Aspiring journalists and media professionals looking to advance their education in the United States have an opportunity to pursue postgraduate studies at the Craig Newmark Graduate School of Journalism at the City University of New York (CUNY). Through its Tuition-Free for New Yorkers initiative, Newmark J-School offers admitted students who qualify as New York State residents the opportunity to study in eligible Master’s degree programmes without paying tuition or mandatory institutional fees. For the Fall 2027 academic intake, the journalism school has also announced a waiver of its $75 application fee for all applicants.",
@@ -2447,7 +2355,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leaders aged 18-35* around the world who are advocating for meaningful change to advance health equity, health systems resilience or climate and nature action. The AFS Youth Assembly is a global platform that cultivates an international network of young leaders and changemakers through exchange, education, action and impact. The AFS Youth Assembly brings together the world’s foremost young leaders and changemakers.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leaders aged 18-35* around the world who are advocating for meaningful change to advance health equity, health systems resilience or climate and nature action. The AFS Youth Assembly is a global platform that cultivates an international network of young leaders and changemakers through exchange, education, action and impact. The AFS Youth Assembly brings together the world’s foremost young leaders and changemakers.",
@@ -2791,8 +2699,8 @@
       "https://www.daad-ghana.org/en/2024/10/04/in-country-in-region-scholarship-programme-2025-26/",
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
-    "lastVerified": "2026-12-15",
-    "lastChecked": "2026-12-15",
+    "lastVerified": "2026-12-17",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -3009,7 +2917,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -3248,7 +3156,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -3330,7 +3238,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -3722,7 +3630,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "unreachable"
   },
   {
@@ -4531,7 +4439,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -4610,7 +4518,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -4694,7 +4602,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -4777,7 +4685,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "unreachable"
   },
   {
@@ -5013,7 +4921,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -6202,7 +6110,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -6289,7 +6197,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -6376,7 +6284,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -6610,7 +6518,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -7164,7 +7072,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -7250,7 +7158,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -7626,7 +7534,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -7784,7 +7692,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -8170,7 +8078,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -8254,7 +8162,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -8404,7 +8312,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -8491,7 +8399,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "unreachable"
   },
   {
@@ -8733,7 +8641,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "unreachable"
   },
   {
@@ -8876,7 +8784,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -8962,7 +8870,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9044,7 +8952,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9132,7 +9040,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9225,7 +9133,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "unreachable"
   },
   {
@@ -9394,7 +9302,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9479,7 +9387,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9561,7 +9469,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9716,7 +9624,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9805,7 +9713,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9890,7 +9798,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -9977,7 +9885,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "unreachable"
   },
   {
@@ -10065,7 +9973,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10144,7 +10052,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10226,7 +10134,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10315,7 +10223,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10403,7 +10311,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10488,7 +10396,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10570,7 +10478,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10649,7 +10557,99 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
+    "checkStatus": "reachable"
+  },
+  {
+    "id": "african-union-pan-african-university",
+    "title": "Pan African University Scholarships",
+    "provider": "African Union Commission",
+    "country": "Multiple",
+    "countries": [
+      "Algeria",
+      "Cameroon",
+      "Kenya",
+      "Nigeria"
+    ],
+    "level": [
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "engineering",
+      "science",
+      "governance",
+      "water",
+      "energy",
+      "health",
+      "agriculture"
+    ],
+    "fundingType": "full",
+    "covers": "Tuition and training costs with monthly stipend and support that varies by PAU institute.",
+    "eligibility": {
+      "ethiopiansEligible": true,
+      "englishTest": "required",
+      "workYearsMin": 0,
+      "ageLimit": 30,
+      "nationalities": [
+        "ET"
+      ]
+    },
+    "deadline": "2027-12-15",
+    "deadlineConfirmed": false,
+    "deadlineText": "Recent calls have opened mid-November and closed mid-December; next call expected Dec 2026.",
+    "url": "https://www.au-pau.org/submission/",
+    "source": "web-research",
+    "tags": [
+      "fully-funded",
+      "estimated-deadline"
+    ],
+    "description": "The Pan African University is an African Union postgraduate training network hosted by institutes across Africa. It offers scholarships for master and PhD programmes in strategic fields such as science, technology, water, energy, governance and life sciences. Ethiopians are eligible as citizens of an AU member state. The scholarship is competitive and seeks candidates committed to African development. Age limits are strict and differ by gender and level.",
+    "status": "upcoming",
+    "details": {
+      "overview": "The Pan African University is an African Union postgraduate training network hosted by institutes across Africa. It offers scholarships for master and PhD programmes in strategic fields such as science, technology, water, energy, governance and life sciences. Ethiopians are eligible as citizens of an AU member state. The scholarship is competitive and seeks candidates committed to African development. Age limits are strict and differ by gender and level.",
+      "whoCanApply": [
+        "Citizen of an African Union member state, including Ethiopia",
+        "Master applicants usually need a relevant bachelor degree and must meet age limits",
+        "PhD applicants need a relevant master degree and must meet age limits",
+        "Commitment to serve Africa after graduation"
+      ],
+      "benefits": [
+        "Tuition and academic training support",
+        "Monthly stipend or living allowance under PAU rules",
+        "Accommodation support at some institutes",
+        "Research and supervision within PAU thematic institutes"
+      ],
+      "howToApply": [
+        "Apply through the PAU online submission portal",
+        "Choose a programme and institute matching your background",
+        "Upload certified academic documents and references",
+        "Complete any written or oral exam if shortlisted"
+      ],
+      "documents": [
+        "Passport or national ID",
+        "Certified diplomas and transcripts",
+        "CV",
+        "Passport photograph",
+        "Recommendation letter",
+        "Referee contacts",
+        "Motivation statement or research concept"
+      ],
+      "selection": "PAU screens applications centrally and through host institutes. Shortlisted candidates may take written or oral examinations. Final selected scholars are assigned to PAU institutes and receive admission instructions before enrolment.",
+      "ethiopiaTips": [
+        "Do not miss the age limits; PAU applies them strictly",
+        "Use AU official call PDFs rather than reposted scholarship blogs",
+        "Prepare certified copies and referee contacts before the short call window",
+        "Choose institutes aligned with Ethiopia’s priority sectors such as water, energy and agriculture"
+      ],
+      "applicationOpens": "Usually mid-November"
+    },
+    "sources": [
+      "https://www.au-pau.org/submission/",
+      "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
+    ],
+    "lastVerified": "2026-10-07",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10801,7 +10801,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   },
   {
@@ -10885,7 +10885,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-17",
     "checkStatus": "reachable"
   }
 ]
