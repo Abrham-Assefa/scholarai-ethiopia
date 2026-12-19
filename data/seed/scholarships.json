@@ -2424,7 +2424,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2026 WAAW Foundation Scholarship. WAAW Foundation Scholarship enables female college students in Africa to pursue their studies in a STEM-related course. With this scholarship, you are free to focus on achieving your academic goal and volunteer to give back to your community and promote the engagement of women in STEM through the STEM Outreach Chapter at their university. Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2026 WAAW Foundation Scholarship. WAAW Foundation Scholarship enables female college students in Africa to pursue their studies in a STEM-related course. With this scholarship, you are free to focus on achieving your academic goal and volunteer to give back to your community and promote the engagement of women in STEM through the STEM Outreach Chapter at their university. Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
@@ -2495,7 +2495,7 @@
       "auto-collected"
     ],
     "description": "Are you an aspiring doctoral researcher interested in sustainable finance, climate justice, corporate accountability, environmental regulation, or the role of financial institutions in promoting a sustainable future? The University of New South Wales (UNSW Sydney) in Australia is inviting applications for two Green Fellow PhD Scholarships in Sustainable Finance Law and Regulation for 2027. The scholarships are offered under the supervision of Professor Megan Bowman, a Green Fellow whose research focuses on the intersection of planetary sustainability, public international law, private-sector regulation, and green finance.",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Are you an aspiring doctoral researcher interested in sustainable finance, climate justice, corporate accountability, environmental regulation, or the role of financial institutions in promoting a sustainable future? The University of New South Wales (UNSW Sydney) in Australia is inviting applications for two Green Fellow PhD Scholarships in Sustainable Finance Law and Regulation for 2027. The scholarships are offered under the supervision of Professor Megan Bowman, a Green Fellow whose research focuses on the intersection of planetary sustainability, public international law, private-sector regulation, and green finance.",
@@ -2700,8 +2700,8 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-17",
-    "lastChecked": "2026-12-17",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-19",
+    "checkStatus": "unreachable"
   },
   {
     "id": "nanyang-president-s-graduate-scholarship-npgs-at-ntu-singapore",
@@ -2917,7 +2917,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -3156,7 +3156,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -3238,7 +3238,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -3630,7 +3630,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "unreachable"
   },
   {
@@ -4439,7 +4439,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -4518,7 +4518,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -4602,7 +4602,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -4685,7 +4685,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "unreachable"
   },
   {
@@ -4921,7 +4921,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -6110,7 +6110,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -6197,7 +6197,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -6284,7 +6284,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -6518,7 +6518,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -7072,7 +7072,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -7158,7 +7158,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -7534,7 +7534,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -7692,7 +7692,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -8078,7 +8078,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -8162,7 +8162,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -8312,7 +8312,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -8399,7 +8399,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "unreachable"
   },
   {
@@ -8641,7 +8641,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "unreachable"
   },
   {
@@ -8784,7 +8784,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -8870,7 +8870,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -8952,7 +8952,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9040,7 +9040,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9133,7 +9133,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "unreachable"
   },
   {
@@ -9302,7 +9302,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9387,7 +9387,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9469,7 +9469,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9624,7 +9624,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9713,7 +9713,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -9798,8 +9798,8 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-19",
+    "checkStatus": "unreachable"
   },
   {
     "id": "koica-scholarship-program",
@@ -9885,7 +9885,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "unreachable"
   },
   {
@@ -9973,7 +9973,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10052,7 +10052,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10134,7 +10134,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10223,7 +10223,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10311,8 +10311,8 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-19",
+    "checkStatus": "unreachable"
   },
   {
     "id": "ashesi-university-mcf-scholars",
@@ -10396,7 +10396,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10478,7 +10478,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10557,7 +10557,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10649,7 +10649,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10801,7 +10801,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   },
   {
@@ -10885,7 +10885,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-17",
+    "lastChecked": "2026-12-19",
     "checkStatus": "reachable"
   }
 ]
