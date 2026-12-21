@@ -2573,7 +2573,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2027 PPS Foundation’s Bursary Programme. The PPS Foundation is proud to announce the opening of applications for the 2027 Bursary Programme. This initiative aims to support deserving South African students who demonstrate academic excellence and financial need, helping them achieve their educational goals and contribute meaningfully to their communities. To be considered for the PPS Foundation Bursary, applicants must meet the following criteria: All applicants are required to upload clear, and valid documents as part of their application: Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2027 PPS Foundation’s Bursary Programme. The PPS Foundation is proud to announce the opening of applications for the 2027 Bursary Programme. This initiative aims to support deserving South African students who demonstrate academic excellence and financial need, helping them achieve their educational goals and contribute meaningfully to their communities. To be considered for the PPS Foundation Bursary, applicants must meet the following criteria: All applicants are required to upload clear, and valid documents as part of their application: Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
@@ -2700,7 +2700,7 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-17",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -2917,7 +2917,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -3156,7 +3156,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -3238,7 +3238,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -3554,6 +3554,94 @@
     "origin": "discovered"
   },
   {
+    "id": "erasmus-mundus-human-response-joint-master-scholarship-in-europe-and-a",
+    "title": "Erasmus Mundus Human Response Joint Master Scholarship – in Europe and Africa – Fully Funded, €1,400 Monthly Stipend",
+    "provider": "humanresponse.eu",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "health",
+      "education",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "The programme offers 15 Erasmus Mundus scholarships for the 2027–2029 edition",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "required"
+    },
+    "deadline": "2027-01-07",
+    "deadlineText": "Application deadline: 07 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://humanresponse.eu/applications1/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition. This international master’s programme, funded by the European Union, offers an excellent opportunity for graduates and professionals interested in humanitarian action, global health, forced displacement, emergency response, and international development. The programme is designed to prepare future humanitarian professionals to respond effectively to complex humanitarian crises, support displaced populations, and strengthen health and humanitarian assistance in vulnerable communities.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition. This international master’s programme, funded by the European Union, offers an excellent opportunity for graduates and professionals interested in humanitarian action, global health, forced displacement, emergency response, and international development. The programme is designed to prepare future humanitarian professionals to respond effectively to complex humanitarian crises, support displaced populations, and strengthen health and humanitarian assistance in vulnerable communities.",
+      "whoCanApply": [
+        "Applicants must meet the programme’s academic and English language requirements to be considered eligible.",
+        "Academic qualifications represent the largest component of the selection assessment.",
+        "Applicants’ previous academic achievements and qualifications will be considered when evaluating their suitability for the programme.",
+        "The selection committee will assess how relevant an applicant’s previous academic background is to the subject areas covered by the Human Response programme.",
+        "Visit the official Human Response application website and carefully read all admission requirements, documentation instructions, English language requirements, and scholarship conditions.",
+        "Ensure that you hold a completed bachelor’s degree equivalent to 180 ECTS credits."
+      ],
+      "benefits": [
+        "The programme offers 15 Erasmus Mundus scholarships for the 2027–2029 edition. Selected scholarship recipients will receive substantial financial support throughout the two-year master’s programme.",
+        "Each selected scholarship recipient will receive €1,400 per month.",
+        "This financial contribution is intended to support students with their living expenses during the programme.",
+        "The official programme information specifies that no additional scholarship payments will be made beyond the allocated monthly amount.",
+        "Students receiving an Erasmus Mundus scholarship will not have to pay the programme tuition fees.",
+        "This means scholarship recipients can complete the two-year master’s programme without paying the standard tuition fee of €16,000.",
+        "Although the Erasmus Mundus scholarship provides substantial financial support, applicants should understand which expenses are not separately covered."
+      ],
+      "howToApply": [
+        "Interested candidates can apply online through the official application portal."
+      ],
+      "documents": [
+        "Applicants must prepare and upload all mandatory documents through the official online application portal.",
+        "Valid Passport: A valid passport must be submitted as proof of identity and nationality.",
+        "Recent Photograph: Applicants must upload a photograph as part of their application.",
+        "Previous Degree Certificates: Academic diplomas from all previously completed degrees must be provided.",
+        "Academic Transcripts: Applicants must submit transcripts or diploma supplements showing all completed courses and grades from their previous degrees.",
+        "English Language Proficiency Certificate: Applicants must provide valid results from one of the accepted English language tests, together with the certificate validation code where applicable. Applicants qualifying for an exemption should provide the required supporting evidence.",
+        "Curriculum Vitae (CV): A professional and updated CV highlighting academic qualifications, research experience, employment history, professional skills, and relevant achievements.",
+        "Statement of Purpose: A statement of purpose is mandatory and must be uploaded as a PDF document. Applicants should explain their academic interests, motivation for joining the programme, relevant experiences, and future professional objectives."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 07 January 2027.",
+        "Book IELTS/TOEFL in Addis Ababa early — test dates fill up weeks ahead.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "Apply for or renew your Ethiopian passport now — processing can take several weeks."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://humanresponse.eu/applications1/",
+      "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/"
+    ],
+    "lastVerified": "2026-12-21",
+    "lastChecked": "2026-12-21",
+    "discoveredAt": "2026-12-21",
+    "origin": "discovered"
+  },
+  {
     "id": "clarendon-scholarships",
     "title": "Clarendon Scholarships",
     "provider": "University of Oxford Clarendon Fund",
@@ -3630,7 +3718,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -4220,6 +4308,144 @@
     "origin": "discovered"
   },
   {
+    "id": "fully-funded-phd-opportunities-at-imperial-college-london",
+    "title": "Fully Funded PhD Opportunities at Imperial College London",
+    "provider": "imperial.ac.uk",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "Supervisor: Dr Iain Staffell",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-11",
+    "deadlineText": "Application deadline: 11 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.imperial.ac.uk/grantham/education/postgraduate-research/grantham-phd-opportunities/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Are you an aspiring researcher passionate about climate change, environmental sustainability, clean energy, or tackling global environmental challenges? Imperial College London is inviting applications for its 2027 Grantham Foundation-funded PhD opportunities, offering an exciting opportunity to pursue doctoral research at one of the world’s leading universities. Through its Grantham Institute – Climate Change and the Environment, Imperial College London is offering a wide range of PhD research opportunities across three major areas: Arctic Black Carbon, Pesticides in the Environment, and Sustainable Energy Futures.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Are you an aspiring researcher passionate about climate change, environmental sustainability, clean energy, or tackling global environmental challenges? Imperial College London is inviting applications for its 2027 Grantham Foundation-funded PhD opportunities, offering an exciting opportunity to pursue doctoral research at one of the world’s leading universities. Through its Grantham Institute – Climate Change and the Environment, Imperial College London is offering a wide range of PhD research opportunities across three major areas: Arctic Black Carbon, Pesticides in the Environment, and Sustainable Energy Futures.",
+      "whoCanApply": [
+        "The institute welcomes applications from both home and international candidates for the main funded PhD opportunities.",
+        "However, the published opportunity information does not provide one universal academic eligibility checklist covering every project.",
+        "Because the available research projects span several departments and scientific disciplines, applicants should assess their suitability against the specific requirements of their chosen project."
+      ],
+      "benefits": [
+        "Supervisor: Dr Iain Staffell",
+        "Department: Centre for Environmental Policy",
+        "This project examines the costs and wider benefits associated with different pathways towards achieving net-zero emissions.",
+        "The transition to a low-carbon economy involves technological, economic, and social changes.",
+        "By investigating both the costs and co-benefits of different pathways, the research aims to contribute to a more comprehensive understanding of how net-zero transitions can be achieved.",
+        "One of the most important aspects of the main Grantham Foundation-funded PhD opportunities is the financial support available to successful candidates.",
+        "Each funded studentship provides support for 3.5 years and includes three main components:"
+      ],
+      "howToApply": [
+        "Applications for the main Grantham Foundation-funded PhD opportunities should generally be submitted directly to the supervisor responsible for the selected project.",
+        "Unless the individual project PDF specifies a different application procedure, candidates should prepare the following documents:",
+        "The 2027 Grantham Institute PhD opportunities at Imperial College London offer aspiring researchers an opportunity to contribute to important scientific and environmental challenges through interdisciplinary doctoral research.",
+        "With projects spanning Arctic black carbon, sustainable pesticide alternatives, renewable energy, carbon capture, hydrogen technologies, battery storage, climate policy, and environmental sustainability, the programme provides a diverse range of research directions for candidates with different academic and technical backgrounds.",
+        "The main Grantham Foundation-funded studentships offer 3.5 years of funding, including a London-weighted annual stipend of £23,805, tuition fee support at the UKRI home fee level, and £5,000 in project-related research expenses.",
+        "Both home and international candidates are eligible to apply. However, international applicants should carefully consider the additional tuition fees that are not covered by the UKRI home fee contribution.",
+        "For the main funded PhD opportunities, the application deadline is Monday, 11 January 2027. Meanwhile, the additional funded studentships with Grantham academics have no fixed deadline and will remain open until the positions are filled."
+      ],
+      "documents": [],
+      "selection": "Supervisors: Professor Jason Hallett and Dr Jingwen Weng Department: Chemical Engineering This research project focuses on reducing black carbon emissions from marine activities in the Arctic through improved fuel selection and hybrid marine propulsion technologies.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 11 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.imperial.ac.uk/grantham/education/postgraduate-research/grantham-phd-opportunities/",
+      "https://opportunitiesforyouth.org/2026/12/17/fully-funded-phd-opportunities-at-imperial-college-london-2027-explore-50-research-projects-in-climate-change-sustainability-and-environmental-science/"
+    ],
+    "lastVerified": "2026-12-21",
+    "lastChecked": "2026-12-21",
+    "discoveredAt": "2026-12-21",
+    "origin": "discovered"
+  },
+  {
+    "id": "new-scholarships-in-the-usa-denmark-taiwan-and-japan",
+    "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+    "provider": null,
+    "country": "USA",
+    "countries": [
+      "USA"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "Partial funding",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-11",
+    "deadlineText": "Application deadline: 11 January 2027 (published on scholars4dev.com)",
+    "url": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. Do you want to pursue a UK Master’s degree online? More than $100 million worth of Unicaf scholarships have been awarded to over 80,000 students around the world so far. Do you want to study in Denmark in 2027? Know more about the top 10 scholarships in Denmark for international students from outside the EU/EEA, which waive tuition fees and in many cases add a monthly grant for living costs. Exchange Program (one semester). Study in USA. Course starts Fall 2027 or Spring 2028.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. Do you want to pursue a UK Master’s degree online? More than $100 million worth of Unicaf scholarships have been awarded to over 80,000 students around the world so far. Do you want to study in Denmark in 2027? Know more about the top 10 scholarships in Denmark for international students from outside the EU/EEA, which waive tuition fees and in many cases add a monthly grant for living costs. Exchange Program (one semester). Study in USA. Course starts Fall 2027 or Spring 2028.",
+      "whoCanApply": [],
+      "benefits": [],
+      "howToApply": [
+        "Read the full call on the official page (scholars4dev.com)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 11 January 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 11 January 2027.",
+        "This entry was collected automatically from scholars4dev.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/"
+    ],
+    "lastVerified": "2026-12-21",
+    "lastChecked": "2026-12-21",
+    "discoveredAt": "2026-12-21",
+    "origin": "discovered"
+  },
+  {
     "id": "lse-mphil-phd-demography-social-formal-28",
     "title": "LSE MPhil/PhD Demography (Social/Formal) /28",
     "provider": "lse.ac.uk",
@@ -4439,7 +4665,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -4518,7 +4744,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -4602,7 +4828,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -4685,7 +4911,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -4921,7 +5147,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -5710,6 +5936,75 @@
     "origin": "discovered"
   },
   {
+    "id": "erasmus-mundus-and-european-joint-master-s-opportunities",
+    "title": "Erasmus Mundus and European Joint Master’s Opportunities",
+    "provider": "candidatures-erasmusmundus.agroparistech.fr",
+    "country": "France",
+    "countries": [
+      "France"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "education",
+      "environment"
+    ],
+    "fundingType": "partial",
+    "covers": "Partial funding",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-19",
+    "deadlineText": "Application deadline: 19 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://candidatures-erasmusmundus.agroparistech.fr/inscription",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master’s programmes currently accepting applications for their upcoming 2027 academic intake. The FIPDes (Food Innovation and Product Design) and BIOCEB programmes offer opportunities for prospective applicants interested in developing advanced academic knowledge and professional expertise in the fields of food innovation, product development, biotechnology and bio-based industries.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master’s programmes currently accepting applications for their upcoming 2027 academic intake. The FIPDes (Food Innovation and Product Design) and BIOCEB programmes offer opportunities for prospective applicants interested in developing advanced academic knowledge and professional expertise in the fields of food innovation, product development, biotechnology and bio-based industries.",
+      "whoCanApply": [
+        "Before starting an application, candidates should examine the relevant programme’s academic admission requirements.",
+        "They should determine whether their previous educational qualifications and academic background meet the programme’s eligibility conditions."
+      ],
+      "benefits": [],
+      "howToApply": [
+        "The eMundus platform serves as the online application portal through which prospective candidates can explore the available campaigns and submit their applications.",
+        "The platform provides a structured application process, allowing new applicants to register accounts and previous applicants to access their existing accounts.",
+        "For candidates interested in FIPDes or BIOCEB, understanding the registration and application process is an important first step."
+      ],
+      "documents": [
+        "Candidates should consult the respective programme’s official application instructions to identify the documents required for submission.",
+        "Depending on the programme, application materials may include academic records, educational certificates, a curriculum vitae, a motivation letter and other supporting information.",
+        "The exact document requirements should always be confirmed through the relevant programme’s official application procedure."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 19 January 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://candidatures-erasmusmundus.agroparistech.fr/inscription",
+      "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/"
+    ],
+    "lastVerified": "2026-12-21",
+    "lastChecked": "2026-12-21",
+    "discoveredAt": "2026-12-21",
+    "origin": "discovered"
+  },
+  {
     "id": "hiv-science-geneva-media-scholarship-programme-to-cover-hivr4p-and-ias",
     "title": "HIV Science Geneva Media Scholarship Programme to cover HIVR4P and IAS in Geneva, Switzerland",
     "provider": "iasociety.org",
@@ -6110,7 +6405,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -6197,7 +6492,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -6284,7 +6579,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -6518,7 +6813,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -7072,7 +7367,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -7158,7 +7453,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -7454,6 +7749,87 @@
     "origin": "discovered"
   },
   {
+    "id": "soas-camhra-master-s-scholarships",
+    "title": "SOAS CAMHRA Master’s Scholarships",
+    "provider": "soas.ac.uk",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "health"
+    ],
+    "fundingType": "full",
+    "covers": "The standard CAMHRA Master’s Scholarship is a tuition fee award",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-17",
+    "deadlineText": "Application deadline: 17 February 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.soas.ac.uk/how-apply-postgraduate-study",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Are you interested in pursuing postgraduate studies in medical anthropology, mental health research or social anthropology? The Centre for Anthropology and Mental Health Research in Action (CAMHRA) at SOAS University of London is inviting applications for its 2027/2028 CAMHRA Master’s Scholarships, offering successful applicants full tuition fee support to undertake selected MA and MRes programmes beginning in September 2027. The scholarships are designed to support outstanding applicants who want to pursue postgraduate education and research in the anthropology of mental health.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Are you interested in pursuing postgraduate studies in medical anthropology, mental health research or social anthropology? The Centre for Anthropology and Mental Health Research in Action (CAMHRA) at SOAS University of London is inviting applications for its 2027/2028 CAMHRA Master’s Scholarships, offering successful applicants full tuition fee support to undertake selected MA and MRes programmes beginning in September 2027. The scholarships are designed to support outstanding applicants who want to pursue postgraduate education and research in the anthropology of mental health.",
+      "whoCanApply": [
+        "Applicants can apply for the CAMHRA Master’s Scholarships through either of the two eligible postgraduate programmes. Each programme offers a different academic and research pathway.",
+        "CAMHRA welcomes applicants from a wide range of academic and professional backgrounds.",
+        "The scholarships are intended for individuals who want to develop knowledge and research skills in the anthropology of mental health, including those who may not traditionally have had access to postgraduate anthropology education.",
+        "The centre particularly encourages applications from the following groups.",
+        "Applicants must have received one or more of the specified UK benefits because of mental ill-health, either currently or at some point within the previous 15 years.",
+        "1. Personal Independence Payment (PIP) and Disability Living Allowance (DLA)",
+        "These are disability-related benefits included in the eligibility criteria for the exceptional circumstances stipend."
+      ],
+      "benefits": [
+        "The standard CAMHRA Master’s Scholarship is a tuition fee award.",
+        "For successful full-time students, the scholarship covers the full tuition fees for the 2027/2028 academic year.",
+        "For part-time students completing their programme over two years, the scholarship provides tuition fee funding for both academic years:",
+        "2027/2028.",
+        "2028/2029.",
+        "This arrangement allows eligible students to pursue their postgraduate studies without having to pay the covered tuition fees themselves.",
+        "However, applicants should carefully distinguish between tuition funding and full living-cost support."
+      ],
+      "howToApply": [
+        "The application process involves two separate applications: one for the eligible master’s programme and another for the CAMHRA scholarship.",
+        "Applicants must complete both processes to be considered.",
+        "MA Medical Anthropology and Mental Health.",
+        "MRes Social Anthropology.",
+        "Both programmes are processed through the SOAS taught master’s application process, including the MRes, even though it is a research degree.",
+        "Applicants should select the programme that best matches their academic background and research interests.",
+        "Before submitting an application, prospective candidates should consider the following points:"
+      ],
+      "documents": [],
+      "selection": "Shortlisted candidates will be contacted in May 2027 and invited to participate in an online interview. The interview forms part of the selection process and gives the selection team an opportunity to assess shortlisted applicants further. Applicants should monitor their communication channels for any notification from SOAS.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 17 February 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.soas.ac.uk/how-apply-postgraduate-study",
+      "https://opportunitiesforyouth.org/2026/12/17/soas-camhra-masters-scholarships-2027-2028-fully-funded-tuition-for-ma-and-mres-students-in-medical-anthropology-and-mental-health/"
+    ],
+    "lastVerified": "2026-12-21",
+    "lastChecked": "2026-12-21",
+    "discoveredAt": "2026-12-21",
+    "origin": "discovered"
+  },
+  {
     "id": "turkiye-burslari",
     "title": "Türkiye Scholarships (Türkiye Bursları)",
     "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
@@ -7534,7 +7910,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -7692,7 +8068,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -8078,7 +8454,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -8162,7 +8538,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -8312,7 +8688,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -8399,7 +8775,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -8641,7 +9017,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -8784,7 +9160,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -8870,7 +9246,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -8952,7 +9328,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9040,7 +9416,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9133,7 +9509,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -9302,7 +9678,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9387,7 +9763,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9469,7 +9845,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9624,7 +10000,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9713,7 +10089,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -9798,7 +10174,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -9885,7 +10261,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -9973,7 +10349,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10052,7 +10428,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10134,7 +10510,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10223,7 +10599,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10311,7 +10687,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "unreachable"
   },
   {
@@ -10396,7 +10772,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10478,7 +10854,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10557,7 +10933,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10649,7 +11025,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10801,7 +11177,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   },
   {
@@ -10885,7 +11261,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-19",
+    "lastChecked": "2026-12-21",
     "checkStatus": "reachable"
   }
 ]
