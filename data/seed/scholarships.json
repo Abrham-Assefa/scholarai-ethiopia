@@ -2617,93 +2617,6 @@
     "origin": "discovered"
   },
   {
-    "id": "daad-in-country-in-region",
-    "title": "DAAD In-Country/In-Region Scholarship Programme Sub-Saharan Africa",
-    "provider": "German Academic Exchange Service (DAAD)",
-    "country": "Multiple",
-    "countries": [
-      "Multiple"
-    ],
-    "level": [
-      "master",
-      "phd"
-    ],
-    "fields": [
-      "development",
-      "health",
-      "agriculture",
-      "engineering",
-      "environment"
-    ],
-    "fundingType": "full",
-    "covers": "Tuition, monthly stipend, study/research allowance and, for in-region scholars, insurance and travel allowance.",
-    "eligibility": {
-      "ethiopiansEligible": true,
-      "englishTest": "required",
-      "workYearsMin": 0,
-      "nationalities": [
-        "ET"
-      ]
-    },
-    "deadline": "2026-12-21",
-    "deadlineConfirmed": true,
-    "deadlineText": "Deadline 21 December 2026 (read from the official page on 19 Nov 2026)",
-    "url": "https://www.daad-kenya.org/en/in-country-in-region-programmes/",
-    "source": "web-research",
-    "tags": [
-      "fully-funded"
-    ],
-    "description": "DAAD’s In-Country/In-Region programme supports master’s and PhD study at selected universities in Sub-Saharan Africa. Official DAAD regional pages state that scholarships are for Sub-Saharan African citizens, which includes Ethiopians. The programme strengthens African higher education and development-related research capacity. Calls are tied to specific host institutions and programmes rather than one central degree. It is a strong option for students who want fully funded postgraduate study within Africa.",
-    "status": "open",
-    "details": {
-      "overview": "DAAD’s In-Country/In-Region programme supports master’s and PhD study at selected universities in Sub-Saharan Africa. Official DAAD regional pages state that scholarships are for Sub-Saharan African citizens, which includes Ethiopians. The programme strengthens African higher education and development-related research capacity. Calls are tied to specific host institutions and programmes rather than one central degree. It is a strong option for students who want fully funded postgraduate study within Africa.",
-      "whoCanApply": [
-        "Citizens of Sub-Saharan African countries including Ethiopia",
-        "Applicants accepted by a listed host programme in their home country or another Sub-Saharan African country",
-        "Master’s or PhD applicants meeting host academic rules",
-        "Women and candidates from underrepresented groups are especially encouraged"
-      ],
-      "benefits": [
-        "Tuition fees",
-        "Monthly stipend",
-        "Study and research allowance",
-        "Thesis publishing support where listed",
-        "Health insurance and travel allowance for in-region scholars"
-      ],
-      "howToApply": [
-        "Review current DAAD regional calls and choose an eligible host programme",
-        "Apply to the host institution and DAAD process as instructed in the call",
-        "Upload academic documents, proposal and references by the call deadline",
-        "Complete host or DAAD interviews if required"
-      ],
-      "documents": [
-        "Application form",
-        "Degree certificates and transcripts",
-        "Research proposal for PhD or thesis-based routes",
-        "CV",
-        "Recommendation letters",
-        "Proof of admission or host application",
-        "Language proof if required"
-      ],
-      "selection": "Host institutions and DAAD assess eligibility, academic quality, development relevance and regional fit. Some programmes interview shortlisted candidates. Final awards are issued after host admission and DAAD scholarship approval.",
-      "ethiopiaTips": [
-        "Look for East Africa and Africa-wide host programmes where Ethiopian citizens are explicitly eligible",
-        "If applying in-region, plan passport and visa steps early",
-        "Align research with Ethiopian or regional development priorities",
-        "Read each call PDF because benefits and deadlines differ by host"
-      ],
-      "applicationOpens": "Calls often appear in September or October"
-    },
-    "sources": [
-      "https://www.daad-kenya.org/en/in-country-in-region-programmes/",
-      "https://www.daad-ghana.org/en/2024/10/04/in-country-in-region-scholarship-programme-2025-26/",
-      "https://www.daad-ethiopia.org/en/scholarship-database/"
-    ],
-    "lastVerified": "2026-12-17",
-    "lastChecked": "2026-12-21",
-    "checkStatus": "unreachable"
-  },
-  {
     "id": "nanyang-president-s-graduate-scholarship-npgs-at-ntu-singapore",
     "title": "Nanyang President’s Graduate Scholarship (NPGS) at NTU Singapore",
     "provider": null,
@@ -2917,7 +2830,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -3156,7 +3069,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -3238,7 +3151,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -3718,7 +3631,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -4665,8 +4578,99 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "geneva-graduate-institute-scholarships-and-admissions",
+    "title": "Geneva Graduate Institute Scholarships and Admissions",
+    "provider": "campus.iheid.ch",
+    "country": "Switzerland",
+    "countries": [
+      "Switzerland"
+    ],
+    "level": [
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "law",
+      "education",
+      "public policy",
+      "social sciences"
+    ],
+    "fundingType": "partial",
+    "covers": "The Geneva Graduate Institute provides postgraduate education and research opportunities for students seeking to develop expertise in international affairs,…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-14",
+    "deadlineText": "Application deadline: 14 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://campus.iheid.ch/ISAP/!formInscrs.connection?ww_c_formulaire=ADM_2027_2028&_ga=2.207831186.1889251442.1797796043-1709142900.1797796043",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "The Geneva Graduate Institute, officially known as the Graduate Institute of International and Development Studies, is inviting prospective students to apply for its Master’s and PhD programmes for the September 2027 academic intake. Located in Geneva, Switzerland, the institution offers opportunities for students interested in advanced studies, research and professional development across international and development-related fields. Through its financial support system, the Graduate Institute seeks to attract talented students from around the world, regardless of their geographical origin or financial circumstances.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Geneva Graduate Institute, officially known as the Graduate Institute of International and Development Studies, is inviting prospective students to apply for its Master’s and PhD programmes for the September 2027 academic intake. Located in Geneva, Switzerland, the institution offers opportunities for students interested in advanced studies, research and professional development across international and development-related fields. Through its financial support system, the Graduate Institute seeks to attract talented students from around the world, regardless of their geographical origin or financial circumstances.",
+      "whoCanApply": [
+        "The Institute specifies several conditions for recommendation letters:",
+        "Letters must be uploaded to the Institute’s online server.",
+        "They must be submitted by the referee deadline, which is seven days after the application deadline.",
+        "They must come from the institutional email address provided by the applicant.",
+        "They must be written on the official letterhead of the referee’s institution.",
+        "They must include the referee’s full name, official role or title and contact details.",
+        "The referee’s institutional affiliation must be verifiable."
+      ],
+      "benefits": [
+        "The Geneva Graduate Institute provides postgraduate education and research opportunities for students seeking to develop expertise in international affairs, development, economics, law, anthropology, sociology and related academic disciplines.",
+        "The institution welcomes applications from prospective students from different countries and backgrounds. Its financial support approach is designed to make postgraduate education more accessible to talented scholars, including those who may require financial assistance to pursue their studies.",
+        "For the September 2027 academic intake, applications are open for the Institute’s Master’s and PhD programmes, subject to the relevant programme deadlines.",
+        "One of the major features of the Institute’s postgraduate admissions process is its financial support system.",
+        "The Geneva Graduate Institute seeks to attract talented students from around the world, irrespective of their origin or financial circumstances. To support this objective, the institution invests more than CHF 2 million each year in student financial assistance.",
+        "This funding is made possible through contributions from donors and the Institute’s solidarity fund.",
+        "The financial support arrangements differ between Master’s and PhD programmes. Applicants should therefore understand the relevant financial aid conditions for their intended level of study."
+      ],
+      "howToApply": [
+        "Applicants should begin by reading all the information provided under the relevant application sections.",
+        "This includes the application instructions, academic requirements, language requirements, evaluation process, financial aid information and frequently asked questions.",
+        "The Institute also provides PDF explanations and checklists to help applicants understand the process.",
+        "Prospective students should make a note of any questions and contact the appropriate admissions team when clarification is needed."
+      ],
+      "documents": [
+        "The Geneva Graduate Institute requires prospective students to complete an online application and submit the supporting documents requested for their chosen programme.",
+        "Applicants are encouraged to prepare their documents early and review all programme-specific instructions before submitting.",
+        "The following steps outline the application process.",
+        "Applicants must upload their supporting documents before the relevant application deadline.",
+        "The Institute provides the following document preparation instructions:",
+        "Prepare supporting documents in PDF format.",
+        "Do not password-protect PDF documents.",
+        "Do not restrict access to the uploaded files."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 14 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://campus.iheid.ch/ISAP/!formInscrs.connection?ww_c_formulaire=ADM_2027_2028&_ga=2.207831186.1889251442.1797796043-1709142900.1797796043",
+      "https://opportunitiesforyouth.org/2026/12/21/geneva-graduate-institute-scholarships-and-admissions-2027-apply-for-masters-and-phd-programmes-with-financial-aid-in-switzerland/"
+    ],
+    "lastVerified": "2026-12-23",
+    "lastChecked": "2026-12-23",
+    "discoveredAt": "2026-12-23",
+    "origin": "discovered"
   },
   {
     "id": "erasmus-mundus-joint-masters",
@@ -4744,91 +4748,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
-    "checkStatus": "reachable"
-  },
-  {
-    "id": "stipendium-hungaricum",
-    "title": "Stipendium Hungaricum Scholarship Programme",
-    "provider": "Tempus Public Foundation / Government of Hungary",
-    "country": "Hungary",
-    "countries": [
-      "Hungary"
-    ],
-    "level": [
-      "bachelor",
-      "master",
-      "phd"
-    ],
-    "fields": [
-      "any"
-    ],
-    "fundingType": "full",
-    "covers": "Tuition-free study, monthly stipend, accommodation contribution and medical insurance.",
-    "eligibility": {
-      "ethiopiansEligible": true,
-      "englishTest": "required",
-      "workYearsMin": 0,
-      "nationalities": [
-        "ET"
-      ]
-    },
-    "deadline": "2027-01-15",
-    "deadlineConfirmed": false,
-    "deadlineText": "Usually mid-January; exact 2027/28 deadline not yet confirmed.",
-    "url": "https://stipendiumhungaricum.hu/",
-    "source": "web-research",
-    "tags": [
-      "fully-funded",
-      "estimated-deadline"
-    ],
-    "description": "Stipendium Hungaricum is Hungary’s government scholarship for international students from partner countries. Ethiopia has participated through a sending-partner nomination system. The programme covers a wide range of English-taught degree programmes at Hungarian universities. It is competitive because applicants need both an online application and nomination by their sending partner. Benefits are strong but the monthly stipend is modest, so students should budget carefully.",
-    "status": "upcoming",
-    "details": {
-      "overview": "Stipendium Hungaricum is Hungary’s government scholarship for international students from partner countries. Ethiopia has participated through a sending-partner nomination system. The programme covers a wide range of English-taught degree programmes at Hungarian universities. It is competitive because applicants need both an online application and nomination by their sending partner. Benefits are strong but the monthly stipend is modest, so students should budget carefully.",
-      "whoCanApply": [
-        "Citizen of a participating sending partner country such as Ethiopia when included in the call",
-        "Apply for eligible study programmes listed for Ethiopia",
-        "Meet host university academic and language requirements",
-        "Receive nomination by the Ethiopian sending partner"
-      ],
-      "benefits": [
-        "Tuition-free education",
-        "Monthly stipend according to study level",
-        "Dormitory place or housing contribution",
-        "Medical insurance according to Hungarian rules"
-      ],
-      "howToApply": [
-        "Apply online through the Stipendium Hungaricum portal",
-        "Select eligible programmes for Ethiopia",
-        "Submit required documents by the portal deadline",
-        "Follow Ethiopian sending-partner nomination instructions",
-        "Complete institutional exams or interviews if invited"
-      ],
-      "documents": [
-        "Online application form",
-        "Passport",
-        "School certificates and transcripts",
-        "Language certificate",
-        "Motivation letter",
-        "Medical certificate if requested",
-        "Portfolio or research plan where applicable"
-      ],
-      "selection": "After the portal deadline, the Ethiopian sending partner nominates applicants. Hungarian universities then conduct formal and professional evaluations, sometimes including online exams or interviews. Final results usually arrive in summer.",
-      "ethiopiaTips": [
-        "Monitor both Tempus and Ethiopian MoE announcements",
-        "Only choose programmes available under Ethiopia’s cooperation agreement",
-        "Prepare English test evidence early; some universities waive based on prior instruction but not all",
-        "Accommodation support may not cover full rent in Budapest"
-      ],
-      "applicationOpens": "Usually November for the following September intake"
-    },
-    "sources": [
-      "https://stipendiumhungaricum.hu/",
-      "https://stipendiumhungaricum.hu/apply/"
-    ],
-    "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -4911,7 +4831,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -5147,7 +5067,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -5793,6 +5713,98 @@
     "origin": "discovered"
   },
   {
+    "id": "emildai-scholarships",
+    "title": "EMILDAI – Scholarships",
+    "provider": "dcuie2.elluciancrmrecruit.com",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "computer science",
+      "law",
+      "education",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "Full tuition coverage: The scholarship covers tuition fees for the entire two-year programme, meaning recipients will not be required to pay the programme’s…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "required"
+    },
+    "deadline": "2027-01-17",
+    "deadlineText": "Application deadline: 17 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://dcuie2.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Are you an ambitious graduate looking to pursue an international master’s degree in Europe, develop advanced expertise in digital technologies, data governance or cybersecurity, and gain exposure to different European academic environments? The European Master in Law, Data and Artificial Intelligence (EMILDAI) programme is an exciting opportunity for qualified graduates from around the world seeking advanced education at the intersection of law, technology, artificial intelligence and digital transformation. Applications are now open for the 2027–2029 EMILDAI programme, which will select 25 outstanding students for its next academic intake.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Are you an ambitious graduate looking to pursue an international master’s degree in Europe, develop advanced expertise in digital technologies, data governance or cybersecurity, and gain exposure to different European academic environments? The European Master in Law, Data and Artificial Intelligence (EMILDAI) programme is an exciting opportunity for qualified graduates from around the world seeking advanced education at the intersection of law, technology, artificial intelligence and digital transformation. Applications are now open for the 2027–2029 EMILDAI programme, which will select 25 outstanding students for its next academic intake.",
+      "whoCanApply": [
+        "EMILDAI seeks to attract talented applicants from different countries and academic backgrounds.",
+        "The programme places considerable importance on internationalisation, equality, diversity and inclusion.",
+        "Applicants of all nationalities are considered for the available funding opportunities, provided they meet the programme’s admission requirements.",
+        "However, prospective students must satisfy two fundamental entry requirements at the time of submitting their applications:",
+        "Possession of a relevant academic degree.",
+        "Demonstration of the required language proficiency.",
+        "Both requirements must be fulfilled when applying. Applicants should therefore ensure that their academic qualifications and language documentation are ready before submitting their applications."
+      ],
+      "benefits": [
+        "Full tuition coverage: The scholarship covers tuition fees for the entire two-year programme, meaning recipients will not be required to pay the programme’s tuition costs.",
+        "Monthly living allowance of €1,400: Successful scholarship recipients will receive a monthly stipend of €1,400 throughout the full 24 months of study. This financial support is intended to help students meet their living expenses during the programme.",
+        "Financial support for the full programme duration: The scholarship is structured to cover the entire two-year academic period rather than providing support for only one academic year.",
+        "Over the full 24-month period, the monthly stipend amounts to €33,600, in addition to the full tuition coverage.",
+        "This makes the Full Erasmus Mundus Scholarship particularly attractive to international students who require substantial financial assistance to pursue postgraduate studies in Europe.",
+        "Importantly, applicants from all nationalities are eligible to be considered for the funding opportunities offered by EMILDAI, provided their applications are complete and they meet the programme’s eligibility requirements.",
+        "Important eligibility restriction: Applicants who have previously benefited from an Erasmus Mundus Joint Master (EMJM) scholarship are not eligible to apply for another EMJM scholarship."
+      ],
+      "howToApply": [
+        "The EMILDAI application process follows a joint online application procedure through Dublin City University’s Student Application Portal.",
+        "The application process is the same for candidates applying for Erasmus Mundus Scholarships, other fee waivers and self-funded admission.",
+        "Applicants are not required to submit separate applications for scholarship consideration and programme admission.",
+        "Furthermore, the programme does not charge an application fee.",
+        "This means that interested candidates can submit their applications without paying an application processing fee.",
+        "The following steps outline the information and documents applicants should prepare.",
+        "Yes. The programme considers applicants from all nationalities for its funding opportunities, provided they meet the academic and language requirements."
+      ],
+      "documents": [
+        "Copies of relevant academic diplomas or degree certificates.",
+        "Academic transcripts showing the courses undertaken and academic performance.",
+        "Candidates whose academic documents are not issued in English must provide certified English translations.",
+        "It is important to prepare clear and complete electronic copies of the required academic documents before starting the application process.",
+        "Incomplete academic documentation may affect the completeness of an application."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 17 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://dcuie2.elluciancrmrecruit.com/Apply/Account/Login?ReturnUrl=%2fApply",
+      "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/"
+    ],
+    "lastVerified": "2026-12-23",
+    "lastChecked": "2026-12-23",
+    "discoveredAt": "2026-12-23",
+    "origin": "discovered"
+  },
+  {
     "id": "bayer-foundation-scientific-fellowships-for-master-phd-and-medical-stu",
     "title": "Bayer Foundation Scientific Fellowships for Master, PhD, and Medical Students (10.000 € grant)",
     "provider": "bayer-foundation.com",
@@ -6405,7 +6417,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -6492,7 +6504,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -6579,7 +6591,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -6738,6 +6750,172 @@
     "origin": "discovered"
   },
   {
+    "id": "fully-funded-phd-studentship-in-public-leadership-and-social-enterpris",
+    "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The",
+    "provider": "pgr-applications.powerappsportals.com",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "business",
+      "law",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "One of the most important aspects of this opportunity is that The Open University offers different funding arrangements depending on the applicant’s intended…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true,
+      "englishTest": "required"
+    },
+    "deadline": "2027-01-31",
+    "deadlineText": "Application deadline: 31 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://pgr-applications.powerappsportals.com/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities? The Open University in the United Kingdom is inviting applications for a funded PhD studentship in Public Leadership and Social Enterprise, offering an exciting opportunity to undertake advanced doctoral research under the Faculty of Business and Law.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities? The Open University in the United Kingdom is inviting applications for a funded PhD studentship in Public Leadership and Social Enterprise, offering an exciting opportunity to undertake advanced doctoral research under the Faculty of Business and Law.",
+      "whoCanApply": [
+        "The Open University has established specific academic and language requirements for applicants interested in this funded doctoral opportunity.",
+        "Prospective candidates should carefully review the requirements to establish whether their academic qualifications and intended study arrangements meet the university’s expectations.",
+        "Applicants must hold an upper second-class honours degree (2:1) in a relevant subject area.",
+        "This means candidates should possess an undergraduate qualification demonstrating an appropriate level of academic achievement and relevance to the proposed research.",
+        "The university will assess whether qualifications obtained outside the United Kingdom meet the required academic standard.",
+        "International qualifications will be evaluated according to the UK ENIC framework.",
+        "UK ENIC provides international qualification comparison services that help establish how overseas educational qualifications compare with qualifications within the UK education system."
+      ],
+      "benefits": [
+        "One of the most important aspects of this opportunity is that The Open University offers different funding arrangements depending on the applicant’s intended study location.",
+        "There are two principal funding categories: fully funded studentships for eligible UK-based students and tuition fee bursaries for eligible international distance learners.",
+        "Applicants should carefully assess these arrangements before submitting their applications.",
+        "Full tuition fee coverage: The studentship covers the course fees for the duration of the three-year doctoral programme.",
+        "Annual maintenance stipend: Successful candidates will receive at least £21,805 per annum to support their living expenses while undertaking their research.",
+        "Three years of financial support: Funding is provided for the three-year duration of the studentship.",
+        "Part-time study arrangements: The funding is adjusted proportionately for students undertaking the programme on a part-time basis."
+      ],
+      "howToApply": [
+        "Interested applicants must submit their applications through The Open University’s online postgraduate research application system.",
+        "The application process involves preparing the required documents and completing the online application form."
+      ],
+      "documents": [
+        "Interested candidates must complete the university’s online application process and submit the required supporting documents.",
+        "The application process requires applicants to provide evidence of their academic qualifications, professional background, research interests, and English language competency where applicable.",
+        "Prepare copies of your degree certificates and any required English language evidence.",
+        "Where academic documents are not in English, arrange the necessary translations."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 31 January 2027.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://pgr-applications.powerappsportals.com/",
+      "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/"
+    ],
+    "lastVerified": "2026-12-23",
+    "lastChecked": "2026-12-23",
+    "discoveredAt": "2026-12-23",
+    "origin": "discovered"
+  },
+  {
+    "id": "stipendium-hungaricum",
+    "title": "Stipendium Hungaricum Scholarship Programme",
+    "provider": "Tempus Public Foundation / Government of Hungary",
+    "country": "Hungary",
+    "countries": [
+      "Hungary"
+    ],
+    "level": [
+      "bachelor",
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "full",
+    "covers": "Tuition-free study, monthly stipend, accommodation contribution and medical insurance.",
+    "eligibility": {
+      "ethiopiansEligible": true,
+      "englishTest": "required",
+      "workYearsMin": 0,
+      "nationalities": [
+        "ET"
+      ]
+    },
+    "deadline": "2027-02-01",
+    "deadlineConfirmed": true,
+    "deadlineText": "Deadline 01 February 2027 (read from the official page on 23 Dec 2026)",
+    "url": "https://stipendiumhungaricum.hu/",
+    "source": "web-research",
+    "tags": [
+      "fully-funded"
+    ],
+    "description": "Stipendium Hungaricum is Hungary’s government scholarship for international students from partner countries. Ethiopia has participated through a sending-partner nomination system. The programme covers a wide range of English-taught degree programmes at Hungarian universities. It is competitive because applicants need both an online application and nomination by their sending partner. Benefits are strong but the monthly stipend is modest, so students should budget carefully.",
+    "status": "upcoming",
+    "details": {
+      "overview": "Stipendium Hungaricum is Hungary’s government scholarship for international students from partner countries. Ethiopia has participated through a sending-partner nomination system. The programme covers a wide range of English-taught degree programmes at Hungarian universities. It is competitive because applicants need both an online application and nomination by their sending partner. Benefits are strong but the monthly stipend is modest, so students should budget carefully.",
+      "whoCanApply": [
+        "Citizen of a participating sending partner country such as Ethiopia when included in the call",
+        "Apply for eligible study programmes listed for Ethiopia",
+        "Meet host university academic and language requirements",
+        "Receive nomination by the Ethiopian sending partner"
+      ],
+      "benefits": [
+        "Tuition-free education",
+        "Monthly stipend according to study level",
+        "Dormitory place or housing contribution",
+        "Medical insurance according to Hungarian rules"
+      ],
+      "howToApply": [
+        "Apply online through the Stipendium Hungaricum portal",
+        "Select eligible programmes for Ethiopia",
+        "Submit required documents by the portal deadline",
+        "Follow Ethiopian sending-partner nomination instructions",
+        "Complete institutional exams or interviews if invited"
+      ],
+      "documents": [
+        "Online application form",
+        "Passport",
+        "School certificates and transcripts",
+        "Language certificate",
+        "Motivation letter",
+        "Medical certificate if requested",
+        "Portfolio or research plan where applicable"
+      ],
+      "selection": "After the portal deadline, the Ethiopian sending partner nominates applicants. Hungarian universities then conduct formal and professional evaluations, sometimes including online exams or interviews. Final results usually arrive in summer.",
+      "ethiopiaTips": [
+        "Monitor both Tempus and Ethiopian MoE announcements",
+        "Only choose programmes available under Ethiopia’s cooperation agreement",
+        "Prepare English test evidence early; some universities waive based on prior instruction but not all",
+        "Accommodation support may not cover full rent in Budapest"
+      ],
+      "applicationOpens": "Usually November for the following September intake"
+    },
+    "sources": [
+      "https://stipendiumhungaricum.hu/",
+      "https://stipendiumhungaricum.hu/apply/"
+    ],
+    "lastVerified": "2026-12-23",
+    "lastChecked": "2026-12-23",
+    "checkStatus": "reachable"
+  },
+  {
     "id": "nl-scholarship",
     "title": "NL Scholarship",
     "provider": "Dutch Ministry of Education, Culture and Science and participating Dutch institutions",
@@ -6813,7 +6991,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -7367,7 +7545,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -7453,7 +7631,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -7910,7 +8088,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -8068,7 +8246,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -8454,7 +8632,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -8538,7 +8716,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -8688,7 +8866,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -8775,7 +8953,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -9017,7 +9195,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -9160,7 +9338,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -9246,7 +9424,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -9328,7 +9506,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -9416,7 +9594,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -9509,7 +9687,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -9678,7 +9856,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -9763,7 +9941,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -9845,7 +10023,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10000,7 +10178,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10089,7 +10267,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10174,7 +10352,7 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -10261,7 +10439,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -10349,7 +10527,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10428,7 +10606,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10510,7 +10688,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10599,7 +10777,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10687,7 +10865,7 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "unreachable"
   },
   {
@@ -10772,7 +10950,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10854,7 +11032,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -10933,7 +11111,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -11025,8 +11203,96 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "daad-in-country-in-region",
+    "title": "DAAD In-Country/In-Region Scholarship Programme Sub-Saharan Africa",
+    "provider": "German Academic Exchange Service (DAAD)",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "development",
+      "health",
+      "agriculture",
+      "engineering",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "Tuition, monthly stipend, study/research allowance and, for in-region scholars, insurance and travel allowance.",
+    "eligibility": {
+      "ethiopiansEligible": true,
+      "englishTest": "required",
+      "workYearsMin": 0,
+      "nationalities": [
+        "ET"
+      ]
+    },
+    "deadline": "2027-12-21",
+    "deadlineConfirmed": false,
+    "deadlineText": "Deadline 21 December 2026 (read from the official page on 19 Nov 2026)",
+    "url": "https://www.daad-kenya.org/en/in-country-in-region-programmes/",
+    "source": "web-research",
+    "tags": [
+      "fully-funded",
+      "estimated-deadline"
+    ],
+    "description": "DAAD’s In-Country/In-Region programme supports master’s and PhD study at selected universities in Sub-Saharan Africa. Official DAAD regional pages state that scholarships are for Sub-Saharan African citizens, which includes Ethiopians. The programme strengthens African higher education and development-related research capacity. Calls are tied to specific host institutions and programmes rather than one central degree. It is a strong option for students who want fully funded postgraduate study within Africa.",
+    "status": "open",
+    "details": {
+      "overview": "DAAD’s In-Country/In-Region programme supports master’s and PhD study at selected universities in Sub-Saharan Africa. Official DAAD regional pages state that scholarships are for Sub-Saharan African citizens, which includes Ethiopians. The programme strengthens African higher education and development-related research capacity. Calls are tied to specific host institutions and programmes rather than one central degree. It is a strong option for students who want fully funded postgraduate study within Africa.",
+      "whoCanApply": [
+        "Citizens of Sub-Saharan African countries including Ethiopia",
+        "Applicants accepted by a listed host programme in their home country or another Sub-Saharan African country",
+        "Master’s or PhD applicants meeting host academic rules",
+        "Women and candidates from underrepresented groups are especially encouraged"
+      ],
+      "benefits": [
+        "Tuition fees",
+        "Monthly stipend",
+        "Study and research allowance",
+        "Thesis publishing support where listed",
+        "Health insurance and travel allowance for in-region scholars"
+      ],
+      "howToApply": [
+        "Review current DAAD regional calls and choose an eligible host programme",
+        "Apply to the host institution and DAAD process as instructed in the call",
+        "Upload academic documents, proposal and references by the call deadline",
+        "Complete host or DAAD interviews if required"
+      ],
+      "documents": [
+        "Application form",
+        "Degree certificates and transcripts",
+        "Research proposal for PhD or thesis-based routes",
+        "CV",
+        "Recommendation letters",
+        "Proof of admission or host application",
+        "Language proof if required"
+      ],
+      "selection": "Host institutions and DAAD assess eligibility, academic quality, development relevance and regional fit. Some programmes interview shortlisted candidates. Final awards are issued after host admission and DAAD scholarship approval.",
+      "ethiopiaTips": [
+        "Look for East Africa and Africa-wide host programmes where Ethiopian citizens are explicitly eligible",
+        "If applying in-region, plan passport and visa steps early",
+        "Align research with Ethiopian or regional development priorities",
+        "Read each call PDF because benefits and deadlines differ by host"
+      ],
+      "applicationOpens": "Calls often appear in September or October"
+    },
+    "sources": [
+      "https://www.daad-kenya.org/en/in-country-in-region-programmes/",
+      "https://www.daad-ghana.org/en/2024/10/04/in-country-in-region-scholarship-programme-2025-26/",
+      "https://www.daad-ethiopia.org/en/scholarship-database/"
+    ],
+    "lastVerified": "2026-12-17",
+    "lastChecked": "2026-12-23",
+    "checkStatus": "unreachable"
   },
   {
     "id": "olam-food-ingredients-ofi-regional-management-trainee-program-for-mba",
@@ -11177,7 +11443,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   },
   {
@@ -11261,7 +11527,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-21",
+    "lastChecked": "2026-12-23",
     "checkStatus": "reachable"
   }
 ]
