@@ -2830,7 +2830,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -3069,7 +3069,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -3151,7 +3151,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -3631,7 +3631,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "unreachable"
   },
   {
@@ -4359,6 +4359,91 @@
     "origin": "discovered"
   },
   {
+    "id": "fully-funded-phd-studentship-at-university-college-london-ucl",
+    "title": "FULLY FUNDED PHD STUDENTSHIP AT UNIVERSITY COLLEGE LONDON (UCL)",
+    "provider": "l.massenhove@ucl.ac.uk",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "health",
+      "agriculture",
+      "economics",
+      "environment"
+    ],
+    "fundingType": "full",
+    "covers": "One of the most attractive features of the Chellaram PhD Studentship is its financial support",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-12",
+    "deadlineText": "Application deadline: 12 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "http://l.massenhove@ucl.ac.uk",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "Are you an aspiring researcher, economist, public health professional or development specialist interested in food security, nutrition, urbanisation, women’s empowerment and sustainable development? The Chellaram PhD Studentship 2027 at University College London (UCL) offers an exciting opportunity to pursue a fully funded, four-year doctoral research programme investigating how community-led urban food production can improve nutrition, health and livelihoods among low-income households in rapidly growing cities in India.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Are you an aspiring researcher, economist, public health professional or development specialist interested in food security, nutrition, urbanisation, women’s empowerment and sustainable development? The Chellaram PhD Studentship 2027 at University College London (UCL) offers an exciting opportunity to pursue a fully funded, four-year doctoral research programme investigating how community-led urban food production can improve nutrition, health and livelihoods among low-income households in rapidly growing cities in India.",
+      "whoCanApply": [
+        "The Chellaram PhD Studentship is open to applicants of any nationality who meet the academic and research requirements.",
+        "Candidates must have, or expect to obtain, a first-class Bachelor’s degree and a Master’s degree or equivalent work experience in a relevant discipline.",
+        "Applicants with overseas qualifications equivalent to the stated academic standard are also eligible.",
+        "Although not compulsory, the following experiences and skills will strengthen an application:",
+        "The Chellaram PhD Studentship is particularly suitable for candidates who have a strong academic background and an interest in using research to address global development challenges.",
+        "First-class Bachelor’s degree and Master’s degree or equivalent work experience"
+      ],
+      "benefits": [
+        "One of the most attractive features of the Chellaram PhD Studentship is its financial support.",
+        "The studentship provides funding for four years of full-time doctoral study at University College London.",
+        "The studentship covers tuition fees at either the Home or Overseas rate, depending on the applicant’s fee classification.",
+        "This is particularly important for international applicants because overseas tuition fees at UK universities can be considerably higher than domestic fees.",
+        "Applicants of any nationality may apply, and the funding explicitly covers the applicable Home or Overseas tuition rate.",
+        "The studentship includes financial support for attending academic conferences.",
+        "Conference participation can help doctoral researchers present their findings, receive feedback from other scholars and establish professional connections within their research fields."
+      ],
+      "howToApply": [
+        "Interested candidates must follow the specific application procedure outlined by University College London.",
+        "Applications must be submitted by email to the designated contact person.",
+        "The successful candidate must also apply to UCL’s Global Health research degree programme.",
+        "This is the formal doctoral admission process through which the candidate will be assessed for entry into the PhD programme."
+      ],
+      "documents": [
+        "An up-to-date Curriculum Vitae (CV), including the contact details of two professional referees.",
+        "A cover letter limited to one-sided A4 page.",
+        "A research proposal of no more than two A4 pages.",
+        "The documents should clearly demonstrate the applicant’s academic suitability, research interests and ability to contribute to the Chellaram NOURISH Workpackage 5."
+      ],
+      "selection": "The project also offers opportunities for research into economic evaluation. The intervention combines different development objectives, including nutrition, public health, household livelihoods and women’s empowerment. A researcher could investigate how the economic value of these different outcomes can be assessed within one intervention.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 12 January 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "http://l.massenhove@ucl.ac.uk",
+      "https://opportunitiesforyouth.org/2026/12/30/fully-funded-phd-studentship-at-university-college-london-ucl-2027-receive-23805-annual-stipend-and-full-tuition-funding-to-research-women-led-urban-food-production-in-india/"
+    ],
+    "lastVerified": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "discoveredAt": "2026-12-31",
+    "origin": "discovered"
+  },
+  {
     "id": "lse-mphil-phd-demography-social-formal-28",
     "title": "LSE MPhil/PhD Demography (Social/Formal) /28",
     "provider": "lse.ac.uk",
@@ -4578,7 +4663,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -4748,7 +4833,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -4831,7 +4916,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "unreachable"
   },
   {
@@ -5067,7 +5152,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -6489,7 +6574,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -6576,7 +6661,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -6663,7 +6748,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -6984,7 +7069,7 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-12-23",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -7063,7 +7148,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -7617,7 +7702,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -7703,7 +7788,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -8080,6 +8165,76 @@
     "origin": "discovered"
   },
   {
+    "id": "futurehouse-fellowship",
+    "title": "FutureHouse Fellowship",
+    "provider": "cdn.prod.website-files.com",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "computer science"
+    ],
+    "fundingType": "full",
+    "covers": "Fully funded",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-19",
+    "deadlineText": "Application deadline: 19 February 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://cdn.prod.website-files.com/669f0d63ca36f46df2e0682f/6b2ef4a0a7b1897cc433af52_2027%20FutureHouse%20Fellowship%20Application%20Instrux.pdf",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The FutureHouse Fellowship 2027 is an opportunity for researchers and scientists interested in combining artificial intelligence (AI), machine learning (ML) and biological research to develop new approaches to scientific discovery. The Fellowship is designed for individuals with strong expertise in biology, neuroscience, bioengineering, biochemistry or related disciplines, as well as researchers with backgrounds in artificial intelligence and machine learning who want to apply these technologies to complex scientific problems.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The FutureHouse Fellowship 2027 is an opportunity for researchers and scientists interested in combining artificial intelligence (AI), machine learning (ML) and biological research to develop new approaches to scientific discovery. The Fellowship is designed for individuals with strong expertise in biology, neuroscience, bioengineering, biochemistry or related disciplines, as well as researchers with backgrounds in artificial intelligence and machine learning who want to apply these technologies to complex scientific problems.",
+      "whoCanApply": [
+        "If an applicant includes an academic co-advisor in their proposal, the co-advisor must provide a formal support letter.",
+        "Applicants must satisfy the academic, professional and research-related eligibility requirements to be considered for the Fellowship.",
+        "The FAQ includes a question about international applicants, but the supplied announcement does not provide the answer.",
+        "International researchers should contact FutureHouse directly to confirm whether they are eligible and whether any country-specific conditions apply."
+      ],
+      "benefits": [],
+      "howToApply": [
+        "Applications must be submitted through the official FutureHouse applicant portal.",
+        "The application process includes an initial submission followed by interviews for selected finalists.",
+        "The eligibility criteria state that applicants must have completed all requirements for a PhD, equivalent doctoral degree or professional medical degree before beginning the Fellowship.",
+        "Applicants who are still graduate students should therefore verify whether they can complete all degree requirements before the Fellowship begins.",
+        "The eligibility requirements state that Fellows cannot hold a concurrent academic position or other employment during the Fellowship.",
+        "Applicants currently working as faculty members should therefore consider this condition and seek clarification from FutureHouse if they are unsure how it applies to their circumstances.",
+        "Application instructions: https://cdn.prod.website-files.com/669f0d63ca36f46df2e0682f/6b2ef4a0a7b1897cc433af52_2027%20FutureHouse%20Fellowship%20Application%20Instrux.pdf"
+      ],
+      "documents": [],
+      "selection": "After the initial application stage, selected finalists will be invited to present their research proposals to a panel consisting of FutureHouse leadership. The interview stage provides an opportunity for applicants to explain their proposed research in greater detail and demonstrate their ability to pursue an independent scientific agenda. As part of the final selection process, finalists will be required to submit a proposed project budget.",
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 19 February 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://cdn.prod.website-files.com/669f0d63ca36f46df2e0682f/6b2ef4a0a7b1897cc433af52_2027%20FutureHouse%20Fellowship%20Application%20Instrux.pdf",
+      "https://opportunitiesforyouth.org/2026/12/30/futurehouse-fellowship-2027-fully-funded-ai-and-scientific-research-fellowship-for-phd-and-md-graduates-apply-by-19-february-2027/"
+    ],
+    "lastVerified": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "discoveredAt": "2026-12-31",
+    "origin": "discovered"
+  },
+  {
     "id": "turkiye-burslari",
     "title": "Türkiye Scholarships (Türkiye Bursları)",
     "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
@@ -8160,8 +8315,86 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "kissinger-summer-academy-in-england",
+    "title": "KISSINGER SUMMER ACADEMY IN ENGLAND",
+    "provider": "kissinger.sais.jhu.edu",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "bachelor"
+    ],
+    "fields": [
+      "social sciences"
+    ],
+    "fundingType": "full",
+    "covers": "Full programme fees: There is no charge for participating in the Kissinger Summer Academy",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-21",
+    "deadlineText": "Application deadline: 21 February 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://kissinger.sais.jhu.edu/opportunities/kissinger-summer-academy/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "The Kissinger Summer Academy 2027 – Nuclear Weapons and Grand Strategy is an exciting international academic opportunity for exceptional undergraduate students, recent university graduates and individuals pursuing advanced degree programmes who are interested in international relations, nuclear security, global affairs, international politics, military strategy and foreign policy. Organised by the prestigious Henry A.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Kissinger Summer Academy 2027 – Nuclear Weapons and Grand Strategy is an exciting international academic opportunity for exceptional undergraduate students, recent university graduates and individuals pursuing advanced degree programmes who are interested in international relations, nuclear security, global affairs, international politics, military strategy and foreign policy. Organised by the prestigious Henry A.",
+      "whoCanApply": [
+        "The academy is intended for exceptional undergraduate students, recent university graduates and individuals enrolled in advanced degree programmes.",
+        "Applicants must meet at least one of the following academic eligibility requirements:",
+        "Before preparing your application, ensure that you meet at least one of the academic eligibility requirements.",
+        "PhD in History from the University of Pennsylvania.",
+        "MA in History from the University of Pennsylvania.",
+        "Master of Studies in Modern European History from Oxford University.",
+        "BA in Political Science from the University of Chicago."
+      ],
+      "benefits": [
+        "Full programme fees: There is no charge for participating in the Kissinger Summer Academy.",
+        "International travel: Travel expenses associated with attending the programme will be covered.",
+        "Accommodation: The cost of lodging during the programme will be covered.",
+        "Meals: Meals during the programme will be covered.",
+        "Consequently, admitted participants will not be expected to pay the course fees or the stated travel, accommodation and meal expenses.",
+        "The financial support allows selected fellows to concentrate on academic learning, discussions, networking and professional development without having to bear these major participation costs.",
+        "Applicants should nevertheless ensure that they carefully review any additional logistical or administrative instructions provided by the organisers during the application and admission process."
+      ],
+      "howToApply": [
+        "The application process involves preparing the required documents and submitting them directly to the Henry A. Kissinger Center for Global Affairs."
+      ],
+      "documents": [
+        "Applicants interested in participating in the 2027 Kissinger Summer Academy must submit three main application documents.",
+        "All required materials should be sent to the official programme email address provided by the organisers."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 21 February 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://kissinger.sais.jhu.edu/opportunities/kissinger-summer-academy/",
+      "https://opportunitiesforyouth.org/2026/12/30/kissinger-summer-academy-2027-in-england-fully-funded-one-week-international-programme-on-nuclear-weapons-global-security-and-grand-strategy-at-johns-hopkins-university/"
+    ],
+    "lastVerified": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "discoveredAt": "2026-12-31",
+    "origin": "discovered"
   },
   {
     "id": "firstrand-oxford-blavatnik-school-of-government-scholarship-for-a-mast",
@@ -8318,7 +8551,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -8847,7 +9080,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -8931,7 +9164,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -8997,6 +9230,78 @@
     "lastVerified": "2026-11-17",
     "lastChecked": "2026-11-17",
     "discoveredAt": "2026-11-17",
+    "origin": "discovered"
+  },
+  {
+    "id": "hyundai-motor-group-scholarships-for-young-africans-to-study-at-soas-u",
+    "title": "Hyundai Motor Group Scholarships for young Africans to study at SOAS University of London",
+    "provider": "soas.ac.uk",
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "master",
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "The value of the 2027/28 masters award is £30,000 from which tuition fees will be paid in full",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-03-05",
+    "deadlineText": "Application deadline: 05 March 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://www.soas.ac.uk/study/student-life/finance/scholarships/hyundai-motor-group-scholarship?",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027/2028 Hyundai Motor Group Scholarships. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at SOAS University of London. These scholarships aim to cultivate experts for sustainable development in Africa and will continue to establish long-term collaboration models for the next generation of Africa. The scholarships are designed to create meaningful change and empower students to find solutions to global challenges. Scholarship recipients will be invited to participate in various networking events and seminars hosted by the donor during and after their studies.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027/2028 Hyundai Motor Group Scholarships. Hyundai Motor Group is offering multiple scholarships intended to nurture talent from Africa at SOAS University of London. These scholarships aim to cultivate experts for sustainable development in Africa and will continue to establish long-term collaboration models for the next generation of Africa. The scholarships are designed to create meaningful change and empower students to find solutions to global challenges. Scholarship recipients will be invited to participate in various networking events and seminars hosted by the donor during and after their studies.",
+      "whoCanApply": [
+        "Any full-time (1 year) masters degree programme and any full-time research degree programme beginning in the 2027/28 academic year",
+        "Applicants to courses within the College of Development Studies, Economics and Finance and College of Law, Anthropology and Politics are particularly encouraged to apply.",
+        "Part-time courses and 2-year masters courses are not eligible. This scholarship also does not cover funding for pre-sessional courses."
+      ],
+      "benefits": [
+        "The value of the 2027/28 masters award is £30,000 from which tuition fees will be paid in full.",
+        "If the tuition fee charge is less than the scholarship amount, the difference will be provided as a stipend.",
+        "The PhD award will cover tuition fees for three years of full-time study as well as the tuition fee for writing up in a 4th year.",
+        "An annual stipend will be provided each year and paid in termly instalments."
+      ],
+      "howToApply": [
+        "To apply for a master’s degree programme, please see Taught masters applications.",
+        "To apply for an MPhil/PhD programme, please visit our Doctoral school.",
+        "Guidance for applying to a Research Programme and information on makes a complete application can be found on the How to apply to research programmes webpage.",
+        "Apply for the scholarship by 11:59 AM (UK local time) on 5 March 2027. You must apply for this scholarship via the admissions portal. You will need to have applied for a course to get login credentials for this.",
+        "If you do not see the scholarship you are hoping to apply for within your admissions portal, please double-check you meet the eligibility criteria. Should you have any queries, please contact [email protected]."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 05 March 2027.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.soas.ac.uk/study/student-life/finance/scholarships/hyundai-motor-group-scholarship?",
+      "https://www.opportunitiesforafricans.com/hyundai-motor-group-scholarships-2027-2028-for-young-africans-to-study-at-soas-university-of-london/"
+    ],
+    "lastVerified": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "discoveredAt": "2026-12-31",
     "origin": "discovered"
   },
   {
@@ -9081,7 +9386,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -9168,7 +9473,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -9470,7 +9775,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "unreachable"
   },
   {
@@ -9613,7 +9918,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -9699,7 +10004,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -9781,8 +10086,86 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
+  },
+  {
+    "id": "university-of-glasgow-asbs-bangladeshi-excellence-award",
+    "title": "University of Glasgow ASBS Bangladeshi Excellence Award",
+    "provider": null,
+    "country": "UK",
+    "countries": [
+      "UK"
+    ],
+    "level": [
+      "master"
+    ],
+    "fields": [
+      "business",
+      "education"
+    ],
+    "fundingType": "partial",
+    "covers": "The ASBS Bangladeshi Excellence Award has been established to recognise and support outstanding students from Bangladesh who demonstrate academic distinction…",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-04-29",
+    "deadlineText": "Application deadline: 29 April 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://opportunitiesforyouth.org/2026/12/31/university-of-glasgow-asbs-bangladeshi-excellence-award-2027-12500-scholarship-for-bangladeshi-students-pursuing-a-masters-degree-in-the-uk/",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "The University of Glasgow ASBS Bangladeshi Excellence Award 2027 is an exciting scholarship opportunity for academically outstanding students from Bangladesh who wish to pursue a postgraduate taught master’s degree at the prestigious Adam Smith Business School (ASBS), University of Glasgow, in the United Kingdom. The award recognizes students who demonstrate exceptional academic performance, leadership potential and a commitment to making a positive contribution to society.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The University of Glasgow ASBS Bangladeshi Excellence Award 2027 is an exciting scholarship opportunity for academically outstanding students from Bangladesh who wish to pursue a postgraduate taught master’s degree at the prestigious Adam Smith Business School (ASBS), University of Glasgow, in the United Kingdom. The award recognizes students who demonstrate exceptional academic performance, leadership potential and a commitment to making a positive contribution to society.",
+      "whoCanApply": [
+        "Applicants must satisfy all the scholarship eligibility requirements established by the University of Glasgow. Meeting the nationality requirement alone does not guarantee eligibility, as candidates must also demonstrate the required academic performance, hold an offer for an eligible programme and meet the university’s fee-status conditions.",
+        "The following are the main eligibility requirements.",
+        "Candidates must have received an offer to study on an eligible postgraduate taught programme at the Adam Smith Business School for the September 2027 intake.",
+        "The applicant must also accept the programme offer to become eligible for scholarship consideration.",
+        "This means that students should first identify an eligible master’s programme, submit their academic application and obtain an offer from the university.",
+        "The award is available to Bangladeshi applicants applying for eligible postgraduate taught programmes at the Adam Smith Business School for the September 2027 intake.",
+        "The scholarship announcement does not provide a complete programme-by-programme list in the information supplied. Therefore, prospective applicants should consult the Adam Smith Business School’s official postgraduate programme listings and confirm directly whether their chosen course qualifies."
+      ],
+      "benefits": [
+        "The ASBS Bangladeshi Excellence Award has been established to recognise and support outstanding students from Bangladesh who demonstrate academic distinction and the potential to contribute positively to business, society and the wider international community.",
+        "The award is offered by the Adam Smith Business School, which forms part of the University of Glasgow. It is specifically designed for Bangladeshi students applying to eligible postgraduate taught programmes within the business school for the September 2027 academic intake.",
+        "Unlike general university funding opportunities that may be open to applicants from several countries, this award is specifically intended for Bangladeshi nationals who meet the academic and programme-related eligibility requirements.",
+        "The scholarship provides a tuition fee waiver of £12,500. This financial contribution can significantly reduce the overall cost of postgraduate education in the United Kingdom and help successful candidates concentrate on their academic development and future professional ambitions.",
+        "The ASBS Bangladeshi Excellence Award is a merit-based scholarship intended to recognise an exceptional student from Bangladesh who has demonstrated strong academic achievement, leadership potential and an interest in creating meaningful positive change.",
+        "The scholarship reflects the Adam Smith Business School’s commitment to supporting talented international students and encouraging the development of future leaders in business and related fields.",
+        "The award is particularly relevant to students who wish to develop their understanding of business, management, economics, finance, entrepreneurship and other areas covered by the school’s eligible postgraduate taught programmes."
+      ],
+      "howToApply": [
+        "Read the full call on the official page (opportunitiesforyouth.org)",
+        "Check every eligibility rule and prepare the listed documents",
+        "Submit the online application before 29 April 2027",
+        "Monitor your email for shortlisting or interview invitations"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 29 April 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://opportunitiesforyouth.org/2026/12/31/university-of-glasgow-asbs-bangladeshi-excellence-award-2027-12500-scholarship-for-bangladeshi-students-pursuing-a-masters-degree-in-the-uk/"
+    ],
+    "lastVerified": "2026-12-31",
+    "lastChecked": "2026-12-31",
+    "discoveredAt": "2026-12-31",
+    "origin": "discovered"
   },
   {
     "id": "australia-awards-africa",
@@ -9869,7 +10252,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10044,7 +10427,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "unreachable"
   },
   {
@@ -10213,7 +10596,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10298,7 +10681,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10380,7 +10763,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10535,7 +10918,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10624,7 +11007,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10709,8 +11092,8 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-31",
+    "checkStatus": "unreachable"
   },
   {
     "id": "koica-scholarship-program",
@@ -10796,7 +11179,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "unreachable"
   },
   {
@@ -10884,7 +11267,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -10963,7 +11346,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11045,7 +11428,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11134,7 +11517,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11222,8 +11605,8 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-31",
+    "checkStatus": "unreachable"
   },
   {
     "id": "ashesi-university-mcf-scholars",
@@ -11307,7 +11690,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11389,7 +11772,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11468,7 +11851,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11560,7 +11943,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11648,8 +12031,8 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-17",
-    "lastChecked": "2026-12-29",
-    "checkStatus": "reachable"
+    "lastChecked": "2026-12-31",
+    "checkStatus": "unreachable"
   },
   {
     "id": "olam-food-ingredients-ofi-regional-management-trainee-program-for-mba",
@@ -11800,7 +12183,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   },
   {
@@ -11884,7 +12267,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-29",
+    "lastChecked": "2026-12-31",
     "checkStatus": "reachable"
   }
 ]
