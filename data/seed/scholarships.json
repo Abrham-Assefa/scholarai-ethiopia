@@ -2648,7 +2648,7 @@
       "auto-collected"
     ],
     "description": "The Nanyang President’s Graduate Scholarship (NPGS) is a competitive and prestigious scholarship for outstanding graduates and final-year students who want to start a research career through a full-time PhD at Nanyang Technological University (NTU), one of Asia’s leading research universities. Students of all nationalities can apply. Full-time PhD programmes at NTU, including the PhD programmes of the National Institute of Education (NIE) Students of all nationalities. NIE’s page notes that preference is given to Singapore citizens and permanent residents. • a monthly stipend of S$4,300 for international students (S$5,300 for Singapore citizens and S$4,800 for permanent residents);",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "The Nanyang President’s Graduate Scholarship (NPGS) is a competitive and prestigious scholarship for outstanding graduates and final-year students who want to start a research career through a full-time PhD at Nanyang Technological University (NTU), one of Asia’s leading research universities. Students of all nationalities can apply. Full-time PhD programmes at NTU, including the PhD programmes of the National Institute of Education (NIE) Students of all nationalities. NIE’s page notes that preference is given to Singapore citizens and permanent residents. • a monthly stipend of S$4,300 for international students (S$5,300 for Singapore citizens and S$4,800 for permanent residents);",
@@ -2711,7 +2711,7 @@
       "auto-collected"
     ],
     "description": "Applications are now open for the 2026/2027 NLNG Undergraduate Scholarship Award. NLNG invites applications from eligible first-year undergraduates in the 2026/2027 academic session for the 2026 NLNG Undergraduate Scholarship Scheme (UGSS). The UGSS aims to support exceptional students at Nigerian universities to excel academically and contribute to the nation’s advancement. Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
-    "status": "open",
+    "status": "closed",
     "deadlineConfirmed": true,
     "details": {
       "overview": "Applications are now open for the 2026/2027 NLNG Undergraduate Scholarship Award. NLNG invites applications from eligible first-year undergraduates in the 2026/2027 academic session for the 2026 NLNG Undergraduate Scholarship Scheme (UGSS). The UGSS aims to support exceptional students at Nigerian universities to excel academically and contribute to the nation’s advancement. Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected]",
@@ -2830,7 +2830,7 @@
       "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -3069,7 +3069,7 @@
       "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -3151,7 +3151,7 @@
       "https://www.gatescambridge.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -3631,7 +3631,7 @@
       "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/oxford-funding"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "unreachable"
   },
   {
@@ -4584,6 +4584,84 @@
     "origin": "discovered"
   },
   {
+    "id": "mile-boutmy-scholarship-at-sciences-po-france",
+    "title": "Émile Boutmy Scholarship at Sciences Po, France",
+    "provider": "sciencespo.fr",
+    "country": "France",
+    "countries": [
+      "France"
+    ],
+    "level": [
+      "bachelor",
+      "master"
+    ],
+    "fields": [
+      "education",
+      "social sciences"
+    ],
+    "fundingType": "full",
+    "covers": "One of the most important features of the Émile Boutmy Scholarship is the level of tuition fee assistance available to successful applicants",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-13",
+    "deadlineText": "Application deadline: 13 January 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+    "source": "web-collector",
+    "tags": [
+      "fully-funded",
+      "auto-collected"
+    ],
+    "description": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po, a merit-based scholarship created to attract outstanding students from outside the European Union. Named after Sciences Po’s founder, the scholarship supports academically excellent international applicants seeking admission to undergraduate and master’s programmes. It is intended to make a Sciences Po education more accessible to talented students whose family tax residence is outside the European Union. The scholarship is linked directly to the admissions process.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po, a merit-based scholarship created to attract outstanding students from outside the European Union. Named after Sciences Po’s founder, the scholarship supports academically excellent international applicants seeking admission to undergraduate and master’s programmes. It is intended to make a Sciences Po education more accessible to talented students whose family tax residence is outside the European Union. The scholarship is linked directly to the admissions process.",
+      "whoCanApply": [
+        "Sciences Po identifies several categories of applicants who cannot receive the Émile Boutmy Scholarship.",
+        "The Émile Boutmy Scholarship is awarded based on academic merit and the profile sought by Sciences Po.",
+        "The scholarship assessment is directly connected to the admissions process. This means the institution evaluates academic excellence as part of its review of the applicant’s admission file.",
+        "The scholarship is not guaranteed simply because an applicant meets the nationality and household tax residence requirements.",
+        "Applicants should therefore prepare a strong admission application that demonstrates their academic achievements, intellectual ability, motivation, and suitability for their chosen programme.",
+        "The university does not present the scholarship as an automatic benefit for every eligible international student. Awards are competitive and depend on the institution’s assessment.",
+        "Submit an application for admission to an eligible two-year master’s programme."
+      ],
+      "benefits": [
+        "One of the most important features of the Émile Boutmy Scholarship is the level of tuition fee assistance available to successful applicants.",
+        "The scholarship offers different financial arrangements depending on whether the recipient is entering an undergraduate or master’s programme.",
+        "For undergraduate students entering Sciences Po for the first time, the Émile Boutmy Scholarship provides one of two possible tuition fee benefits:",
+        "A full exemption from tuition fees.",
+        "A tuition fee exemption of €9,500.",
+        "The scholarship is awarded to students entering the first year of their undergraduate studies.",
+        "Recipients who continue their studies at Sciences Po may retain their scholarship under the applicable academic progression conditions."
+      ],
+      "howToApply": [
+        "Applicants must first apply for admission to an eligible undergraduate or master’s programme at Sciences Po. The scholarship application is incorporated into the university’s admission application process.",
+        "It is not possible to apply for the Émile Boutmy Scholarship independently without applying for an eligible degree programme."
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 13 January 2027.",
+        "Tailor your motivation letter to Ethiopian development priorities and your concrete plans after study.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+      "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/"
+    ],
+    "lastVerified": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "discoveredAt": "2027-01-01",
+    "origin": "discovered"
+  },
+  {
     "id": "kaist-international-scholarship",
     "title": "KAIST International Student Scholarship",
     "provider": "Korea Advanced Institute of Science and Technology (KAIST)",
@@ -4663,7 +4741,7 @@
       "https://www.kaist.ac.kr/en/html/edu/03100502.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -4833,7 +4911,7 @@
       "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -4916,7 +4994,7 @@
       "https://education-in-russia.com/selection"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "unreachable"
   },
   {
@@ -5152,7 +5230,7 @@
       "https://opportunitiesforyouth.org/2026/10/21/swedish-institute-si-scholarship-2026-for-global-professionals-fully-funded-masters-in-sweden/"
     ],
     "lastVerified": "2026-12-13",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -6105,6 +6183,74 @@
     "origin": "discovered"
   },
   {
+    "id": "masakhane-research-foundation-paid-research-fellowship-for-early-caree",
+    "title": "Masakhane Research Foundation paid research fellowship for early-career African researchers ($10,000 stipend)",
+    "provider": "masakhane.io",
+    "country": "Multiple",
+    "countries": [
+      "Multiple"
+    ],
+    "level": [
+      "phd"
+    ],
+    "fields": [
+      "any"
+    ],
+    "fundingType": "partial",
+    "covers": "Each fellow receives $10,000 over eight months, paid as $1,250 a month from April to November 2027, on a quarterly basis, following turned-in reports",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-01-18",
+    "deadlineText": "Application deadline: 18 January 2027 (published on opportunitiesforafricans.com)",
+    "url": "https://www.masakhane.io/masakhane-fellowship/english-resources/call-for-fellows",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "Applications are now open for the 2027 Masakhane Research Foundation paid research fellowship. The Fellowship is a paid research fellowship for 10 early-career African researchers who are already working on natural language processing (NLP) for African languages. Each fellow leads their own research project for eight months, from January to August 2027. Fellows are supported by a mentor, a monthly cohort programme and a compute allowance. The fellowship is run by Masakhane Research Foundation and funded by the Patrick J. McGovern Foundation.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "Applications are now open for the 2027 Masakhane Research Foundation paid research fellowship. The Fellowship is a paid research fellowship for 10 early-career African researchers who are already working on natural language processing (NLP) for African languages. Each fellow leads their own research project for eight months, from January to August 2027. Fellows are supported by a mentor, a monthly cohort programme and a compute allowance. The fellowship is run by Masakhane Research Foundation and funded by the Patrick J. McGovern Foundation.",
+      "whoCanApply": [],
+      "benefits": [
+        "Each fellow receives $10,000 over eight months, paid as $1,250 a month from April to November 2027, on a quarterly basis, following turned-in reports.",
+        "Your stipend release is dependent on submission of relevant reports at each “gate”. The dates of these gates and the report template will be shared with you upon signature of the contract. After 2 missed gates of submissions, you will not be paid and will be, subsequently, dropped from the fellowship.",
+        "Each fellow is matched with a senior African NLP researcher as their mentor for the eight months. Mentors give about three hours a month: a one-hour one-to-one, review of your research plan and midpoint report, and advice when you need it. You may also have a co-mentor from the Masakhane team. Mentors advise; you lead. We will do our best to match on language, task and time zone."
+      ],
+      "howToApply": [
+        "Complete the online application form at https://masakhane.submittable.com/submit. It asks for:",
+        "links to evidence of your NLP research on African languages",
+        "your research proposal",
+        "the language or languages you work on, and the status of each language in terms of data and tools",
+        "how speakers or linguists of the language are involved in your work",
+        "your region, and your gender (used only to check our representation commitments, not to score you)",
+        "your availability for 15 hours a week; and"
+      ],
+      "documents": [],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 18 January 2027.",
+        "This entry was collected automatically from opportunitiesforafricans.com; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.masakhane.io/masakhane-fellowship/english-resources/call-for-fellows",
+      "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/"
+    ],
+    "lastVerified": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "discoveredAt": "2027-01-01",
+    "origin": "discovered"
+  },
+  {
     "id": "erasmus-mundus-and-european-joint-master-s-opportunities",
     "title": "Erasmus Mundus and European Joint Master’s Opportunities",
     "provider": "candidatures-erasmusmundus.agroparistech.fr",
@@ -6574,7 +6720,7 @@
       "https://www.isdb.org/scholarships/scholarship-programs"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -6661,7 +6807,7 @@
       "https://moe.gov.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -6748,7 +6894,7 @@
       "https://www.daad.de/en/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -7069,8 +7215,8 @@
       "https://stipendiumhungaricum.hu/apply/"
     ],
     "lastVerified": "2026-12-23",
-    "lastChecked": "2026-12-31",
-    "checkStatus": "reachable"
+    "lastChecked": "2027-01-01",
+    "checkStatus": "unreachable"
   },
   {
     "id": "nl-scholarship",
@@ -7148,7 +7294,7 @@
       "https://www.studyinnl.org/finances/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -7702,7 +7848,7 @@
       "https://www.mfa.gov.bn/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -7788,7 +7934,7 @@
       "https://twas.org/opportunities/fellowships/phd"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -8315,7 +8461,7 @@
       "https://tbbs.turkiyeburslari.gov.tr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -8394,6 +8540,86 @@
     "lastVerified": "2026-12-31",
     "lastChecked": "2026-12-31",
     "discoveredAt": "2026-12-31",
+    "origin": "discovered"
+  },
+  {
+    "id": "baldy-center-fellowship-in-the-usa",
+    "title": "Baldy Center Fellowship – in the USA",
+    "provider": "buffalo.edu",
+    "country": "USA",
+    "countries": [
+      "USA"
+    ],
+    "level": [
+      "bachelor"
+    ],
+    "fields": [
+      "economics",
+      "law",
+      "environment"
+    ],
+    "fundingType": "partial",
+    "covers": "One of the major attractions of the 2027–2028 Baldy Center Fellowship is the financial assistance available to selected mid-career and senior scholars",
+    "eligibility": {
+      "nationalities": [
+        "ET"
+      ],
+      "ethiopiansEligible": true
+    },
+    "deadline": "2027-02-21",
+    "deadlineText": "Application deadline: 21 February 2027 (published on opportunitiesforyouth.org)",
+    "url": "https://www.buffalo.edu/baldycenter/research/grant-applications/fellowship-application.html",
+    "source": "web-collector",
+    "tags": [
+      "partial-funding",
+      "auto-collected"
+    ],
+    "description": "The Baldy Center Fellowship 2027–2028 at the University at Buffalo, New York, USA, presents an excellent academic research opportunity for established mid-career and senior scholars interested in law, legal institutions, public policy, and social sciences. Organised by the Baldy Center for Law and Social Policy at the University at Buffalo School of Law, this prestigious fellowship aims to support interdisciplinary research and encourage meaningful academic contributions to the understanding of law and society. The fellowship provides selected scholars with a monthly living expense allowance of $2,200 during their residential fellowship, along with limited relocation assistance.",
+    "status": "open",
+    "deadlineConfirmed": true,
+    "details": {
+      "overview": "The Baldy Center Fellowship 2027–2028 at the University at Buffalo, New York, USA, presents an excellent academic research opportunity for established mid-career and senior scholars interested in law, legal institutions, public policy, and social sciences. Organised by the Baldy Center for Law and Social Policy at the University at Buffalo School of Law, this prestigious fellowship aims to support interdisciplinary research and encourage meaningful academic contributions to the understanding of law and society. The fellowship provides selected scholars with a monthly living expense allowance of $2,200 during their residential fellowship, along with limited relocation assistance.",
+      "whoCanApply": [
+        "The Baldy Center Fellowship is specifically intended for mid-career and senior scholars with established academic and research backgrounds.",
+        "Applicants should carefully examine the eligibility expectations before preparing their applications.",
+        "Yes. The fellowship welcomes international scholars, including researchers who are neither US citizens nor permanent residents.",
+        "This is particularly relevant for academics from countries such as Nepal, India, Bangladesh, Pakistan, the United Kingdom, Australia, and other international locations.",
+        "Qualified international researchers can apply if they satisfy the academic and research requirements.",
+        "However, being an international applicant does not automatically establish eligibility. Candidates must still meet the fellowship’s expectations regarding academic experience, research quality, and proposed project relevance.",
+        "The Mid-Career and Senior Fellowships generally require participants to spend one academic semester in residence at the Baldy Center."
+      ],
+      "benefits": [
+        "One of the major attractions of the 2027–2028 Baldy Center Fellowship is the financial assistance available to selected mid-career and senior scholars.",
+        "The programme offers a monthly living expense allowance, limited relocation support, and access to university facilities that can help fellows concentrate on their academic research.",
+        "The monthly living expense allowance of $2,200 provides financial assistance during the residential fellowship period."
+      ],
+      "howToApply": [
+        "Before submitting an application, prospective candidates should carefully review the fellowship’s requirements and prepare their documents accordingly."
+      ],
+      "documents": [
+        "Applicants must prepare a complete academic application demonstrating their qualifications, research interests, and capacity to undertake the proposed project.",
+        "The application requires several supporting documents, including an academic CV, research plan, writing sample, and academic references.",
+        "J-1 visa documentation is optional where applicable.",
+        "International applicants who may require a J-1 visa should review the relevant immigration requirements and contact the university for clarification.",
+        "The availability of visa sponsorship or documentation will depend on the applicant’s individual circumstances and the university’s applicable procedures.",
+        "Applicants should not assume that submission of a fellowship application automatically guarantees visa approval."
+      ],
+      "selection": null,
+      "ethiopiaTips": [
+        "Start early: authenticate your degree and transcripts with the Ethiopian Ministry of Education / ETA well before 21 February 2027.",
+        "Ask your lecturers or employer for recommendation letters at least four weeks before the deadline.",
+        "This entry was collected automatically from opportunitiesforyouth.org; always confirm details on the official website."
+      ],
+      "applicationOpens": "Open now",
+      "generatedBy": "heuristic"
+    },
+    "sources": [
+      "https://www.buffalo.edu/baldycenter/research/grant-applications/fellowship-application.html",
+      "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/"
+    ],
+    "lastVerified": "2027-01-01",
+    "lastChecked": "2027-01-01",
+    "discoveredAt": "2027-01-01",
     "origin": "discovered"
   },
   {
@@ -8551,7 +8777,7 @@
       "https://tica-thaigov.mfa.go.th/en/content/aitc-2026-calendar?page=5f4ddf7588a720370a799e12"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -9080,7 +9306,7 @@
       "https://www.studyinkorea.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -9164,7 +9390,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -9386,7 +9612,7 @@
       "https://studyinromania.gov.ro/scholarships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -9473,7 +9699,7 @@
       "https://www.nexteinstein.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -9775,7 +10001,7 @@
       "https://www.campuschina.org/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "unreachable"
   },
   {
@@ -9918,7 +10144,7 @@
       "https://eoiaddisababa.gov.in/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10004,7 +10230,7 @@
       "https://mfa.gov.az/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10086,7 +10312,7 @@
       "https://www.mandelarhodes.org/scholarship/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10252,7 +10478,7 @@
       "https://www.dfat.gov.au/sites/default/files/australia-awards-africa-information-for-intake.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10427,7 +10653,7 @@
       "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "unreachable"
   },
   {
@@ -10596,7 +10822,7 @@
       "https://www.worldbank.org/en/programs/scholarships/brief/countries-eligible-for-jjwbgsp-scholarship"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10681,7 +10907,7 @@
       "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10763,7 +10989,7 @@
       "https://foreign.fulbrightonline.org/apply"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -10918,7 +11144,7 @@
       "https://www.aau.edu.et/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11007,7 +11233,7 @@
       "https://et.usembassy.gov/education-culture/educational-exchange/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11092,8 +11318,8 @@
       "http://daad.de/go/de/stipa50026397"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
-    "checkStatus": "unreachable"
+    "lastChecked": "2027-01-01",
+    "checkStatus": "reachable"
   },
   {
     "id": "koica-scholarship-program",
@@ -11179,7 +11405,7 @@
       "https://www.koica.go.kr/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "unreachable"
   },
   {
@@ -11267,7 +11493,7 @@
       "https://connect.schwarzmanscholars.org/apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11346,7 +11572,7 @@
       "https://www.chevening.org/scholarships/application-timeline/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11428,7 +11654,7 @@
       "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11517,7 +11743,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/where-to-apply/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11605,8 +11831,8 @@
       "https://www.daad.de/en/studying-in-germany/scholarships/daad-scholarships/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
-    "checkStatus": "unreachable"
+    "lastChecked": "2027-01-01",
+    "checkStatus": "reachable"
   },
   {
     "id": "ashesi-university-mcf-scholars",
@@ -11690,7 +11916,7 @@
       "https://www.scholars4dev.com/mastercard-foundation-scholarship-program-for-africans/"
     ],
     "lastVerified": "2026-11-11",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11772,7 +11998,7 @@
       "https://www.eda.admin.ch/countries/ethiopia/en/home/services/scholarships.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11851,7 +12077,7 @@
       "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -11943,7 +12169,7 @@
       "https://au.int/sites/default/files/announcements/45594-annc-2026_PAU_Admission_Call_Englsih.pdf"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -12031,8 +12257,8 @@
       "https://www.daad-ethiopia.org/en/scholarship-database/"
     ],
     "lastVerified": "2026-12-17",
-    "lastChecked": "2026-12-31",
-    "checkStatus": "unreachable"
+    "lastChecked": "2027-01-01",
+    "checkStatus": "reachable"
   },
   {
     "id": "olam-food-ingredients-ofi-regional-management-trainee-program-for-mba",
@@ -12183,7 +12409,7 @@
       "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   },
   {
@@ -12267,7 +12493,7 @@
       "https://mastercardfdn.org/en/news/alx-kick-starts-inaugural-all-tech-training-programs-for-over-32000-learners-across-africa/"
     ],
     "lastVerified": "2026-10-07",
-    "lastChecked": "2026-12-31",
+    "lastChecked": "2027-01-01",
     "checkStatus": "reachable"
   }
 ]
